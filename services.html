@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SK|MD Clinic | The Clinical Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-card {
+            transition: transform 0.3s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+            border-color: #C9A44A !important;
+            box-shadow: 0 20px 40px rgba(77, 70, 55, 0.06);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#ffffff",
+                      "primary": "#775a00",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#d1c5b2",
+                      "on-tertiary-fixed-variant": "#2f447d",
+                      "surface": "#faf9f6",
+                      "secondary-container": "#f4ddaf",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed-dim": "#b3c5ff",
+                      "secondary-fixed": "#f7e0b2",
+                      "inverse-surface": "#2f312f",
+                      "surface-bright": "#faf9f6",
+                      "on-secondary-fixed-variant": "#544523",
+                      "inverse-primary": "#e9c264",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#dbe1ff",
+                      "on-surface-variant": "#4d4637",
+                      "surface-variant": "#e3e2df",
+                      "surface-tint": "#775a00",
+                      "on-background": "#1b1c1a",
+                      "primary-fixed": "#ffdf99",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed": "#251a00",
+                      "background": "#faf9f6",
+                      "surface-container-highest": "#e3e2df",
+                      "secondary": "#6d5c38",
+                      "error-container": "#ffdad6",
+                      "outline": "#7f7665",
+                      "on-surface": "#1b1c1a",
+                      "surface-container-low": "#f4f3f0",
+                      "primary-container": "#c9a44a",
+                      "on-error-container": "#93000a",
+                      "primary-fixed-dim": "#e9c264",
+                      "surface-dim": "#dbdad7",
+                      "on-tertiary-fixed": "#00174a",
+                      "tertiary-container": "#93a7e7",
+                      "on-secondary-container": "#71613c",
+                      "on-primary-fixed-variant": "#5a4300",
+                      "on-primary-container": "#4f3b00",
+                      "tertiary": "#485c97",
+                      "secondary-fixed-dim": "#dac498",
+                      "on-primary-fixed": "#251a00",
+                      "surface-container": "#efeeeb",
+                      "on-tertiary-container": "#263b74",
+                      "inverse-on-surface": "#f2f1ee",
+                      "surface-container-high": "#e9e8e5"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Newsreader", "serif"],
+                      "display": ["Newsreader", "serif"],
+                      "body": ["Manrope", "sans-serif"],
+                      "label": ["Manrope", "sans-serif"],
+                      "serif-brand": ["Cormorant Garamond", "serif"],
+                      "dm": ["DM Sans", "sans-serif"]
+              }
+            },
+          }
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-[#faf9f6]/80 dark:bg-stone-950/80 backdrop-blur-xl fixed top-0 z-50 w-full shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="font-serif-brand font-bold uppercase tracking-[0.2em] text-stone-900 dark:text-stone-50 text-xl">
+                SK|MD
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#C9A44A] border-b-2 border-[#C9A44A] pb-1 font-['DM_Sans'] tracking-widest uppercase text-xs" href="#">Services</a>
+<a class="text-stone-500 dark:text-stone-400 font-['DM_Sans'] tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">Clinicians</a>
+<a class="text-stone-500 dark:text-stone-400 font-['DM_Sans'] tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">The Gallery</a>
+<a class="text-stone-500 dark:text-stone-400 font-['DM_Sans'] tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">Journal</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-3 rounded-lg font-dm tracking-wider uppercase text-[10px] font-bold hover:opacity-90 active:scale-95 transition-all">
+                Reserve Consultation
+            </button>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-8 max-w-screen-2xl mx-auto">
+<!-- Heading Section -->
+<div class="text-center mb-20 space-y-4">
+<span class="font-dm uppercase tracking-[0.3em] text-[10px] text-primary">Our Expertise</span>
+<h1 class="text-5xl md:text-7xl font-serif-brand text-on-surface leading-tight">What We Treat</h1>
+<div class="h-px w-24 bg-outline-variant/30 mx-auto mt-8"></div>
+</div>
+<!-- Bento Services Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 min-h-[800px]">
+<!-- Large Card 1: Medical Dermatology -->
+<div class="bento-card relative md:col-span-2 md:row-span-2 group overflow-hidden bg-surface-container-low border-t-4 border-[#8A9E8C] flex flex-col justify-end p-8">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+<img alt="" class="w-full h-full object-cover opacity-20" data-alt="Minimalist clinical setting with soft natural light reflecting off surgical steel and white marble surfaces representing medical dermatology" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuNRNtN3s7WaAXmUFIBTQfNk1Mp39fM2jdW3U51TH-RSXc4LHuZENdG_WSmeKXwtFt14Dfkzyg_DhuqkYh93NlRzw2PtrhApwSMyg7Yui5oL2qUZi7wwk7lc7eOmsq76mbc0TvJ4WWAN6-q51nHTnGKONeUktkey5nUlVuRXOZAOI_gLeBGHDLfsbc3dKka550jDwEt3Txao2Rq6tANiO-XuOMDHEjkFOSgb3CGkqfzXQq7aJY1ve6TXDt8xXzOEHXbjozHZ3dQmBD"/>
+</div>
+<div class="relative z-10 space-y-2">
+<p class="font-dm text-xs tracking-widest text-[#8A9E8C] uppercase font-bold">Primary Care</p>
+<h3 class="font-serif-brand text-4xl text-on-surface group-hover:text-primary transition-colors">Medical Dermatology</h3>
+<p class="font-body text-sm text-on-surface-variant max-w-md">Comprehensive diagnostics and clinical interventions for chronic skin conditions with an editorial focus on long-term health.</p>
+</div>
+</div>
+<!-- Small Card 1: Aesthetic Procedures -->
+<div class="bento-card relative bg-[#FAF8F5] border-t-4 border-[#8A9E8C] border-2 border-transparent p-6 flex flex-col justify-between">
+<div class="flex justify-end">
+<span class="material-symbols-outlined text-[#8A9E8C] text-sm" style="font-variation-settings: 'FILL' 1;">face</span>
+</div>
+<div class="mt-auto">
+<p class="font-dm text-[11px] tracking-widest text-on-surface-variant uppercase">Subtle Enhancement</p>
+<h3 class="font-serif-brand text-xl mt-1">Aesthetic Procedures</h3>
+</div>
+</div>
+<!-- Small Card 2: Mind-Skin Therapy -->
+<div class="bento-card relative bg-[#FAF8F5] border-t-4 border-[#8A9E8C] border-2 border-transparent p-6 flex flex-col justify-between">
+<div class="flex justify-end">
+<span class="material-symbols-outlined text-[#8A9E8C] text-sm" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<div class="mt-auto">
+<p class="font-dm text-[11px] tracking-widest text-on-surface-variant uppercase">Holistic Wellness</p>
+<h3 class="font-serif-brand text-xl mt-1">Mind–Skin Therapy</h3>
+</div>
+</div>
+<!-- Large Card 2: Laser Treatments -->
+<div class="bento-card relative md:col-span-2 group overflow-hidden bg-surface-container-low border-t-4 border-[#8A9E8C] flex flex-col justify-end p-8">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+<img alt="" class="w-full h-full object-cover opacity-10" data-alt="Abstract beam of light crossing a textured surface with golden reflections illustrating advanced laser treatment technology" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwPsLRTT2qSd_SpdQPKLT9Zq_YWKsdujfglxImYY-Z1sMuOyIfGxkc2RY-5dp5bnj8p-1mipBhoyWq6J7_NBRoZMRBMlCmIlteZbfljfvpcYBfBgFsPZK1ezd6M5LBqj9UemTLDdu1PgSUlDBEyprbKAa7rOTRGu1rGlaHkO9uRwrwz1_iEag4JRAvgAZsyNAhLzrdpXml088vKLNHnUKyjIQoBfV7VMo4bDrxwFCnJfjZX1yakr7caxDXbbPOsaQ5H23q0WXbw6lX"/>
+</div>
+<div class="relative z-10">
+<p class="font-dm text-xs tracking-widest text-[#8A9E8C] uppercase font-bold">Advanced Tech</p>
+<h3 class="font-serif-brand text-4xl text-on-surface group-hover:text-primary transition-colors">Laser Treatments</h3>
+<p class="font-body text-sm text-on-surface-variant mt-2">Precision wavelength therapy for pigmentation, vascular issues, and structural rejuvenation.</p>
+</div>
+</div>
+<!-- Small Card 3: Anti-Aging -->
+<div class="bento-card relative bg-[#FAF8F5] border-t-4 border-[#8A9E8C] border-2 border-transparent p-6 flex flex-col justify-between">
+<div class="flex justify-end">
+<span class="material-symbols-outlined text-[#8A9E8C] text-sm" style="font-variation-settings: 'FILL' 1;">hourglass_empty</span>
+</div>
+<div class="mt-auto">
+<p class="font-dm text-[11px] tracking-widest text-on-surface-variant uppercase">Legacy Care</p>
+<h3 class="font-serif-brand text-xl mt-1">Anti-Aging</h3>
+</div>
+</div>
+<!-- Small Card 4: Skin Consultations -->
+<div class="bento-card relative bg-[#FAF8F5] border-t-4 border-[#8A9E8C] border-2 border-transparent p-6 flex flex-col justify-between">
+<div class="flex justify-end">
+<span class="material-symbols-outlined text-[#8A9E8C] text-sm" style="font-variation-settings: 'FILL' 1;">clinical_notes</span>
+</div>
+<div class="mt-auto">
+<p class="font-dm text-[11px] tracking-widest text-on-surface-variant uppercase">Expert Analysis</p>
+<h3 class="font-serif-brand text-xl mt-1">Skin Consultations</h3>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#e9e8e5] dark:bg-stone-950 py-12">
+<div class="max-w-screen-2xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-serif italic text-stone-900 dark:text-stone-100 text-lg">
+                SK|MD CLINIC
+            </div>
+<div class="flex gap-8">
+<a class="font-['DM_Sans'] text-xs tracking-widest uppercase text-stone-500 dark:text-stone-400 hover:text-[#C9A44A] transition-all" href="#">Privacy Policy</a>
+<a class="font-['DM_Sans'] text-xs tracking-widest uppercase text-stone-500 dark:text-stone-400 hover:text-[#C9A44A] transition-all" href="#">Medical Terms</a>
+<a class="font-['DM_Sans'] text-xs tracking-widest uppercase text-stone-500 dark:text-stone-400 hover:text-[#C9A44A] transition-all" href="#">Accessibility</a>
+<a class="font-['DM_Sans'] text-xs tracking-widest uppercase text-stone-500 dark:text-stone-400 hover:text-[#C9A44A] transition-all" href="#">Contact</a>
+</div>
+<p class="font-['DM_Sans'] text-xs tracking-widest uppercase text-stone-400 dark:text-stone-500">
+                © 2024 SK|MD CLINIC. THE CLINICAL GALLERY.
+            </p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe bg-[#faf9f6]/90 dark:bg-stone-900/90 backdrop-blur-lg md:hidden py-4 shadow-[0_-20px_40px_rgba(77,70,55,0.06)]">
+<button class="flex flex-col items-center justify-center text-[#C9A44A] p-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">spa</span>
+<span class="font-['DM_Sans'] text-[10px] tracking-widest uppercase mt-1">Services</span>
+</button>
+<button class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 p-2 hover:text-stone-900 transition-all">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-['DM_Sans'] text-[10px] tracking-widest uppercase mt-1">Philosophy</span>
+</button>
+<button class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 p-2 hover:text-stone-900 transition-all">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['DM_Sans'] text-[10px] tracking-widest uppercase mt-1">Booking</span>
+</button>
+<button class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 p-2 hover:text-stone-900 transition-all">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['DM_Sans'] text-[10px] tracking-widest uppercase mt-1">Profile</span>
+</button>
+</nav>
+</body></html>

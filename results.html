@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f4f3f0",
+                    "primary-container": "#c9a44a",
+                    "on-background": "#1b1c1a",
+                    "on-tertiary-container": "#263b74",
+                    "surface-container-highest": "#e3e2df",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dbdad7",
+                    "secondary-fixed": "#f7e0b2",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#e9c264",
+                    "background": "#faf9f6",
+                    "inverse-on-surface": "#f2f1ee",
+                    "tertiary-fixed-dim": "#b3c5ff",
+                    "tertiary-fixed": "#dbe1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#7f7665",
+                    "on-secondary-fixed": "#251a00",
+                    "on-secondary-fixed-variant": "#544523",
+                    "inverse-surface": "#2f312f",
+                    "secondary-fixed-dim": "#dac498",
+                    "primary-fixed-dim": "#e9c264",
+                    "surface-bright": "#faf9f6",
+                    "on-tertiary-fixed": "#00174a",
+                    "on-primary-container": "#4f3b00",
+                    "tertiary": "#485c97",
+                    "on-primary-fixed-variant": "#5a4300",
+                    "surface-tint": "#775a00",
+                    "primary": "#775a00",
+                    "on-primary-fixed": "#251a00",
+                    "surface-container-high": "#e9e8e5",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e3e2df",
+                    "secondary-container": "#f4ddaf",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#2f447d",
+                    "on-error-container": "#93000a",
+                    "surface": "#faf9f6",
+                    "on-surface-variant": "#4d4637",
+                    "on-surface": "#1b1c1a",
+                    "primary-fixed": "#ffdf99",
+                    "outline-variant": "#d1c5b2",
+                    "secondary": "#6d5c38",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#71613c",
+                    "tertiary-container": "#93a7e7",
+                    "surface-container": "#efeeeb",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader"],
+                    "display": ["Newsreader"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"],
+                    "serif": ["Newsreader"],
+                    "sans": ["DM Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-label {
+            font-family: 'DM Sans', sans-serif;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-[#faf9f6]/80 dark:bg-[#1b1c1a]/80 backdrop-blur-xl docked full-width top-0 z-50 transition-by-tone bg-surface-container-low shadow-[0_20px_40px_rgba(77,70,55,0.06)] fixed w-full">
+<div class="flex justify-between items-center w-full px-10 py-6 mx-auto">
+<div class="font-serif font-bold text-2xl tracking-tight text-[#1b1c1a] dark:text-[#faf9f6]">SK|MD</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#C9A44A] font-medium border-b border-[#C9A44A]/20 pb-1 Headlines: Newsreader. Navigation: DM Sans medium tracking-[0.1em] text-xs uppercase transition-all duration-300" href="#">The Gallery</a>
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-80 Headlines: Newsreader. Navigation: DM Sans medium tracking-[0.1em] text-xs uppercase hover:opacity-100 hover:text-[#C9A44A] transition-all duration-300" href="#">Treatments</a>
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-80 Headlines: Newsreader. Navigation: DM Sans medium tracking-[0.1em] text-xs uppercase hover:opacity-100 hover:text-[#C9A44A] transition-all duration-300" href="#">Methodology</a>
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-80 Headlines: Newsreader. Navigation: DM Sans medium tracking-[0.1em] text-xs uppercase hover:opacity-100 hover:text-[#C9A44A] transition-all duration-300" href="#">Inquiry</a>
+</div>
+<button class="bg-gradient-to-br from-[#775a00] to-[#C9A44A] text-white px-6 py-2.5 rounded-lg text-xs font-sans tracking-widest uppercase hover:opacity-90 transition-all duration-300 scale-95 active:opacity-80">
+                Book Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 md:px-20 bg-[#1b1c1a] min-h-screen">
+<!-- Header Section -->
+<header class="max-w-7xl mx-auto mb-24 text-center">
+<span class="editorial-label text-primary-container text-[10px] mb-4 block">Archive of Excellence</span>
+<h1 class="font-display text-5xl md:text-7xl text-surface-container-lowest italic leading-tight">Clinical Transformations</h1>
+<p class="mt-6 text-outline-variant max-w-xl mx-auto font-body font-light text-lg leading-relaxed opacity-60">
+                A curated study of precision aesthetic interventions and dermal evolution at SK|MD.
+            </p>
+</header>
+<!-- Results Gallery Grid -->
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+<!-- Result Card 001 -->
+<div class="group relative flex flex-col">
+<div class="aspect-[3/4] overflow-hidden bg-on-background relative mb-8">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out opacity-90 group-hover:opacity-100" data-alt="Close-up editorial photography of flawless female skin texture after laser rejuvenation, soft side lighting highlighting healthy glow and even tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl5sllq2G0HGejNuxSjaOZzTtqDVj8QY_RQKbn2ikxF0evDFdAqXeEpmH21-c7tW821AiOkIUE2oW4QasTUqV-mRtByYI8bZVYuPiClvCDlawG0_TvspFZUsuWaZPSN17E6JhqMOTNeDUimxhE8I3WKDV46gHAOHOv2zMiHo7KwB7iSMyUwRS_jT5eKXux9uVo6GhFFjI6tdkJ6PH63UfKieaYeN7O6NXIOTiAT7uA8fv7pM1CXoDBNsLkwUUifDNoz0Wh99ATBgC0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1b1c1a] via-transparent to-transparent opacity-40"></div>
+</div>
+<div class="space-y-4">
+<div class="h-px w-12 bg-primary-container group-hover:w-full transition-all duration-500 origin-left shadow-[0_0_8px_rgba(201,164,74,0.4)]"></div>
+<div class="flex flex-col gap-2">
+<span class="editorial-label text-primary-container text-[11px]">Patient No. 001</span>
+<h3 class="font-body text-surface-container-lowest font-light text-sm tracking-wide">Treatment: Advanced Laser Rejuvenation</h3>
+<p class="editorial-label text-outline-variant text-[10px] opacity-60">Timeline: Post-3 Sessions</p>
+</div>
+</div>
+</div>
+<!-- Result Card 002 -->
+<div class="group relative flex flex-col md:translate-y-12">
+<div class="aspect-[3/4] overflow-hidden bg-on-background relative mb-8">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out opacity-90 group-hover:opacity-100" data-alt="Professional clinical profile shot of a patient showing improved jawline definition and refined skin texture, high-end editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwxz5wRTfM6xZpazNMzYpzoKk8UaXl5mbgYpDCBwb7hwDPgE4V7cZrilXwYkyLkpHN8PCq6DhV0WibL8u15KYLUnJSIOtTODD35_Se9WYNZGaPqEYmjMamLRoneHtpq8ha0_ejiksEOgkXNAU5rjg6PtrCQSxxuCw6f8HP8Dps-IZrSO3k7PhXMrA02IshrAkfUwjuUusFr5yjuq_jLmHHko3YNnFLZzDCurPq1VofAeABGIDL5gGRKsNNzR8BzWmdJP1fSEkhp8zH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1b1c1a] via-transparent to-transparent opacity-40"></div>
+</div>
+<div class="space-y-4">
+<div class="h-px w-12 bg-primary-container group-hover:w-full transition-all duration-500 origin-left shadow-[0_0_8px_rgba(201,164,74,0.4)]"></div>
+<div class="flex flex-col gap-2">
+<span class="editorial-label text-primary-container text-[11px]">Patient No. 014</span>
+<h3 class="font-body text-surface-container-lowest font-light text-sm tracking-wide">Treatment: Sculptural Dermal Refinement</h3>
+<p class="editorial-label text-outline-variant text-[10px] opacity-60">Timeline: Post-1 Session</p>
+</div>
+</div>
+</div>
+<!-- Result Card 003 -->
+<div class="group relative flex flex-col">
+<div class="aspect-[3/4] overflow-hidden bg-on-background relative mb-8">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out opacity-90 group-hover:opacity-100" data-alt="Macro photography of eye area showing diminished fine lines and hydrated skin, professional dermatological result, warm studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABMpaG7L1bTXSiNO3dJgHjaJsrr53HIl7WiM3GGltPOHqS0VgcZV6TbvAOf513lIhT8ROUKssywfb6KAuzxICeZhsERQg9gaufMH1eL_1nku4QEpp5BEZ0556R3o5ssYhXl3DrjeSe6wWYOXdgyL7m4-wgilu94wNwP3cSMcrAHlRU5GuxjLv2eqEoloiSfGMUYLeHH5bfeTppSP0Duadzuk5Z_98XjFcP8mDD1rn1Ds9-h4egppS6v0ST4gKIb6UrGXi4NXXljWa2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1b1c1a] via-transparent to-transparent opacity-40"></div>
+</div>
+<div class="space-y-4">
+<div class="h-px w-12 bg-primary-container group-hover:w-full transition-all duration-500 origin-left shadow-[0_0_8px_rgba(201,164,74,0.4)]"></div>
+<div class="flex flex-col gap-2">
+<span class="editorial-label text-primary-container text-[11px]">Patient No. 032</span>
+<h3 class="font-body text-surface-container-lowest font-light text-sm tracking-wide">Treatment: Cellular Hydration Protocol</h3>
+<p class="editorial-label text-outline-variant text-[10px] opacity-60">Timeline: Post-4 Sessions</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Navigation CTA -->
+<div class="max-w-7xl mx-auto mt-40 flex justify-between items-end">
+<div class="max-w-sm">
+<h4 class="font-serif text-3xl text-surface-container-lowest italic mb-4">A Methodical Approach</h4>
+<p class="text-outline-variant text-sm font-light leading-relaxed">Each case is a testament to our philosophy of 'The Golden Offset'—balancing medical science with the natural proportions of the individual.</p>
+</div>
+<a class="flex items-center gap-4 group" href="#">
+<span class="editorial-label text-primary-container text-xs group-hover:mr-2 transition-all duration-300">View Full Archive</span>
+<span class="material-symbols-outlined text-primary-container group-hover:translate-x-2 transition-transform duration-300">arrow_right_alt</span>
+</a>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#e9e8e5] dark:bg-[#1b1c1a] full-width py-16 mt-20 flex flex-col items-center justify-center gap-8 w-full border-t border-transparent tonal-shift-no-lines">
+<div class="text-[#1b1c1a] dark:text-[#faf9f6] font-serif italic text-3xl font-bold tracking-tight">SK|MD</div>
+<div class="flex flex-wrap justify-center gap-8 px-6">
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-60 font-sans text-[10px] tracking-[0.2em] uppercase font-light hover:text-[#C9A44A] transition-colors" href="#">Privacy</a>
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-60 font-sans text-[10px] tracking-[0.2em] uppercase font-light hover:text-[#C9A44A] transition-colors" href="#">Terms</a>
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-60 font-sans text-[10px] tracking-[0.2em] uppercase font-light hover:text-[#C9A44A] transition-colors" href="#">Clinical Standards</a>
+<a class="text-[#4d4637] dark:text-[#e9e8e5] opacity-60 font-sans text-[10px] tracking-[0.2em] uppercase font-light hover:text-[#C9A44A] transition-colors" href="#">Contact</a>
+</div>
+<div class="h-px w-20 bg-primary-container opacity-30 my-4"></div>
+<p class="text-[#4d4637] dark:text-[#e9e8e5] opacity-60 font-sans text-[10px] tracking-[0.2em] uppercase font-light">
+            © 2024 SK|MD. CURATED CLINICAL EXCELLENCE.
+        </p>
+</footer>
+</body></html>

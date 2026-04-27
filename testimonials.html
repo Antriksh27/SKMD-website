@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Cormorant+Garamond:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#f7e0b2",
+                    "on-secondary-fixed-variant": "#544523",
+                    "tertiary-container": "#93a7e7",
+                    "on-error-container": "#93000a",
+                    "secondary": "#6d5c38",
+                    "surface": "#faf9f6",
+                    "tertiary-fixed": "#dbe1ff",
+                    "on-tertiary-fixed": "#00174a",
+                    "on-tertiary": "#ffffff",
+                    "outline": "#7f7665",
+                    "surface-container-highest": "#e3e2df",
+                    "tertiary-fixed-dim": "#b3c5ff",
+                    "on-tertiary-fixed-variant": "#2f447d",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#4f3b00",
+                    "primary-container": "#c9a44a",
+                    "outline-variant": "#d1c5b2",
+                    "on-primary-fixed": "#251a00",
+                    "surface-variant": "#e3e2df",
+                    "surface-bright": "#faf9f6",
+                    "on-secondary-fixed": "#251a00",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#263b74",
+                    "on-secondary-container": "#71613c",
+                    "inverse-surface": "#2f312f",
+                    "secondary-fixed-dim": "#dac498",
+                    "surface-container-high": "#e9e8e5",
+                    "inverse-primary": "#e9c264",
+                    "on-primary-fixed-variant": "#5a4300",
+                    "secondary-container": "#f4ddaf",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#4d4637",
+                    "primary": "#775a00",
+                    "primary-fixed-dim": "#e9c264",
+                    "on-surface": "#1b1c1a",
+                    "tertiary": "#485c97",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#ffdf99",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f4f3f0",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#775a00",
+                    "inverse-on-surface": "#f2f1ee",
+                    "surface-container": "#efeeeb",
+                    "surface-dim": "#dbdad7",
+                    "on-background": "#1b1c1a",
+                    "background": "#faf9f6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "display": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "serif-accent": ["Cormorant Garamond", "serif"],
+                    "nav": ["DM Sans", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(77,70,55,0.06)]">
+<div class="flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+<div class="font-serif text-2xl font-bold tracking-tighter text-[#C9A44A]">SK|MD</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-stone-500 dark:text-stone-400 font-medium DM Sans tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">The Clinic</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium DM Sans tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">Treatments</a>
+<a class="text-[#C9A44A] font-bold border-b border-[#C9A44A]/20 pb-1 DM Sans tracking-widest uppercase text-xs" href="#">Testimonials</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium DM Sans tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">Journal</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium DM Sans tracking-widest uppercase text-xs hover:text-[#C9A44A] transition-colors duration-300" href="#">Concierge</a>
+</div>
+<button class="bg-[#C9A44A] text-on-primary px-8 py-3 text-xs DM Sans tracking-widest uppercase font-bold rounded-lg hover:bg-primary transition-all duration-300 active:scale-95">
+                Book Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 min-h-screen">
+<!-- Hero Testimonial Section -->
+<section class="max-w-[1920px] mx-auto px-12 md:px-24 py-24 md:py-40 grid grid-cols-1 md:grid-cols-12 gap-16 items-start">
+<!-- LEFT SIDE: Heading -->
+<div class="md:col-span-5 sticky top-40">
+<span class="block font-nav tracking-[0.2em] uppercase text-xs text-primary mb-6">Patient Stories</span>
+<h1 class="font-serif-accent text-6xl md:text-8xl text-on-surface leading-[0.9] tracking-tight">
+                    Voices of<br/>Transformation
+                </h1>
+<div class="mt-12 h-px w-24 bg-outline-variant/30"></div>
+<p class="mt-12 text-on-surface-variant font-body text-lg max-w-sm leading-relaxed">
+                    At SK|MD, we believe beauty is a dialogue between the clinical and the personal. Every journey is a testament to our philosophy of refined, mindful care.
+                </p>
+</div>
+<!-- RIGHT SIDE: Testimonials Canvas -->
+<div class="md:col-span-7 flex flex-col space-y-32">
+<!-- Primary Featured Testimonial -->
+<div class="relative bg-surface-container-low p-12 md:p-20 rounded-lg">
+<span class="material-symbols-outlined text-primary-container text-6xl absolute -top-8 -left-4 opacity-50">format_quote</span>
+<blockquote class="relative z-10">
+<p class="font-display italic text-3xl md:text-5xl text-on-surface leading-snug md:leading-tight tracking-tight">
+                            "Dr. Kapoor didn't just treat my rosacea; she listened to the stress that was fueling it. For the first time, I feel seen, not just treated."
+                        </p>
+</blockquote>
+<div class="mt-12 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div>
+<p class="font-nav tracking-[0.1em] uppercase text-sm font-bold text-on-surface">Elena R.</p>
+<p class="text-xs font-nav tracking-widest uppercase text-primary mt-1">Custom Mind–Skin Protocol</p>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<!-- Secondary Gallery Layout (Asymmetric) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+<!-- Portrait Image Aspect -->
+<div class="bg-surface-container rounded-lg overflow-hidden relative group">
+<img alt="Portrait" class="w-full h-[600px] object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Soft focused artistic portrait of a serene woman in warm natural light, minimal composition, luxury skin clinic aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbOEhuncxVXmcL1RSRm7GvSZMo0npMCOBiklilFHEashI0mvzBQcIKj94DqWHuLwtMRqF5yw5T2mF3JY-bkjlu3hPvMq25zNlzIi_9CChoxDSI86JW7rs04ubaa4r-ZVs1Xf_sVEyh21W0b7wCMIIs3S9hTQMoRtWozj4V7KAviZj7FC3SQLRBLkgf83mcO9OyyUkOsIIKnpPgAvFODadEzvVHmfzCUj_SmEygA7hgB1u5iaduRPTOQKUkOv1yyk04oFJOduLP8D39"/>
+<div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-background/80 to-transparent backdrop-blur-sm">
+<p class="font-display italic text-xl text-on-surface">"The clinical expertise here is unparalleled. My skin has never looked more luminous or healthy."</p>
+<p class="mt-4 font-nav tracking-[0.1em] uppercase text-[10px] text-on-surface-variant">— Julianne M., Advanced Biorevitalisation</p>
+</div>
+</div>
+<!-- Staggered Card -->
+<div class="mt-16 bg-surface-container-highest/50 p-10 rounded-lg">
+<blockquote class="font-display italic text-2xl text-on-surface leading-relaxed">
+                            "The concierge service made the entire surgical experience feel like a retreat rather than a procedure."
+                        </blockquote>
+<div class="mt-8">
+<p class="font-nav tracking-[0.1em] uppercase text-xs font-bold text-on-surface">David H.</p>
+<p class="text-[10px] font-nav tracking-widest uppercase text-primary mt-1">Surgical Refining</p>
+</div>
+</div>
+</div>
+<!-- Bento Style Insight -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 bg-stone-100 p-12 flex flex-col justify-center">
+<h3 class="font-serif-accent text-3xl text-on-surface mb-6">Patient Satisfaction</h3>
+<div class="flex items-baseline gap-4">
+<span class="font-display text-7xl text-primary">98%</span>
+<span class="font-nav tracking-widest uppercase text-[10px] text-on-surface-variant leading-tight">Patient retention rate for<br/>aesthetic maintenance</span>
+</div>
+</div>
+<div class="bg-primary p-12 flex flex-col justify-end text-on-primary">
+<span class="material-symbols-outlined text-4xl mb-4">clinical_notes</span>
+<p class="font-nav tracking-[0.1em] uppercase text-xs leading-relaxed">Every protocol is recorded in our digital vault for precision tracking.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Call to Action -->
+<section class="bg-surface-container-low py-32 px-12 text-center">
+<div class="max-w-2xl mx-auto">
+<h2 class="font-serif-accent text-5xl text-on-surface mb-8">Begin Your Journey</h2>
+<p class="font-body text-on-surface-variant text-lg mb-12">Experience the SK|MD difference with a personalized consultation tailored to your unique skin profile.</p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="bg-primary text-on-primary px-10 py-4 font-nav tracking-widest uppercase text-xs font-bold rounded-lg hover:shadow-xl transition-all duration-300">
+                        Book a Consultation
+                    </button>
+<button class="border border-outline-variant/30 text-on-surface px-10 py-4 font-nav tracking-widest uppercase text-xs font-bold rounded-lg hover:bg-surface-container transition-all duration-300">
+                        View Treatments
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200/10 bg-stone-100 dark:bg-stone-950">
+<div class="flex flex-col items-center gap-8 py-16 px-8 w-full max-w-[1920px] mx-auto">
+<div class="font-serif text-lg text-stone-800 dark:text-stone-200">SK|MD CLINIC</div>
+<div class="flex flex-wrap justify-center gap-10">
+<a class="font-sans text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-600 hover:text-[#C9A44A] transition-all" href="#">Privacy</a>
+<a class="font-sans text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-600 hover:text-[#C9A44A] transition-all" href="#">Terms</a>
+<a class="font-sans text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-600 hover:text-[#C9A44A] transition-all" href="#">Contact</a>
+<a class="font-sans text-[10px] tracking-[0.2em] uppercase text-stone-400 dark:text-stone-600 hover:text-[#C9A44A] transition-all" href="#">Accessibility</a>
+</div>
+<div class="text-stone-500 dark:text-stone-500 font-sans text-[10px] tracking-[0.2em] uppercase text-center max-w-md">
+                © 2024 SK|MD CLINIC. REFINING THE ART OF CLINICAL CARE.
+            </div>
+</div>
+</footer>
+</body></html>

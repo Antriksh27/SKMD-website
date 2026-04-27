@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SK|MD Clinical Gallery - Trust Bar</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Manrope:wght@200..800&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#f4ddaf",
+                    "on-primary-fixed-variant": "#5a4300",
+                    "on-tertiary-fixed-variant": "#2f447d",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#f7e0b2",
+                    "on-background": "#1b1c1a",
+                    "tertiary-fixed": "#dbe1ff",
+                    "surface-container": "#efeeeb",
+                    "primary-container": "#c9a44a",
+                    "on-tertiary-fixed": "#00174a",
+                    "background": "#faf9f6",
+                    "on-primary-fixed": "#251a00",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e3e2df",
+                    "primary": "#775a00",
+                    "tertiary-container": "#93a7e7",
+                    "outline": "#7f7665",
+                    "on-secondary-container": "#71613c",
+                    "surface-bright": "#faf9f6",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "inverse-on-surface": "#f2f1ee",
+                    "surface-variant": "#e3e2df",
+                    "on-surface-variant": "#4d4637",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#b3c5ff",
+                    "surface-dim": "#dbdad7",
+                    "tertiary": "#485c97",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffdf99",
+                    "on-secondary-fixed-variant": "#544523",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#e9c264",
+                    "surface-container-high": "#e9e8e5",
+                    "on-secondary": "#ffffff",
+                    "surface": "#faf9f6",
+                    "primary-fixed-dim": "#e9c264",
+                    "on-tertiary-container": "#263b74",
+                    "secondary": "#6d5c38",
+                    "outline-variant": "#d1c5b2",
+                    "on-primary-container": "#4f3b00",
+                    "inverse-surface": "#2f312f",
+                    "surface-tint": "#775a00",
+                    "secondary-fixed-dim": "#dac498",
+                    "surface-container-low": "#f4f3f0",
+                    "on-secondary-fixed": "#251a00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "display": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "nav": ["DM Sans", "sans-serif"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 40s linear infinite;
+        }
+        .marquee-container:hover .animate-marquee {
+            animation-play-state: paused;
+        }
+        /* Custom scrollbar for gallery vibes */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #faf9f6; }
+        ::-webkit-scrollbar-thumb { background: #d1c5b2; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="bg-[#faf9f6]/80 backdrop-blur-xl dark:bg-stone-900/80 shadow-[0_20px_40px_rgba(77,70,55,0.06)] fixed top-0 z-50 w-full">
+<nav class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-bold uppercase tracking-widest text-[#C9A44A]">SK|MD</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-10">
+<a class="text-stone-500 font-medium font-nav tracking-[0.1em] hover:text-[#C9A44A] transition-colors duration-300" href="#">Experience</a>
+<a class="text-stone-500 font-medium font-nav tracking-[0.1em] hover:text-[#C9A44A] transition-colors duration-300" href="#">Services</a>
+<a class="text-stone-500 font-medium font-nav tracking-[0.1em] hover:text-[#C9A44A] transition-colors duration-300" href="#">Gallery</a>
+<a class="text-stone-500 font-medium font-nav tracking-[0.1em] hover:text-[#C9A44A] transition-colors duration-300" href="#">Approach</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-3 rounded-lg text-sm font-nav tracking-widest uppercase hover:opacity-90 active:scale-95 transition-all duration-300">
+                Book Consultation
+            </button>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section for Context -->
+<section class="px-12 py-24 max-w-[1920px] mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="font-nav text-primary tracking-[0.2em] text-xs uppercase font-semibold">Bespoke Medical Aesthetics</span>
+<h1 class="font-display text-7xl md:text-8xl text-on-surface leading-[1.1] tracking-tight">The Science of Soulful Skin.</h1>
+<p class="text-on-surface-variant text-lg max-w-md leading-relaxed">A curated clinical experience merging world-class dermatology with psychological wellness in a gallery-inspired sanctuary.</p>
+</div>
+<div class="relative h-[600px] bg-surface-container-low overflow-hidden rounded-lg">
+<img alt="Minimalist luxury clinical space" class="w-full h-full object-cover grayscale-[20%] sepia-[10%] brightness-95" data-alt="ultra minimalist luxury medical spa interior with cream walls, marble surfaces, soft architectural lighting and a single brass sculpture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6GXuxiIUjgPQAIR2aTWn67qS6Kz9ZVNuPH7kyJxJeC9kpZcR4oHogA_Pb6jfQ74_91BL4Ch0hA9Sp4xlps48QqFVjQ26cRVxW7V8Im7Q3q20BwmnQ8KbO-0aRHVYdX1pek_iRR3NJNRNUtJ_skSQTXIR1zwQirl2ZXxqlJKT64-GZU6z2PGf4L0tyngXQPpVTPk-ub3Uo6x_6gmTWKh3zCpddw20rp76sRK-GgwJo1LwTQFHsXbKCFyAQ-Y-WEX4MOWLGtwJwekkF"/>
+</div>
+</section>
+<!-- LUXURY TRUST MARQUEE COMPONENT -->
+<div class="marquee-container w-full bg-[#8A9E8C] overflow-hidden py-5 flex items-center relative z-20">
+<div class="flex whitespace-nowrap animate-marquee">
+<!-- Set 1 -->
+<div class="flex items-center">
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">MD · MA · LLB</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Globally Trained Dermatologist</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Mind–Skin Specialist</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Advanced Laser &amp; Aesthetic Dermatology</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Clinical Psychology-Informed Care</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+</div>
+<!-- Set 2 (Cloned for Loop) -->
+<div class="flex items-center">
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">MD · MA · LLB</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Globally Trained Dermatologist</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Mind–Skin Specialist</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Advanced Laser &amp; Aesthetic Dermatology</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+<span class="text-on-primary font-nav text-[10px] sm:text-xs uppercase tracking-[0.2em] px-8">Clinical Psychology-Informed Care</span>
+<span class="text-on-primary/30 text-xs px-2">⬥</span>
+</div>
+</div>
+</div>
+<!-- Featured Section (Asymmetric Gallery Layout) -->
+<section class="py-32 bg-surface">
+<div class="px-12 max-w-[1920px] mx-auto">
+<div class="grid md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-5 pt-20">
+<h2 class="font-display text-5xl text-on-surface mb-8">Curated Clinical Excellence</h2>
+<p class="text-on-surface-variant leading-loose mb-12">We believe in the "Golden Offset"—where medical precision meets artistic intuition. Every treatment is a bespoke piece of care, tailored to the unique geometry of your face and the quiet needs of your mind.</p>
+<a class="inline-block text-primary font-nav tracking-widest uppercase text-xs border-b border-primary/20 pb-2 hover:border-primary transition-all duration-300" href="#">Explore the Approach</a>
+</div>
+<div class="md:col-span-7 grid grid-cols-2 gap-4">
+<div class="mt-24 aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Clinical tools macro" class="w-full h-full object-cover" data-alt="extreme close up of high-end medical skincare tools in a tray with soft studio lighting and copper accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOGH-lv8DNlEJtogAjCjATaG5YDYTRtpYh-S3Yyb-Ny_c6QYlCYr3xxIrp1sYLaIlTWFNvUdkEqfa6Iao1HYz9I8qWShupdf_zn7BRDDS7EQGtz1tN-5tma3--IJ8gOPuEf26iJXK4L8THxRd6eT1mgA89tw88gdkaJ1owvoWbTItT48wvaJtxidjaFkvC5UuzixH2l45kQz9Y3ghynsfnaOGSpsgTkgD9ld_CjSOj8_SwJ1aT-GYfN5fSebS0OZR5TGS2yP9JlIU3"/>
+</div>
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden">
+<img alt="Skincare application" class="w-full h-full object-cover" data-alt="Close-up of a doctor's hand applying clear serum to a patient's temple, soft focus, high-end editorial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOXVEdLX04QAp5974w5_s1XowzTcFos7dKrpZBL1yiCpgkL2h7XN0zzmDaOk6QMaYUH2eJ2JoEHbuPxBUUNLNSwstQkVeYTw2nK7Widmn-LlWT7XmvCpqg1qp-0TJZaQqqR5Ro64qrMiBs-AFf5MyceBjYZZsG1W_tUV93sa-AVPUpJEFHA1LJCgXGHctOM1HJfDHys0yTi7lxJAmSEFGeqcCx8ZZAvp8J3aMxPtwtMKX835JknwXD2oiZQ3FtvWVDNwNWJVaBPqgf"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#e9e8e5] dark:bg-stone-950 mt-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full px-12 py-16 max-w-[1920px] mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-bold uppercase tracking-tighter text-stone-800 dark:text-stone-200">SK|MD CLINICAL GALLERY</div>
+<p class="text-stone-600 dark:text-stone-400 font-body max-w-sm">Curated Medical Excellence. Providing a sophisticated intersection of dermatology and psychology.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-4">
+<a class="text-stone-600 dark:text-stone-400 font-nav tracking-[0.1em] text-sm hover:text-[#775a00] transition-opacity" href="#">Privacy Policy</a>
+<a class="text-stone-600 dark:text-stone-400 font-nav tracking-[0.1em] text-sm hover:text-[#775a00] transition-opacity" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="text-stone-600 dark:text-stone-400 font-nav tracking-[0.1em] text-sm hover:text-[#775a00] transition-opacity" href="#">Clinical Ethics</a>
+<a class="text-stone-600 dark:text-stone-400 font-nav tracking-[0.1em] text-sm hover:text-[#775a00] transition-opacity" href="#">Accessibility</a>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-stone-300/30 text-center md:text-left">
+<span class="text-stone-500 font-label text-[10px] tracking-widest uppercase">© 2024 SK|MD Clinical Gallery. Curated Medical Excellence.</span>
+</div>
+</footer>
+</body></html>

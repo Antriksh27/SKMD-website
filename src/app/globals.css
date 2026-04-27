@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-foreground bg-background antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-serif;
+    line-height: 1.1;
+  }
+
+  ::selection {
+    @apply bg-accent/20 text-foreground;
+  }
+}
+
+@layer components {
+  .btn-pill {
+    @apply inline-flex items-center justify-center px-8 py-3.5 rounded-full font-sans font-medium text-sm tracking-wide transition-all duration-300;
+  }
+  
+  .btn-accent {
+    @apply btn-pill bg-accent text-white hover:bg-accent/90 hover:scale-[1.02] active:scale-[0.98];
+  }
+
+  .btn-outline {
+    @apply btn-pill border border-foreground text-foreground hover:bg-foreground hover:text-white;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

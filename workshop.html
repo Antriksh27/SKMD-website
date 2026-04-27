@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500;6..72,600&amp;family=Manrope:wght@300;400;500;600&amp;family=DM+Sans:wght@400;500&amp;family=Cormorant+Garamond:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dbdad7",
+                    "on-primary-fixed": "#251a00",
+                    "tertiary": "#485c97",
+                    "tertiary-container": "#93a7e7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#4f3b00",
+                    "secondary": "#6d5c38",
+                    "on-primary-fixed-variant": "#5a4300",
+                    "inverse-primary": "#e9c264",
+                    "on-tertiary-fixed-variant": "#2f447d",
+                    "on-surface": "#1b1c1a",
+                    "surface-container": "#efeeeb",
+                    "secondary-fixed": "#f7e0b2",
+                    "on-background": "#1b1c1a",
+                    "surface-container-highest": "#e3e2df",
+                    "surface-variant": "#e3e2df",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f4f3f0",
+                    "surface": "#faf9f6",
+                    "primary-fixed": "#ffdf99",
+                    "on-tertiary-fixed": "#00174a",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f2f1ee",
+                    "secondary-fixed-dim": "#dac498",
+                    "on-secondary-fixed-variant": "#544523",
+                    "tertiary-fixed-dim": "#b3c5ff",
+                    "primary-fixed-dim": "#e9c264",
+                    "surface-bright": "#faf9f6",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#dbe1ff",
+                    "on-tertiary-container": "#263b74",
+                    "on-secondary-fixed": "#251a00",
+                    "on-secondary-container": "#71613c",
+                    "on-surface-variant": "#4d4637",
+                    "primary-container": "#c9a44a",
+                    "primary": "#775a00",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e9e8e5",
+                    "secondary-container": "#f4ddaf",
+                    "surface-tint": "#775a00",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#2f312f",
+                    "background": "#faf9f6",
+                    "outline": "#7f7665",
+                    "outline-variant": "#d1c5b2",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "display": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "cormorant": ["Cormorant Garamond", "serif"],
+                    "dm": ["DM Sans", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .dusty-sage-bg { background-color: #8A9E8C; }
+        .off-white-text { color: #FAF8F5; }
+        .off-white-bg { background-color: #FAF8F5; }
+        .deep-charcoal-text { color: #1A1A1A; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar Component -->
+<header class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(77,70,55,0.06)]">
+<nav class="flex justify-between items-center h-20 px-8 w-full max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold uppercase tracking-widest text-stone-900 dark:text-stone-50">SK|MD</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-['DM_Sans'] tracking-[0.1em] text-xs uppercase text-stone-600 dark:text-stone-400 hover:text-[#C9A44A] transition-colors duration-300" href="#">Services</a>
+<a class="font-['DM_Sans'] tracking-[0.1em] text-xs uppercase text-stone-600 dark:text-stone-400 hover:text-[#C9A44A] transition-colors duration-300" href="#">Clinicians</a>
+<a class="font-['DM_Sans'] tracking-[0.1em] text-xs uppercase text-stone-600 dark:text-stone-400 hover:text-[#C9A44A] transition-colors duration-300" href="#">The Gallery</a>
+<a class="font-['DM_Sans'] tracking-[0.1em] text-xs uppercase text-[#C9A44A] font-bold" href="#">Journal</a>
+</div>
+<button class="bg-[#C9A44A] text-white px-6 py-2.5 rounded-lg font-['DM_Sans'] tracking-[0.1em] text-[10px] uppercase font-bold scale-95 duration-200 ease-in-out hover:opacity-90">
+                Book Consultation
+            </button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Luxury CTA Banner Section -->
+<section class="relative overflow-hidden dusty-sage-bg min-h-[819px] flex items-center justify-center px-6 py-24">
+<!-- Background Decorative Elements -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-10 left-10 w-64 h-64 border border-white rounded-full"></div>
+<div class="absolute bottom-10 right-10 w-96 h-96 border border-white rounded-full opacity-50"></div>
+</div>
+<div class="relative z-10 max-w-4xl w-full text-center space-y-12">
+<!-- Harmony Icon -->
+<div class="flex justify-center mb-4">
+<div class="w-px h-16 bg-white/30 mb-4"></div>
+</div>
+<div class="space-y-6">
+<span class="font-dm tracking-[0.3em] text-xs uppercase off-white-text/80 block">A Masterclass Invitation</span>
+<h1 class="font-cormorant text-5xl md:text-7xl lg:text-8xl text-white leading-tight font-light tracking-tight">
+                        The Mind–Skin Workshop
+                    </h1>
+<div class="flex justify-center items-center gap-4 py-2">
+<div class="h-px w-8 bg-white/30"></div>
+<span class="material-symbols-outlined text-white/60" data-icon="psychology">psychology</span>
+<div class="h-px w-8 bg-white/30"></div>
+</div>
+<p class="font-dm text-lg md:text-xl off-white-text max-w-2xl mx-auto leading-relaxed font-light opacity-90">
+                        Join Dr. Kapoor for an intimate masterclass on psychodermatology and the biology of stress.
+                    </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-8 pt-8">
+<a class="off-white-bg deep-charcoal-text px-10 py-5 rounded-sm font-dm uppercase text-xs tracking-[0.2em] font-bold shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-white/10" href="#">
+                        Reserve Your Seat
+                    </a>
+<a class="text-white border-b border-white/20 pb-1 font-dm uppercase text-[10px] tracking-[0.2em] hover:border-white transition-all" href="#">
+                        View Curriculum
+                    </a>
+</div>
+<div class="pt-16 grid grid-cols-1 md:grid-cols-3 gap-12 text-white/60">
+<div class="space-y-2">
+<p class="text-[10px] tracking-widest uppercase font-bold">Limited Capacity</p>
+<p class="font-cormorant italic text-lg">Twelve Seats Only</p>
+</div>
+<div class="space-y-2">
+<p class="text-[10px] tracking-widest uppercase font-bold">Location</p>
+<p class="font-cormorant italic text-lg">Mayfair Gallery Suite</p>
+</div>
+<div class="space-y-2">
+<p class="text-[10px] tracking-widest uppercase font-bold">Inclusion</p>
+<p class="font-cormorant italic text-lg">Curated Apothecary Kit</p>
+</div>
+</div>
+</div>
+<!-- Subtle Image Integration as a Side Fragment -->
+<div class="hidden lg:block absolute -right-20 top-1/2 -translate-y-1/2 w-80 h-[500px] overflow-hidden rounded-lg opacity-40 mix-blend-overlay">
+<img alt="Minimalist clinical interior" class="w-full h-full object-cover" data-alt="Close-up of high-end skincare bottles on a textured stone surface with soft morning light and botanical shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbHkmvgP31NPOkNegHPm05pypt4uCLA5yXQBVl3MSdeqnM-8F57gEowpKg0gSORLUlZ4Iyg6mXKQ2AywVeizPrUXUU36Pbi9tg3_SiQZ64pgoKD9xQLsmrltERdPKZqwcOpUqONu3HQqippyzntu51s-dikvTi3T6IceEqhCQe4e1BY_whUKhOozh5h8NaBugpqEeRc7j2V-3KMlVeKtfwl2hlH_yWwn2tlSF1zHEIOQ7hW7QnsRL3XcKlZr9K0VYnrlYzJPa21PQp"/>
+</div>
+</section>
+<!-- Contextual Content to anchor the CTA -->
+<section class="bg-surface py-24 px-8 max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1">
+<img alt="Dr. Kapoor" class="w-full aspect-[4/5] object-cover rounded-sm shadow-2xl" data-alt="Portrait of a sophisticated female doctor in a white lab coat sitting in a modern, gallery-like office with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ64Fc3ZX4eyVSJo-Rxqaj-HLD2BbxrJyFg1V-zYVVBs9V3N9-2wyJXkymy4TjD6NMriI2UTfAaM_NQ4xRQNq2VWsIoodMwZC0CotOGykjaeGVlmNxXceyqYK_or8_XEo5VYr_qx1xJvEu_Sqq2ZRKCNC3SwQjMKPVfAenTuRlJudn20yxrc-7iT1veJmyOFKpWimomnJa18eC9phe9UxSK-Jlxy8Mrq0jtQwZqiaDGfkESQA6CYO5mNPZzVguu_IUiGvGzDe8YJHt"/>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<h2 class="font-headline text-4xl text-on-surface leading-tight">Bridging the gap between emotional wellness and skin health.</h2>
+<div class="space-y-6 text-on-surface-variant font-body leading-loose">
+<p>The skin is an immediate mirror of our internal state. In this ninety-minute session, we explore the neurological pathways that connect stress, cortisol, and inflammatory skin conditions.</p>
+<p>Dr. Kapoor will guide you through both the clinical data and practical rituals to de-escalate the skin's stress response, offering a holistic framework for lasting radiance.</p>
+</div>
+<div class="pt-4">
+<ul class="space-y-4 font-label text-sm uppercase tracking-wider text-primary">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[18px]" data-icon="neurology">neurology</span>
+                            Neuro-Dermatology Fundamentals
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[18px]" data-icon="eco">eco</span>
+                            Botanical Calming Agents
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[18px]" data-icon="self_care">self_care</span>
+                            Circadian Rhythm Alignment
+                        </li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-stone-100 dark:bg-stone-950 w-full py-12 px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-screen-2xl mx-auto">
+<div class="font-serif text-xl uppercase tracking-tighter text-stone-800 dark:text-stone-200">SK|MD</div>
+<div class="flex flex-wrap justify-center gap-8 font-['Manrope'] text-sm tracking-wide">
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 underline decoration-[#C9A44A]/30 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 underline decoration-[#C9A44A]/30 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 underline decoration-[#C9A44A]/30 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Contact</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 underline decoration-[#C9A44A]/30 underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Accessibility</a>
+</div>
+<div class="text-stone-500 dark:text-stone-500 font-['Manrope'] text-xs tracking-wide">
+                © 2024 SK|MD Clinic. Designed for quiet authority.
+            </div>
+</div>
+</footer>
+</body></html>

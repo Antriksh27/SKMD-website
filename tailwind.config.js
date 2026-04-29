@@ -11,6 +11,7 @@ module.exports = {
         background: '#FAF8F5',
         foreground: '#1A1A1A',
         sage: '#8A9E8C',
+        darkgreen: '#1B2E20',
         accent: '#C9A44A', // Antique Gold
         charcoal: '#1A1A1A',
         offwhite: '#FAF8F5',

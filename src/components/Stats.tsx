@@ -60,9 +60,9 @@ export function Stats() {
   const bezier = [0.22, 1, 0.36, 1];
 
   return (
-    <section className="py-20 md:py-24 bg-background border-y border-charcoal/5">
-      <div className="container mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 md:gap-16">
+    <section className="py-16 bg-sage relative z-10">
+      <div className="container mx-auto px-6 md:px-12 lg:px-20">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 md:gap-12">
           {stats.map(({ value, suffix, label, desc }, i) => (
             <motion.div 
               key={label} 
@@ -70,15 +70,15 @@ export function Stats() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.8, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] as any }}
-              className="flex flex-col"
+              className="flex flex-col items-center text-center"
             >
-              <p className="font-serif text-5xl md:text-6xl text-charcoal font-light mb-4">
+              <p className="font-serif text-5xl md:text-[60px] lg:text-[70px] text-white font-light mb-3">
                 <AnimatedNumber target={value} suffix={suffix} />
               </p>
-              <h4 className="font-sans text-[10px] font-bold text-accent uppercase tracking-[0.2em] mb-2">
+              <h4 className="font-sans text-[9px] md:text-[10px] font-bold text-darkgreen uppercase tracking-[0.2em] mb-2">
                 {label}
               </h4>
-              <p className="font-sans text-xs text-charcoal/40 leading-relaxed max-w-[200px]">
+              <p className="font-sans text-[10px] md:text-xs text-darkgreen/60 leading-relaxed max-w-[200px]">
                 {desc}
               </p>
             </motion.div>

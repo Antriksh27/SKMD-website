@@ -41,58 +41,152 @@ const services = [
 
 const Services = () => {
   return (
-    <section id="services" className="py-24 md:py-32 bg-offwhite border-t border-foreground/5">
-      <div className="container mx-auto px-6 md:px-12">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8 border-l-2 border-sage/20 pl-8">
-          <div className="space-y-4 max-w-2xl">
-
-            <h2 className="text-5xl md:text-7xl font-serif text-foreground leading-[1.1] tracking-tighter">The Three Pillars of <br /><span className="italic">Mindful Care</span></h2>
-          </div>
-          <p className="font-sans text-sm text-foreground/50 max-w-xs leading-relaxed pb-2 uppercase tracking-widest">
-            A curated integration of clinical science, aesthetic art, and psychological wellness.
-          </p>
+    <section id="services" className="min-h-[100dvh] pt-32 lg:pt-48 pb-32 bg-[#F4F3F0] relative overflow-hidden">
+      <div className="container mx-auto px-6 md:px-12 lg:px-20">
+        
+        {/* Section Header */}
+        <div className="max-w-4xl mb-32 relative">
+          <div className="absolute -top-10 left-0 w-20 h-[1px] bg-accent/40" />
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+            className="space-y-6"
+          >
+            <h2 className="text-5xl md:text-[60px] lg:text-[70px] font-serif text-charcoal leading-[0.8] tracking-tight font-light">
+              Therapeutic <br />
+              <span className="italic text-accent/90">Portfolio</span>
+            </h2>
+            <p className="font-sans text-sm md:text-base text-foreground/60 leading-relaxed font-light max-w-md">
+              A bespoke integration of clinical science, aesthetic refinement, and holistic mental wellness.
+            </p>
+          </motion.div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {services.map((service, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ delay: index * 0.1, duration: 0.8, ease: [0.22, 1, 0.36, 1] as any }}
-              whileHover={{ y: -5 }}
-              className={`
-                relative group overflow-hidden bg-white border-t-4 border-sage p-8 md:p-10 flex flex-col
-                ${service.size === 'large' ? 'md:col-span-2 md:row-span-2 min-h-[350px] justify-end' : 'min-h-[180px] justify-between'}
-                hover:border-accent transition-all duration-500 shadow-sm hover:shadow-xl
-              `}
+        {/* Staggered Editorial Blocks */}
+        <div className="max-w-6xl mx-auto space-y-24 lg:space-y-32">
+          {/* Block 1 */}
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20 relative">
+            <motion.div 
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full lg:w-[40%] aspect-square relative overflow-hidden rounded-sm border border-charcoal/5 shadow-sm"
             >
-              {service.size === 'large' && (
-                <div className="absolute inset-0 z-0 opacity-10 group-hover:opacity-20 transition-opacity duration-700">
-                  <img 
-                    src={service.image} 
-                    alt={service.title}
-                    className="w-full h-full object-cover grayscale"
-                  />
-                </div>
-              )}
-              
-              <div className="relative z-10 space-y-3">
-                <p className="font-sans text-[10px] tracking-widest text-sage uppercase font-bold group-hover:text-accent transition-colors">
-                  {service.category}
-                </p>
-                <h3 className={`font-serif text-foreground group-hover:text-accent transition-colors ${service.size === 'large' ? 'text-4xl' : 'text-xl'}`}>
-                  {service.title}
-                </h3>
-                {service.description && (
-                  <p className="font-sans text-sm text-foreground/60 max-w-md leading-relaxed">
-                    {service.description}
-                  </p>
-                )}
+              <img src={services[0].image} className="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-1000" alt="" />
+              <div className="absolute top-6 left-6 text-white z-20">
+                <span className="text-[8px] uppercase tracking-[0.4em] font-medium opacity-80">01</span>
               </div>
             </motion.div>
-          ))}
+            
+            <motion.div 
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full lg:w-[45%] space-y-8"
+            >
+              <div className="space-y-4">
+                <h3 className="text-4xl md:text-5xl font-serif text-charcoal leading-[1] tracking-tight">
+                  Clinical <br /> <span className="italic text-accent">Dermatology</span>
+                </h3>
+                <div className="w-10 h-[1px] bg-accent/40" />
+              </div>
+              <p className="text-sm text-foreground/70 leading-relaxed font-light max-w-sm">
+                Expert management of complex skin conditions with a rigorous focus on clinical resilience and long-term health.
+              </p>
+              <div className="pt-2">
+                <button className="text-[9px] uppercase tracking-[0.3em] text-accent border-b border-accent/20 pb-1 hover:border-accent transition-all">Explore Treatments</button>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Block 2 */}
+          <div className="flex flex-col lg:flex-row-reverse items-center justify-between gap-12 lg:gap-20 relative">
+            <motion.div 
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full lg:w-[40%] aspect-square relative overflow-hidden rounded-sm border border-charcoal/5 shadow-sm"
+            >
+              <img src={services[1].image} className="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-1000" alt="" />
+              <div className="absolute top-6 right-6 text-white z-20 text-right">
+                <span className="text-[8px] uppercase tracking-[0.4em] font-medium opacity-80">02</span>
+              </div>
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full lg:w-[45%] space-y-8 lg:text-right flex flex-col lg:items-end"
+            >
+              <div className="space-y-4">
+                <h3 className="text-4xl md:text-5xl font-serif text-charcoal leading-[1] tracking-tight">
+                  Aesthetic <br /> <span className="italic text-accent">Artistry</span>
+                </h3>
+                <div className="w-10 h-[1px] bg-accent/40 lg:ml-auto" />
+              </div>
+              <p className="text-sm text-foreground/70 leading-relaxed font-light max-w-sm">
+                Bespoke laser therapies and structural rejuvenation protocols designed to refine your unique features with clinical precision.
+              </p>
+              <div className="pt-2">
+                <button className="text-[9px] uppercase tracking-[0.3em] text-accent border-b border-accent/20 pb-1 hover:border-accent transition-all">View Procedures</button>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Block 3 - Mental Wellness & Specialties */}
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20 relative">
+            <motion.div 
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full lg:w-[40%] aspect-square relative overflow-hidden rounded-sm border border-charcoal/5 bg-charcoal/5 shadow-sm"
+            >
+              <img src="https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=1200" className="w-full h-full object-cover opacity-80" alt="" />
+              <div className="absolute inset-0 bg-gradient-to-br from-charcoal/40 to-transparent" />
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full lg:w-[45%] space-y-12"
+            >
+              <div className="space-y-4">
+                <h3 className="text-4xl md:text-5xl font-serif text-charcoal leading-[1] tracking-tight">
+                  Specialized <br /> <span className="italic text-accent">Modalities</span>
+                </h3>
+                <div className="w-10 h-[1px] bg-accent/40" />
+              </div>
+              
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-12">
+                <div className="space-y-2">
+                  <h4 className="font-serif text-lg text-charcoal">Psychodermatology</h4>
+                  <p className="text-[9px] text-foreground/50 uppercase tracking-[0.1em]">The Mind-Skin Connection</p>
+                </div>
+                <div className="space-y-2">
+                  <h4 className="font-serif text-lg text-charcoal">Hair Restoration</h4>
+                  <p className="text-[9px] text-foreground/50 uppercase tracking-[0.1em]">Follicular Health</p>
+                </div>
+                <div className="space-y-2">
+                  <h4 className="font-serif text-lg text-charcoal">Skin Resilience</h4>
+                  <p className="text-[9px] text-foreground/50 uppercase tracking-[0.1em]">Barrier Optimization</p>
+                </div>
+                <div className="space-y-2">
+                  <h4 className="font-serif text-lg text-charcoal">Acne Scarring</h4>
+                  <p className="text-[9px] text-foreground/50 uppercase tracking-[0.1em]">Texture Correction</p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>

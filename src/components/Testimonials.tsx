@@ -1,7 +1,6 @@
 'use client';
 
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { useRef } from 'react';
+import { motion } from 'framer-motion';
 
 const testimonials = [
   {
@@ -27,19 +26,10 @@ const testimonials = [
 ];
 
 const Testimonials = () => {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const { scrollXProgress } = useScroll({
-    container: containerRef
-  });
-
-  const scaleX = useTransform(scrollXProgress, [0, 1], [0, 1]);
-
-  const bezier = [0.22, 1, 0.36, 1];
-
   return (
-    <section id="results" className="py-24 md:py-32 bg-offwhite overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12 mb-16 md:mb-24">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
+    <section id="testimonials" className="min-h-[70vh] flex flex-col justify-center py-16 bg-white overflow-hidden">
+      <div className="container mx-auto px-6 md:px-12 mb-8 md:mb-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -48,9 +38,9 @@ const Testimonials = () => {
             className="max-w-2xl"
           >
 
-            <h2 className="font-serif text-5xl md:text-7xl text-charcoal leading-tight tracking-tight">
+            <h2 className="font-serif text-5xl md:text-[60px] lg:text-[70px] text-charcoal leading-[0.9] tracking-tight font-light">
               The Clinical <br />
-              <span className="italic">Gallery Experience</span>
+              <span className="italic text-accent">Gallery Experience</span>
             </h2>
           </motion.div>
           
@@ -59,84 +49,41 @@ const Testimonials = () => {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.4, duration: 1 }}
-            className="hidden md:block max-w-xs text-charcoal/50 font-sans text-sm leading-relaxed"
+            className="hidden md:block max-w-xs text-charcoal/50 font-sans text-xs leading-[1.6]"
           >
             At SK|MD, we believe clinical results should be delivered with the warmth of a concierge and the eye of a curator.
           </motion.div>
         </div>
       </div>
 
-      {/* Horizontal Scroll Area */}
-      <div className="relative">
-        <motion.div 
-          ref={containerRef}
-          className="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-8 px-6 md:px-[12.5vw] cursor-grab active:cursor-grabbing pb-12"
-          initial={{ opacity: 0, x: 100 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] as any }}
-        >
-          {testimonials.map((item, index) => (
-            <motion.div
+      {/* Auto Scroll Area */}
+      <div className="relative w-full overflow-hidden py-4">
+        <div className="flex w-max animate-scroll-x hover:[animation-play-state:paused]">
+          {[...testimonials, ...testimonials, ...testimonials].map((item, index) => (
+            <div
               key={index}
-              className="flex-none w-[85vw] md:w-[600px] snap-center bg-white p-10 md:p-16 flex flex-col justify-between min-h-[450px] shadow-[0_20px_40px_rgba(26,26,26,0.03)] relative overflow-hidden group"
+              className="flex-none w-[85vw] md:w-[450px] mx-4 bg-white p-6 md:p-8 flex flex-col justify-between min-h-[250px] border border-charcoal/5 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group"
             >
               {/* Decorative Quote Mark */}
-              <span className="absolute -top-10 -left-6 font-serif text-[240px] text-charcoal/[0.03] pointer-events-none select-none">
+              <span className="absolute -top-6 -left-4 font-serif text-[180px] text-accent/[0.08] pointer-events-none select-none group-hover:text-accent/[0.12] transition-colors duration-700">
                 &ldquo;
               </span>
 
               <div className="relative z-10">
-                <p className="font-serif italic text-3xl md:text-4xl leading-[1.4] text-charcoal font-light">
+                <p className="font-serif italic text-xl md:text-2xl leading-[1.4] text-charcoal font-light">
                   &ldquo;{item.quote}&rdquo;
                 </p>
               </div>
 
-              <div className="mt-12 flex items-center justify-between border-t border-charcoal/5 pt-8">
+              <div className="mt-8 flex items-center justify-between border-t border-charcoal/5 pt-6">
                 <div className="flex flex-col">
-                  <span className="font-sans text-sm font-bold uppercase tracking-[0.2em] text-charcoal">{item.author}</span>
-                  <span className="font-sans text-[10px] uppercase tracking-[0.15em] text-charcoal/40 mt-1">{item.role}</span>
+                  <span className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-accent">{item.author}</span>
+                  <span className="font-sans text-[9px] uppercase tracking-[0.15em] text-charcoal/40 mt-1">{item.role}</span>
                 </div>
-                <div className="w-12 h-px bg-accent/30 group-hover:w-20 transition-all duration-700 ease-in-out" />
+                <div className="w-8 h-px bg-accent/40 group-hover:w-16 transition-all duration-700 ease-in-out" />
               </div>
-            </motion.div>
+            </div>
           ))}
-          
-          {/* Spacer for end of scroll */}
-          <div className="flex-none w-[10vw] md:w-[12.5vw]" />
-        </motion.div>
-
-        {/* Progress Bar Container */}
-        <div className="container mx-auto px-6 md:px-12 mt-8">
-          <div className="flex items-center gap-12">
-            <div className="relative w-48 h-[1px] bg-charcoal/10">
-              <motion.div 
-                className="absolute top-0 left-0 h-full bg-accent"
-                style={{ scaleX, originX: 0 }}
-              />
-            </div>
-            
-            <div className="flex gap-4">
-              <button 
-                onClick={() => containerRef.current?.scrollBy({ left: -400, behavior: 'smooth' })}
-                className="text-charcoal/40 hover:text-accent transition-colors p-2"
-                aria-label="Previous testimonial"
-              >
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                  <path d="M19 12H5M5 12L12 19M5 12L12 5" strokeLinecap="round" strokeLinejoin="round"/>
-                </svg>
-              </button>
-              <button 
-                onClick={() => containerRef.current?.scrollBy({ left: 400, behavior: 'smooth' })}
-                className="text-charcoal/40 hover:text-accent transition-colors p-2"
-                aria-label="Next testimonial"
-              >
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                  <path d="M5 12H19M19 12L12 5M19 12L12 19" strokeLinecap="round" strokeLinejoin="round"/>
-                </svg>
-              </button>
-            </div>
-          </div>
         </div>
       </div>
     </section>

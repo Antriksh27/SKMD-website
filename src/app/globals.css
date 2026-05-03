@@ -13,27 +13,41 @@
     line-height: 1.6;
   }
 
-  h1, h2, h3, h4, h5 {
-    @apply font-serif;
-    line-height: 1.1;
+  /* 3 Standardized Font Styles */
+  .font-heading {
+    @apply font-sans uppercase tracking-[0.15em] font-light;
   }
 
-  ::selection {
-    @apply bg-accent/20 text-foreground;
+  .font-accent {
+    @apply font-serif italic normal-case;
   }
+
+  .font-body {
+    @apply font-sans normal-case tracking-normal font-light;
+  }
+
+  /* Standardized Sizes */
+  h1 { @apply text-4xl md:text-6xl lg:text-7xl leading-[1.1] font-heading; }
+  h2 { @apply text-3xl md:text-5xl lg:text-6xl leading-[1.1] font-heading; }
+  h3 { @apply text-xl md:text-2xl lg:text-3xl leading-[1.2] font-heading; }
+  h4 { @apply text-[10px] md:text-[11px] font-heading; }
+  
+  .text-body-lg { @apply text-base md:text-lg font-body; }
+  .text-body { @apply text-sm md:text-base font-body; }
+  .text-micro { @apply text-[9px] md:text-[10px] font-heading; }
 }
 
 @layer components {
   .btn-pill {
-    @apply inline-flex items-center justify-center px-8 py-3.5 rounded-full font-sans font-medium text-sm tracking-wide transition-all duration-300;
+    @apply inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading text-[10px] md:text-[11px] transition-all duration-300;
   }
   
   .btn-accent {
-    @apply btn-pill bg-accent text-white hover:bg-accent/90 hover:scale-[1.02] active:scale-[0.98];
+    @apply btn-pill bg-accent text-background hover:bg-accent/90 hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-accent/20;
   }
 
   .btn-outline {
-    @apply btn-pill border border-foreground text-foreground hover:bg-foreground hover:text-white;
+    @apply btn-pill border border-accent text-accent hover:bg-accent hover:text-background;
   }
 }
 

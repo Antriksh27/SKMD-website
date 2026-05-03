@@ -7,22 +7,22 @@ import Services from '@/components/Services';
 import { Stats } from '@/components/Stats';
 import Results from '@/components/Results';
 import Testimonials from '@/components/Testimonials';
-import Workshop from '@/components/Workshop';
+import CTA from '@/components/CTA';
 import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-offwhite">
+    <main className="min-h-screen bg-background">
       <Navbar1 />
       <Hero />
-      <Marquee />
       <About />
-      <Philosophy />
+      <Marquee />
       <Services />
+      <Philosophy />
       <Stats />
       <Results />
       <Testimonials />
-      <Workshop />
+      <CTA />
       <Footer />
     </main>
   );

@@ -29,7 +29,7 @@ export function Philosophy() {
   return (
     <section
       id="philosophy"
-      className="h-[100dvh] flex items-center pt-24 pb-8 bg-white text-charcoal relative overflow-hidden"
+      className="min-h-screen flex items-center py-24 bg-background text-foreground relative overflow-hidden"
     >
       <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-16 items-start">
@@ -46,16 +46,16 @@ export function Philosophy() {
               >
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-6 h-[1px] bg-accent" />
-                  <p className="font-sans text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-accent font-medium">
+                  <p className="font-sans text-[10px] md:text-[11px] tracking-[0.4em] uppercase text-accent font-medium">
                   The SK|MD Approach
                 </p>
                 </div>
-                <h2 className="font-serif text-5xl md:text-[60px] lg:text-[70px] text-charcoal font-light leading-[1.0] tracking-tight mb-8">
+                <h2 className="font-sans text-4xl md:text-5xl lg:text-6xl text-foreground font-light leading-[1.1] tracking-[0.05em] uppercase mb-8">
                   Skin health is
                   <br />
-                  <span className="italic text-accent/90">whole-body health</span>
+                  <span className="text-accent italic normal-case">whole-body health</span>
                 </h2>
-                <p className="font-sans text-foreground/60 leading-[1.6] text-sm md:text-base font-light max-w-sm">
+                <p className="font-sans text-foreground/70 leading-[1.6] text-sm md:text-base font-light max-w-sm">
                   Psychodermatology is the bridge between the mind and the skin. At SK|MD Clinic,
                   it is not a specialty add-on — it is the foundation of every consultation.
                 </p>

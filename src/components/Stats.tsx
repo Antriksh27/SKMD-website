@@ -60,25 +60,30 @@ export function Stats() {
   const bezier = [0.22, 1, 0.36, 1];
 
   return (
-    <section className="py-16 bg-sage relative z-10">
-      <div className="container mx-auto px-6 md:px-12 lg:px-20">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 md:gap-12">
+    <section className="py-12 lg:py-20 bg-foreground relative z-10 overflow-hidden">
+      <div className="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none">
+         <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-accent rounded-full blur-[120px]" />
+         <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-accent rounded-full blur-[120px]" />
+      </div>
+      
+      <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-16 md:gap-12">
           {stats.map(({ value, suffix, label, desc }, i) => (
             <motion.div 
               key={label} 
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.8, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] as any }}
-              className="flex flex-col items-center text-center"
+              transition={{ duration: 1.2, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
+              className="flex flex-col items-center text-center group"
             >
-              <p className="font-serif text-5xl md:text-[60px] lg:text-[70px] text-white font-light mb-3">
+              <h1 className="text-background">
                 <AnimatedNumber target={value} suffix={suffix} />
-              </p>
-              <h4 className="font-sans text-[9px] md:text-[10px] font-bold text-darkgreen uppercase tracking-[0.2em] mb-2">
+              </h1>
+              <h4 className="text-accent mb-4">
                 {label}
               </h4>
-              <p className="font-sans text-[10px] md:text-xs text-darkgreen/60 leading-relaxed max-w-[200px]">
+              <p className="text-background/50 text-body max-w-[200px]">
                 {desc}
               </p>
             </motion.div>

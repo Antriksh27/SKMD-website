@@ -27,65 +27,65 @@ const results = [
 
 const Results = () => {
   return (
-    <section id="results" className="min-h-[100dvh] flex flex-col justify-center pt-32 pb-12 bg-[#F4F3F0] text-foreground">
+    <section id="results" className="min-h-screen py-24 lg:py-40 bg-background text-foreground">
       <div className="container mx-auto px-6 md:px-12 lg:px-20">
         
         {/* Header */}
-        <div className="flex flex-col md:flex-row justify-between items-start mb-8 gap-8 relative">
+        <div className="flex flex-col md:flex-row justify-between items-start mb-12 lg:mb-20 gap-8 relative">
           <div className="absolute top-0 left-0 w-[1px] h-12 bg-accent/40 hidden md:block" />
-          <div className="space-y-4 md:pl-8 py-2">
-            <h2 className="text-5xl md:text-[60px] lg:text-[70px] font-serif text-foreground leading-[1.1] tracking-tight font-light">
+          <div className="space-y-6 md:pl-10">
+            <h2 className="text-foreground">
               Clinical <br />
-              <span className="italic text-accent/90">Transformations</span>
+              <span className="text-accent font-accent">Transformations</span>
             </h2>
           </div>
           <div className="max-w-sm space-y-6 pt-2">
-            <p className="font-sans text-[9px] md:text-[10px] text-foreground/50 leading-[2] uppercase tracking-[0.25em]">
+            <h4 className="text-foreground/60">
               A curated study of precision aesthetic interventions and dermal evolution at SK|MD.
-            </p>
+            </h4>
           </div>
         </div>
 
         {/* Asymmetric Gallery */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
           {results.map((result, index) => (
             <motion.div
               key={result.id}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
-              transition={{ delay: index * 0.2, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-              className={`group relative flex flex-col ${result.translateY ? 'md:mt-12' : ''}`}
+              transition={{ delay: index * 0.2, duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
+              className={`group relative flex flex-col ${result.translateY ? 'md:mt-16' : ''}`}
             >
               {/* Image Container with Subtle Shadow */}
-              <div className="aspect-square w-[80%] overflow-hidden bg-white relative mb-6 shadow-[0_30px_60px_rgba(77,70,55,0.06)]">
+              <div className="aspect-[4/5] w-full overflow-hidden bg-white relative mb-8 shadow-xl shadow-foreground/5 rounded-sm border border-accent/5">
                 <motion.div
-                  initial={{ scale: 1.1 }}
+                  initial={{ scale: 1.05 }}
                   whileInView={{ scale: 1 }}
                   viewport={{ once: true, margin: "-100px" }}
-                  transition={{ duration: 2, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 2, ease: [0.22, 1, 0.36, 1] }}
                   className="w-full h-full"
                 >
                   <Image 
                     src={result.image} 
                     alt={`Result ${result.id}`}
                     fill
-                    className="object-cover contrast-[0.95] sepia-[0.05] grayscale-[0.1] group-hover:grayscale-0 group-hover:scale-[1.03] transition-all duration-1000 ease-out"
+                    className="object-cover contrast-[1.05] grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-[1.05] transition-all duration-1000 ease-out"
                   />
                 </motion.div>
               </div>
               
               {/* Details */}
-              <div className="space-y-2">
-                <div className="h-[1px] w-8 bg-accent group-hover:w-16 transition-all duration-700 origin-left" />
-                <div className="flex flex-col gap-1">
-                  <span className="font-sans text-accent text-[8px] tracking-[0.2em] uppercase font-medium">
+              <div className="space-y-4">
+                <div className="h-[1px] w-12 bg-accent group-hover:w-20 transition-all duration-700 origin-left" />
+                <div className="flex flex-col gap-2">
+                  <span className="text-accent text-micro">
                     Patient No. {result.id}
                   </span>
-                  <h3 className="font-serif text-charcoal text-base tracking-tight">
+                  <h4 className="text-foreground text-lg">
                     {result.treatment}
-                  </h3>
-                  <p className="font-sans text-foreground/50 text-[9px] tracking-[0.15em] uppercase pt-1">
+                  </h4>
+                  <p className="text-foreground/50 text-micro pt-1">
                     {result.timeline}
                   </p>
                 </div>

@@ -31,61 +31,61 @@ const Navbar = () => {
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] as any }}
-        className={`fixed top-0 w-full z-50 transition-all duration-500 ${
+        className={`fixed top-0 w-full z-50 transition-all duration-700 ${
           isScrolled 
-            ? 'bg-offwhite/95 backdrop-blur-md py-3 shadow-sm' 
-            : 'bg-transparent py-5'
+            ? 'bg-background/95 backdrop-blur-md py-4 shadow-xl shadow-foreground/[0.03] border-b border-accent/5' 
+            : 'bg-transparent py-8'
         }`}
       >
-        <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
+        <div className="container mx-auto px-6 md:px-12 lg:px-20 flex justify-between items-center">
           {/* Logo */}
           <Link 
             href="/" 
-            className="font-serif font-bold text-xl tracking-[0.2em] text-charcoal z-50"
+            className="font-sans font-bold text-2xl tracking-[0.3em] text-foreground z-50"
           >
-            SK|MD
+            SK<span className="text-accent/60 mx-0.5">|</span>MD
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-10">
+          <div className="hidden lg:flex items-center gap-12">
             {menuItems.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-charcoal/70 hover:text-charcoal transition-colors duration-300"
+                className="font-sans text-[11px] font-bold uppercase tracking-[0.3em] text-foreground/60 hover:text-accent transition-all duration-500"
               >
                 {item.name}
               </Link>
             ))}
             <Link
               href="#book"
-              className="bg-accent text-white px-8 py-3 rounded-sm font-sans text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-300 hover:scale-105 active:scale-95"
+              className="bg-foreground text-background px-10 py-4 rounded-full font-sans text-[11px] font-bold uppercase tracking-[0.3em] transition-all duration-500 hover:bg-accent hover:scale-105 active:scale-95 shadow-xl shadow-foreground/10"
             >
-              Book Consultation
+              Consultation
             </Link>
           </div>
 
           {/* Mobile Menu Toggle */}
           <button 
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-charcoal z-50 relative p-2"
+            className="lg:hidden text-foreground z-50 relative p-2"
             aria-label="Toggle menu"
           >
-            <div className="flex flex-col gap-1.5 w-6">
+            <div className="flex flex-col gap-2 w-7">
               <motion.span 
-                animate={isOpen ? { rotate: 45, y: 8 } : { rotate: 0, y: 0 }}
-                transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] as any }}
-                className="w-full h-px bg-charcoal block"
+                animate={isOpen ? { rotate: 45, y: 10 } : { rotate: 0, y: 0 }}
+                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                className="w-full h-[1.5px] bg-foreground block origin-center"
               />
               <motion.span 
-                animate={isOpen ? { opacity: 0 } : { opacity: 1 }}
-                transition={{ duration: 0.3 }}
-                className="w-full h-px bg-charcoal block"
+                animate={isOpen ? { opacity: 0, x: 20 } : { opacity: 1, x: 0 }}
+                transition={{ duration: 0.4 }}
+                className="w-full h-[1.5px] bg-foreground block"
               />
               <motion.span 
-                animate={isOpen ? { rotate: -45, y: -6 } : { rotate: 0, y: 0 }}
-                transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] as any }}
-                className="w-full h-px bg-charcoal block"
+                animate={isOpen ? { rotate: -45, y: -10 } : { rotate: 0, y: 0 }}
+                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                className="w-full h-[1.5px] bg-foreground block origin-center"
               />
             </div>
           </button>
@@ -96,25 +96,25 @@ const Navbar = () => {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ x: '100%' }}
-            animate={{ x: 0 }}
-            exit={{ x: '100%' }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] as any }}
-            className="fixed inset-0 bg-offwhite z-[40] flex flex-col md:hidden"
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="fixed inset-0 bg-background z-[40] flex flex-col lg:hidden"
           >
-            <div className="flex-1 flex flex-col justify-center px-10 gap-12">
-              <div className="space-y-8">
+            <div className="flex-1 flex flex-col justify-center px-12 gap-16">
+              <div className="space-y-12">
                 {menuItems.map((item, index) => (
                   <motion.div
                     key={item.name}
-                    initial={{ opacity: 0, x: 20 }}
+                    initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.2 + index * 0.1, duration: 0.5, ease: [0.22, 1, 0.36, 1] as any }}
+                    transition={{ delay: 0.2 + index * 0.1, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                   >
                     <Link
                       href={item.href}
                       onClick={() => setIsOpen(false)}
-                      className="font-serif text-5xl text-charcoal hover:italic transition-all duration-300 block"
+                      className="font-sans text-6xl text-foreground font-light tracking-tight uppercase hover:text-accent transition-all duration-500"
                     >
                       {item.name}
                     </Link>
@@ -125,20 +125,20 @@ const Navbar = () => {
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.6, duration: 0.5, ease: [0.22, 1, 0.36, 1] as any }}
-                className="pt-12 border-t border-charcoal/10"
+                transition={{ delay: 0.6, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+                className="pt-16 border-t border-accent/10"
               >
                 <Link
                   href="#book"
                   onClick={() => setIsOpen(false)}
-                  className="bg-accent text-white px-10 py-5 rounded-sm font-sans text-xs font-bold uppercase tracking-[0.2em] inline-block shadow-2xl"
+                  className="bg-foreground text-background px-12 py-6 rounded-full font-sans text-sm font-bold uppercase tracking-[0.3em] inline-block shadow-2xl shadow-foreground/20"
                 >
                   Book Consultation
                 </Link>
               </motion.div>
             </div>
 
-            <div className="p-10 text-charcoal/30 font-sans text-[10px] uppercase tracking-[0.2em]">
+            <div className="p-12 text-foreground/30 font-sans text-[10px] uppercase tracking-[0.4em] font-bold">
               © 2026 SK|MD Clinic. Mumbai / Juhu.
             </div>
           </motion.div>

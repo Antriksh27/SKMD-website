@@ -34,7 +34,7 @@ const HeroSection = React.forwardRef<HTMLDivElement, HeroSectionProps>(
       visible: {
         y: 0,
         opacity: 1,
-        transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] },
+        transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const },
       },
     };
     
@@ -99,7 +99,7 @@ const HeroSection = React.forwardRef<HTMLDivElement, HeroSectionProps>(
           className="w-full lg:w-[35%] relative h-1/2 lg:h-full flex items-center justify-center lg:-ml-32"
           initial={{ opacity: 0, x: 100 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1.2, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 1.2, delay: 0.5, ease: [0.22, 1, 0.36, 1] as const }}
         >
             <div className="relative aspect-[3/4] w-full max-w-[360px] mx-auto z-10">
               {/* Clean, architectural offset frame for sensible 3D depth */}

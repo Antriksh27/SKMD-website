@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 
-interface HeroSectionProps extends React.HTMLAttributes<HTMLDivElement> {
+interface HeroSectionProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'title'> {
   title: React.ReactNode;
   subtitle: string;
   benefits: string[];

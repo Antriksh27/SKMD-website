@@ -3,7 +3,8 @@ import { cn } from "@/lib/utils";
 import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 
-interface HeroSectionProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'title'> {
+interface HeroSectionProps {
+  className?: string;
   title: React.ReactNode;
   subtitle: string;
   benefits: string[];
@@ -15,7 +16,7 @@ interface HeroSectionProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 't
 }
 
 const HeroSection = React.forwardRef<HTMLDivElement, HeroSectionProps>(
-  ({ className, title, subtitle, benefits, callToAction, backgroundImage, ...props }, ref) => {
+  ({ className, title, subtitle, benefits, callToAction, backgroundImage }, ref) => {
     
     const containerVariants = {
       hidden: { opacity: 0 },
@@ -47,7 +48,6 @@ const HeroSection = React.forwardRef<HTMLDivElement, HeroSectionProps>(
         initial="hidden"
         animate="visible"
         variants={containerVariants}
-        {...props}
       >
         {/* Left Side: Content */}
         <div className="flex w-full lg:w-[65%] flex-col justify-start px-6 md:px-12 lg:pl-32 lg:pr-12 pt-32 pb-12 relative z-10 h-1/2 lg:h-full">

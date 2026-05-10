@@ -16,9 +16,9 @@ interface HeroSectionProps {
   sectionBackgroundImage?: string;
 }
 
-const HeroSection = React.forwardRef<HTMLDivElement, HeroSectionProps>(
+const HeroSection = React.forwardRef<HTMLElement, HeroSectionProps>(
   ({ className, title, subtitle, benefits, callToAction, backgroundImage, sectionBackgroundImage }, ref) => {
-    const internalRef = useRef<HTMLDivElement>(null);
+    const internalRef = useRef<HTMLElement>(null);
     const { scrollYProgress } = useScroll({
       target: internalRef,
       offset: ["start start", "end start"]

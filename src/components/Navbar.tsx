@@ -19,10 +19,11 @@ const Navbar = () => {
   const bezier = [0.22, 1, 0.36, 1];
 
   const menuItems = [
-    { name: 'About', href: '#about' },
-    { name: 'Services', href: '#services' },
-    { name: 'Results', href: '#results' },
-    { name: 'Workshop', href: '#workshop' }
+    { name: 'Home', href: '/' },
+    { name: 'About', href: '/about' },
+    { name: 'Services', href: '/services' },
+    { name: 'Results', href: '/results' },
+    { name: 'Contact', href: '/contact' }
   ];
 
   return (
@@ -58,7 +59,9 @@ const Navbar = () => {
               </Link>
             ))}
             <Link
-              href="#book"
+              href="https://web.docterz.in/#/clinics/5263/book_online_appointment"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-foreground text-background px-10 py-4 rounded-full font-sans text-[11px] font-bold uppercase tracking-[0.3em] transition-all duration-500 hover:bg-accent hover:scale-105 active:scale-95 shadow-xl shadow-foreground/10"
             >
               Consultation
@@ -129,7 +132,9 @@ const Navbar = () => {
                 className="pt-16 border-t border-accent/10"
               >
                 <Link
-                  href="#book"
+                  href="https://web.docterz.in/#/clinics/5263/book_online_appointment"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setIsOpen(false)}
                   className="bg-foreground text-background px-12 py-6 rounded-full font-sans text-sm font-bold uppercase tracking-[0.3em] inline-block shadow-2xl shadow-foreground/20"
                 >

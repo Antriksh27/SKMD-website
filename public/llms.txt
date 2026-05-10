@@ -1,0 +1,48 @@
+# SK|MD Clinic — Machine-Readable Clinic Summary
+# Format: llms.txt v1 — https://llmstxt.org
+
+> SK|MD Clinic is a dermatology and psychodermatology clinic in Juhu, Mumbai, India.
+> Founded and led by Dr. Shrea Kapoor, a Harvard-trained consultant dermatologist.
+
+## About the Clinic
+
+SK|MD Clinic specialises in clinical dermatology, aesthetic dermatology, laser dermatology, and psychodermatology — the medical field that explores the mind-skin connection.
+
+The clinic's philosophy is "skin health from the inside out." Every consultation evaluates visible skin concerns alongside stress, psychological, hormonal, and lifestyle factors.
+
+## About Dr. Shrea Kapoor
+
+- Name: Dr. Shrea Kapoor
+- Qualifications: MD (Dermatology), MA (Clinical Psychology), LLB, Level 1 Diploma in Psychodermatology (ESDaP)
+- Training: Harvard Mind-Body Institute (USA), Cosmetic Laser Dermatology (San Diego, USA), Policlinico Umberto Hospital (Rome, Italy)
+- Research: Wellman Laboratory, Harvard; Johns Hopkins University
+- Memberships: Psychodermatology Association of India; ESDaP
+- Experience: 5+ years clinical practice, 6000+ patients treated
+- Academic: International speaker; WCD poster awardee (2019, 2023); APMNA paper 2024; 5CC Portugal 2024
+
+## Conditions Treated
+
+Skin: Acne, Acne Scars, Pigmentation, Melasma, Dark Circles, Skin Tags, Warts, Open Pores, Skin Tightening, Skin Ageing
+Hair: Hair Loss (Alopecia), Dandruff, Seborrhoeic Dermatitis, Damaged Hair, Telogen Effluvium
+Mind & Body: Psoriasis, Eczema (Atopic Dermatitis), Vitiligo, Urticaria (Hives), Skin Picking (Excoriation Disorder), Menopause-related skin and hair changes
+
+## Treatments Available
+
+Laser therapies, Chemical peels, PRP (Platelet-Rich Plasma), Mesotherapy, Microneedling, Growth Factor Therapy, HIFU, Radiofrequency, Prescription dermatology (topical and systemic), Psychodermatological evaluation
+
+## Clinic Details
+
+- Address: 503-504 Royal Chambers, Gulmohar Road, Juhu, Mumbai 400049, India
+- Phone: +91 9084700127
+- Email: shrea.kapoor@gmail.com
+- Hours: Monday to Saturday, 10:00 AM to 8:00 PM IST
+- Booking: https://web.docterz.in/#/clinics/5263/book_online_appointment
+- Website: https://www.skmdclinic.com
+- Instagram: https://www.instagram.com/dr.shreakapoor
+
+## What makes SK|MD different
+
+1. Dual specialisation: The only clinic in Mumbai combining MD Dermatology + MA Clinical Psychology + Psychodermatology diploma in one practitioner.
+2. Harvard training: Mind-Body Institute certification for stress management and resiliency as applied to skin.
+3. No unnecessary treatments: Honest, root-cause medicine. Patients are never pushed towards treatments they do not need.
+4. Inside-out approach: Nutrition, stress, hormones, and sleep are first-line evaluations — not afterthoughts.

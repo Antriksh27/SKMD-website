@@ -4,13 +4,13 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 
 const logos = [
-  "/logos/1.png",
-  "/logos/2.png",
-  "/logos/3.png",
-  "/logos/4.png",
-  "/logos/5.png",
-  "/logos/6.png",
-  "/logos/7.png",
+  { src: '/logos/1.png', alt: 'Logo 1', className: 'scale-150' },
+  { src: '/logos/2.png', alt: 'Logo 2', className: 'scale-100' },
+  { src: '/logos/3.png', alt: 'Logo 3', className: 'scale-100' },
+  { src: '/logos/4.png', alt: 'Logo 4', className: 'scale-100' },
+  { src: '/logos/5.png', alt: 'Logo 5', className: 'scale-150' },
+  { src: '/logos/6.png', alt: 'Logo 6', className: 'scale-100' },
+  { src: '/logos/7.png', alt: 'Logo 7', className: 'scale-100' },
 ];
 
 const Marquee = () => {
@@ -24,19 +24,18 @@ const Marquee = () => {
         animate={{ x: ['0%', '-100%'] }}
         transition={{ 
           repeat: Infinity, 
-          duration: 35, 
+          duration: 40, 
           ease: "linear" 
         }}
       >
         {logos.map((logo, index) => (
-          <div key={index} className="flex items-center mx-8 md:mx-12 hover:scale-105 transition-transform duration-500">
-            <div className="relative h-20 w-32 md:h-28 md:w-44">
+          <div key={index} className="flex items-center justify-center mx-8 md:mx-16 hover:scale-105 transition-transform duration-500">
+            <div className="relative w-32 h-16 md:w-40 md:h-20 lg:w-48 lg:h-24 flex items-center justify-center">
               <Image 
-                src={logo} 
-                alt={`Partner Logo ${index + 1}`}
-                fill
-                className="object-contain"
-                unoptimized
+                src={logo.src} 
+                alt={logo.alt} 
+                fill 
+                className={`object-contain ${logo.className || ''}`} 
               />
             </div>
           </div>
@@ -49,19 +48,18 @@ const Marquee = () => {
         animate={{ x: ['0%', '-100%'] }}
         transition={{ 
           repeat: Infinity, 
-          duration: 35, 
+          duration: 40, 
           ease: "linear" 
         }}
       >
         {logos.map((logo, index) => (
-          <div key={`duplicate-${index}`} className="flex items-center mx-8 md:mx-12 hover:scale-105 transition-transform duration-500">
-            <div className="relative h-20 w-32 md:h-28 md:w-44">
+          <div key={`duplicate-${index}`} className="flex items-center justify-center mx-8 md:mx-16 hover:scale-105 transition-transform duration-500">
+            <div className="relative w-32 h-16 md:w-40 md:h-20 lg:w-48 lg:h-24 flex items-center justify-center">
               <Image 
-                src={logo} 
-                alt={`Partner Logo Duplicate ${index + 1}`}
-                fill
-                className="object-contain"
-                unoptimized
+                src={logo.src} 
+                alt={logo.alt} 
+                fill 
+                className={`object-contain ${logo.className || ''}`} 
               />
             </div>
           </div>

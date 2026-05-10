@@ -29,17 +29,17 @@ const Footer = () => {
             <div className="space-y-8">
               <h4 className="font-sans text-[11px] uppercase tracking-[0.4em] font-bold text-accent">Practice</h4>
               <ul className="space-y-4 text-[11px] uppercase tracking-[0.3em] text-background/60 font-medium">
-                <li><Link href="#about" className="hover:text-accent transition-colors duration-500">Dr. Shrea Kapoor</Link></li>
-                <li><Link href="#services" className="hover:text-accent transition-colors duration-500">The Three Pillars</Link></li>
-                <li><Link href="#results" className="hover:text-accent transition-colors duration-500">Clinical Archive</Link></li>
+                <li><Link href="/about" className="hover:text-accent transition-colors duration-500">Dr. Shrea Kapoor</Link></li>
+                <li><Link href="/services" className="hover:text-accent transition-colors duration-500">The Three Pillars</Link></li>
+                <li><Link href="/results" className="hover:text-accent transition-colors duration-500">Clinical Archive</Link></li>
               </ul>
             </div>
             <div className="space-y-8">
               <h4 className="font-sans text-[11px] uppercase tracking-[0.4em] font-bold text-accent">Connect</h4>
               <ul className="space-y-4 text-[11px] uppercase tracking-[0.3em] text-background/60 font-medium">
-                <li><Link href="#workshop" className="hover:text-accent transition-colors duration-500">Mind-Body Series</Link></li>
+                <li><Link href="/contact" className="hover:text-accent transition-colors duration-500">Contact Clinic</Link></li>
                 <li><Link href="https://www.instagram.com/dr.shreakapoor" target="_blank" className="hover:text-accent transition-colors duration-500">Instagram</Link></li>
-                <li><Link href="mailto:shrea.kapoor@gmail.com" className="hover:text-accent transition-colors duration-500">Consultation</Link></li>
+                <li><Link href="https://web.docterz.in/#/clinics/5263/book_online_appointment" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors duration-500">Book Appointment</Link></li>
               </ul>
             </div>
             <div className="space-y-8 col-span-2 md:col-span-1">

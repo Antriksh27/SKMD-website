@@ -50,9 +50,9 @@ export const metadata: Metadata = {
       'Where dermatology meets the mind. Expert skin care rooted in science, psychology, and compassion — by Dr. Shrea Kapoor, Mumbai.',
     images: [
       {
-        url: 'https://images.pexels.com/photos/3985329/pexels-photo-3985329.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        url: 'https://www.skmdclinic.com/og-image.jpg',
         width: 1200,
-        height: 800,
+        height: 630,
         alt: 'SK|MD Clinic – Mindful Dermatology',
       },
     ],
@@ -64,41 +64,38 @@ export const metadata: Metadata = {
     title: 'SK|MD Clinic – Mindful Dermatology',
     description: 'Expert dermatology, laser, and psychodermatology care in Juhu, Mumbai.',
     images: [
-      'https://images.pexels.com/photos/3985329/pexels-photo-3985329.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://www.skmdclinic.com/og-image.jpg',
     ],
   },
+  metadataBase: new URL('https://www.skmdclinic.com'),
 };
 
 const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Dermatology',
-  name: 'SK|MD Clinic',
-  alternateName: 'SKMD Clinic',
-  description:
-    'Mindful dermatology clinic combining medical, laser, and aesthetic dermatology with clinical psychology.',
-  url: 'https://www.skmdclinic.com',
-  telephone: '+919084700127',
-  email: 'shrea.kapoor@gmail.com',
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: '503-504 Royal Chambers, Gulmohar Rd, Juhu',
-    addressLocality: 'Mumbai',
-    postalCode: '400049',
-    addressCountry: 'IN',
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "SK|MD Clinic",
+  "description": "SK|MD Clinic offers expert dermatology, laser, aesthetic, and psychodermatology care in Juhu, Mumbai. Dr. Shrea Kapoor combines medical science with clinical psychology for whole-person skin health.",
+  "url": "https://www.skmdclinic.com",
+  "telephone": "+919084700127",
+  "email": "shrea.kapoor@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "503-504 Royal Chambers, Gulmohar Road, Juhu",
+    "addressLocality": "Mumbai",
+    "addressRegion": "Maharashtra",
+    "postalCode": "400049",
+    "addressCountry": "IN"
   },
-  openingHoursSpecification: {
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-    opens: '10:00',
-    closes: '20:00',
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "10:00",
+    "closes": "20:00"
   },
-  medicalSpecialty: ['Dermatology', 'Psychodermatology'],
-  physician: {
-    '@type': 'Physician',
-    name: 'Dr. Shrea Kapoor',
-    description: 'MD, MA, LLB – Specialist in Dermatology and Psychodermatology',
-    alumniOf: 'Harvard Mind-Body Institute',
-  },
+  "medicalSpecialty": ["Dermatology", "Psychodermatology"],
+  "sameAs": [
+    "https://www.instagram.com/dr.shreakapoor"
+  ]
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -102,7 +102,7 @@ export function Contact() {
 
               {/* Booking Button */}
               <a
-                href="https://www.docterz.com"
+                href="https://web.docterz.in/#/clinics/5263/book_online_appointment"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block w-full text-center bg-accent text-background px-10 py-5 rounded-full font-sans uppercase text-[10px] tracking-[0.3em] font-bold shadow-xl shadow-accent/10 hover:bg-accent/90 transition-all duration-500"

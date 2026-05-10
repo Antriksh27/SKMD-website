@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 
 const stats = [
@@ -37,12 +37,13 @@ function AnimatedNumber({ target, suffix }: { target: number; suffix: string }) 
             setCount(current);
 
             if (frame === totalFrames) {
+              setCount(target);
               clearInterval(counter);
             }
           }, frameDuration);
         }
       },
-      { threshold: 0.5 }
+      { threshold: 0.1 }
     );
 
     observer.observe(el);
@@ -57,11 +58,36 @@ function AnimatedNumber({ target, suffix }: { target: number; suffix: string }) 
 }
 
 export function Stats() {
-  const bezier = [0.22, 1, 0.36, 1];
+  const sectionRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start end", "end start"]
+  });
+
+  const yValue = useTransform(scrollYProgress, [0, 1], ["-20%", "20%"]);
+  const y = useSpring(yValue, { stiffness: 100, damping: 30, restDelta: 0.001 });
 
   return (
-    <section className="py-12 lg:py-20 bg-foreground relative z-10 overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none">
+    <section 
+      ref={sectionRef}
+      className="py-12 lg:py-20 bg-[#FDF9F6] relative z-10 overflow-hidden"
+    >
+      {/* Fixed Background Image */}
+      <div 
+        className="absolute inset-0 z-0 opacity-40"
+        style={{ 
+          backgroundImage: 'url("/Image May 10, 2026, 12_52_54 PM.png")',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed',
+          backgroundRepeat: 'no-repeat'
+        }}
+      />
+
+      {/* Sage Green Tint Overlay */}
+      <div className="absolute inset-0 bg-accent opacity-10 z-0" />
+
+      <div className="absolute top-0 left-0 w-full h-full opacity-[0.05] pointer-events-none z-10">
          <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-accent rounded-full blur-[120px]" />
          <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-accent rounded-full blur-[120px]" />
       </div>
@@ -77,13 +103,13 @@ export function Stats() {
               transition={{ duration: 1.2, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
               className="flex flex-col items-center text-center group"
             >
-              <h1 className="text-background">
+              <h1 className="text-foreground">
                 <AnimatedNumber target={value} suffix={suffix} />
               </h1>
-              <h4 className="text-accent mb-4">
+              <h4 className="text-accent mb-4 font-bold">
                 {label}
               </h4>
-              <p className="text-background/50 text-body max-w-[200px]">
+              <p className="text-foreground/70 text-body max-w-[200px]">
                 {desc}
               </p>
             </motion.div>

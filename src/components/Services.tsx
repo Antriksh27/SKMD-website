@@ -1,6 +1,8 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import React, { useRef } from 'react';
+import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
+import { Check } from 'lucide-react';
 
 const services = [
   {
@@ -39,14 +41,185 @@ const services = [
   },
 ];
 
+const PortfolioItem = ({ service, index, isReversed = false }: { service: any, index: number, isReversed?: boolean }) => {
+  const containerRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end start"]
+  });
+
+  const springConfig = { stiffness: 100, damping: 30, restDelta: 0.001 };
+  
+  // Parallax for image: moves slightly
+  const yImage = useSpring(useTransform(scrollYProgress, [0, 1], [50, -50]), springConfig);
+  // Parallax for text: moves in opposite direction
+  const yText = useSpring(useTransform(scrollYProgress, [0, 1], [-30, 30]), springConfig);
+  // Scale effect for image
+  const scale = useSpring(useTransform(scrollYProgress, [0, 0.5, 1], [0.95, 1.05, 0.95]), springConfig);
+  // Opacity fade
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0.6, 1, 1, 0.6]);
+
+  return (
+    <div ref={containerRef} className="flex flex-col md:flex-row items-center justify-center gap-12 md:gap-20 lg:gap-32 relative">
+      {isReversed ? (
+        <>
+          {/* Text Container (Left) */}
+          <motion.div 
+            initial={{ opacity: 0, x: -50, filter: 'blur(10px)' }}
+            whileInView={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+            className="w-full md:w-[45%] z-10"
+          >
+            <motion.div style={{ y: yText }} className="space-y-10">
+                <div className="space-y-6">
+                <div className="inline-flex items-center bg-white rounded-full px-5 py-2 shadow-sm border border-accent/5">
+                    <span className="text-[10px] text-accent font-heading">{service.category || 'Specialized'}</span>
+                </div>
+                <h3 className="text-foreground leading-tight">
+                    {service.title.split(' ')[0]} <br /> <span className="text-accent font-accent">{service.title.split(' ').slice(1).join(' ')}</span>
+                </h3>
+                <div className="w-12 h-[1px] bg-accent/40" />
+                </div>
+                <p className="text-body text-foreground/70 max-w-sm">
+                {service.description || 'Advanced therapeutic approaches integrated with clinical precision and holistic wellness.'}
+                </p>
+                
+                {index < 2 ? (
+                    <div className="pt-4">
+                        <button className="inline-flex items-center justify-center px-8 py-4 bg-foreground text-background font-sans text-[10px] font-bold uppercase tracking-[0.2em] rounded-full hover:bg-accent transition-all duration-500">
+                            {index === 0 ? 'Explore Treatments' : 'View Procedures'}
+                        </button>
+                    </div>
+                ) : (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-16 pt-4">
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Psychodermatology</h4>
+                        <p className="text-xs text-foreground/60 font-body">The Mind-Skin Connection</p>
+                        </div>
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Hair Restoration</h4>
+                        <p className="text-xs text-foreground/60 font-body">Follicular Health</p>
+                        </div>
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Skin Resilience</h4>
+                        <p className="text-xs text-foreground/60 font-body">Barrier Optimization</p>
+                        </div>
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Acne Scarring</h4>
+                        <p className="text-xs text-foreground/60 font-body">Texture Correction</p>
+                        </div>
+                    </div>
+                )}
+            </motion.div>
+          </motion.div>
+
+          <motion.div 
+            initial={{ opacity: 0, x: 50, filter: 'blur(10px)' }}
+            whileInView={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 1.2, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="w-full md:w-[45%] z-0"
+          >
+            <motion.div 
+                style={{ y: yImage, scale, opacity }}
+                className="aspect-[4/5] relative overflow-hidden rounded-t-[10rem] md:rounded-t-full border border-accent/10 shadow-2xl"
+            >
+                <img src={service.image || "https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=1200"} className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-1000" alt="" />
+                <div className="absolute top-12 right-12 text-right text-white z-20">
+                <span className="text-[12px] uppercase tracking-[0.4em] font-medium opacity-80">0{index + 1}</span>
+                </div>
+                <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl -z-10" />
+            </motion.div>
+          </motion.div>
+        </>
+      ) : (
+        <>
+          {/* Image Container (Left) */}
+          <motion.div 
+            initial={{ opacity: 0, x: -50, filter: 'blur(10px)' }}
+            whileInView={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+            className="w-full md:w-[45%] z-0"
+          >
+            <motion.div 
+                style={{ y: yImage, scale, opacity }}
+                className="aspect-[4/5] relative overflow-hidden rounded-t-[10rem] md:rounded-t-full border border-accent/10 shadow-2xl"
+            >
+                <img src={service.image || "https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=1200"} className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-1000" alt="" />
+                <div className="absolute top-12 left-12 text-white z-20">
+                <span className="text-[12px] uppercase tracking-[0.4em] font-medium opacity-80">0{index + 1}</span>
+                </div>
+                <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl -z-10" />
+            </motion.div>
+          </motion.div>
+          
+          {/* Text Container (Right) */}
+          <motion.div 
+            initial={{ opacity: 0, x: 50, filter: 'blur(10px)' }}
+            whileInView={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 1.2, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="w-full md:w-[45%] z-10"
+          >
+            <motion.div style={{ y: yText }} className="space-y-10">
+                <div className="space-y-6">
+                <div className="inline-flex items-center bg-white rounded-full px-5 py-2 shadow-sm border border-accent/5">
+                    <span className="text-[10px] text-accent font-heading">{service.category || 'Specialized'}</span>
+                </div>
+                <h3 className="text-foreground leading-tight">
+                    {service.title.split(' ')[0]} <br /> <span className="text-accent font-accent">{service.title.split(' ').slice(1).join(' ')}</span>
+                </h3>
+                <div className="w-12 h-[1px] bg-accent/40" />
+                </div>
+                <p className="text-body text-foreground/90 max-w-sm">
+                {service.description || 'Advanced therapeutic approaches integrated with clinical precision and holistic wellness.'}
+                </p>
+                
+                {index < 2 ? (
+                    <div className="pt-4">
+                        <button className="inline-flex items-center justify-center px-8 py-4 bg-foreground text-background font-sans text-[10px] font-bold uppercase tracking-[0.2em] rounded-full hover:bg-accent transition-all duration-500">
+                            {index === 0 ? 'Explore Treatments' : 'View Procedures'}
+                        </button>
+                    </div>
+                ) : (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-16 pt-4">
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Psychodermatology</h4>
+                        <p className="text-xs text-foreground/60 font-body">The Mind-Skin Connection</p>
+                        </div>
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Hair Restoration</h4>
+                        <p className="text-xs text-foreground/60 font-body">Follicular Health</p>
+                        </div>
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Skin Resilience</h4>
+                        <p className="text-xs text-foreground/60 font-body">Barrier Optimization</p>
+                        </div>
+                        <div className="space-y-3">
+                        <h4 className="text-sm text-foreground font-heading">Acne Scarring</h4>
+                        <p className="text-xs text-foreground/60 font-body">Texture Correction</p>
+                        </div>
+                    </div>
+                )}
+            </motion.div>
+          </motion.div>
+        </>
+      )}
+    </div>
+
+  );
+};
+
 const Services = () => {
   return (
-    <section id="services" className="min-h-screen py-24 lg:py-40 bg-background text-foreground relative overflow-hidden">
+    <section id="services" className="min-h-[80vh] py-16 lg:py-24 bg-[#F7F8F9] text-foreground relative overflow-hidden">
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '40px 40px' }} />
       <div className="container mx-auto px-6 md:px-12 lg:px-20">
         
         {/* Section Header */}
-        <div className="max-w-4xl mb-24 lg:mb-32 relative">
-          <div className="absolute -top-10 left-0 w-20 h-[1px] bg-accent/40" />
+        <div className="max-w-4xl mb-16 lg:mb-20 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -64,135 +237,15 @@ const Services = () => {
           </motion.div>
         </div>
 
-        {/* Staggered Editorial Blocks */}
-        <div className="max-w-7xl mx-auto space-y-32 lg:space-y-48">
-          {/* Block 1 */}
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-24 relative">
-            <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full lg:w-[45%] aspect-[4/5] relative overflow-hidden rounded-sm border border-accent/10 shadow-sm"
-            >
-              <img src={services[0].image} className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-1000" alt="" />
-              <div className="absolute top-8 left-8 text-white z-20">
-                <span className="text-[10px] uppercase tracking-[0.4em] font-medium opacity-80">01</span>
-              </div>
-            </motion.div>
-            
-            <motion.div 
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3, duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full lg:w-[45%] space-y-10"
-            >
-              <div className="space-y-6">
-                <div className="inline-flex items-center bg-white rounded-full px-5 py-2 shadow-sm border border-accent/5">
-                   <span className="text-[10px] text-accent font-heading">Skin Health</span>
-                </div>
-                <h3 className="text-foreground">
-                  Clinical <br /> <span className="text-accent font-accent">Dermatology</span>
-                </h3>
-                <div className="w-12 h-[1px] bg-accent/40" />
-              </div>
-              <p className="text-body text-foreground/70 max-w-sm">
-                Expert management of complex skin conditions with a rigorous focus on clinical resilience and long-term health.
-              </p>
-              <div className="pt-4">
-                <button className="inline-flex items-center justify-center px-8 py-4 bg-foreground text-background font-sans text-[10px] font-bold uppercase tracking-[0.2em] rounded-full hover:bg-accent transition-all duration-500">Explore Treatments</button>
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Block 2 */}
-          <div className="flex flex-col lg:flex-row-reverse items-center justify-between gap-12 lg:gap-24 relative">
-            <motion.div 
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full lg:w-[45%] aspect-[4/5] relative overflow-hidden rounded-sm border border-accent/10 shadow-sm"
-            >
-              <img src={services[1].image} className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-1000" alt="" />
-              <div className="absolute top-8 right-8 text-white z-20 text-right">
-                <span className="text-[10px] uppercase tracking-[0.4em] font-medium opacity-80">02</span>
-              </div>
-            </motion.div>
-            
-            <motion.div 
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3, duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full lg:w-[45%] space-y-10 lg:text-right flex flex-col lg:items-end"
-            >
-              <div className="space-y-6">
-                <div className="inline-flex items-center bg-white rounded-full px-5 py-2 shadow-sm border border-accent/5">
-                   <span className="text-[10px] text-accent font-heading">Advanced Tech</span>
-                </div>
-                <h3 className="text-foreground">
-                  Aesthetic <br /> <span className="text-accent font-accent">Artistry</span>
-                </h3>
-                <div className="w-12 h-[1px] bg-accent/40 lg:ml-auto" />
-              </div>
-              <p className="text-body text-foreground/70 max-w-sm">
-                Bespoke laser therapies and structural rejuvenation protocols designed to refine your unique features with clinical precision.
-              </p>
-              <div className="pt-4">
-                <button className="inline-flex items-center justify-center px-8 py-4 bg-foreground text-background font-sans text-[10px] font-bold uppercase tracking-[0.2em] rounded-full hover:bg-accent transition-all duration-500">View Procedures</button>
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Block 3 - Specialized Modalities */}
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-24 relative pb-24">
-            <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full lg:w-[45%] aspect-[4/5] relative overflow-hidden rounded-sm border border-accent/10 bg-accent/5 shadow-sm"
-            >
-              <img src="https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=1200" className="w-full h-full object-cover opacity-80 grayscale" alt="" />
-              <div className="absolute inset-0 bg-accent/10 mix-blend-multiply" />
-            </motion.div>
-            
-            <motion.div 
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3, duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full lg:w-[45%] space-y-12"
-            >
-              <div className="space-y-6">
-                <h3 className="text-foreground">
-                  Specialized <br /> <span className="text-accent font-accent">Modalities</span>
-                </h3>
-                <div className="w-12 h-[1px] bg-accent/40" />
-              </div>
-              
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-16">
-                <div className="space-y-3">
-                  <h4 className="text-sm text-foreground font-heading">Psychodermatology</h4>
-                  <p className="text-xs text-foreground/60 font-body">The Mind-Skin Connection</p>
-                </div>
-                <div className="space-y-3">
-                  <h4 className="text-sm text-foreground font-heading">Hair Restoration</h4>
-                  <p className="text-xs text-foreground/60 font-body">Follicular Health</p>
-                </div>
-                <div className="space-y-3">
-                  <h4 className="text-sm text-foreground font-heading">Skin Resilience</h4>
-                  <p className="text-xs text-foreground/60 font-body">Barrier Optimization</p>
-                </div>
-                <div className="space-y-3">
-                  <h4 className="text-sm text-foreground font-heading">Acne Scarring</h4>
-                  <p className="text-xs text-foreground/60 font-body">Texture Correction</p>
-                </div>
-              </div>
-            </motion.div>
-          </div>
+        {/* Staggered Editorial Blocks with Parallax */}
+        <div className="max-w-7xl mx-auto space-y-20 lg:space-y-32 pb-16">
+            <PortfolioItem service={services[0]} index={0} />
+            <PortfolioItem service={services[1]} index={1} isReversed />
+            <PortfolioItem service={{ 
+                title: 'Specialized Modalities', 
+                category: 'Clinical Excellence',
+                image: 'https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=1200'
+            }} index={2} />
         </div>
       </div>
     </section>
@@ -200,3 +253,4 @@ const Services = () => {
 };
 
 export default Services;
+

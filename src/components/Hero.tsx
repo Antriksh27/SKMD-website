@@ -20,9 +20,10 @@ const Hero = () => {
       ]}
       callToAction={{
         text: "Schedule Consultation",
-        href: "#book",
+        href: "https://web.docterz.in/#/clinics/5263/book_online_appointment",
       }}
-      backgroundImage="/prof-dr-blue.avif"
+      backgroundImage="/untitled-design-2.png"
+      sectionBackgroundImage="/hero-bg.png"
       className="" 
     />
   );

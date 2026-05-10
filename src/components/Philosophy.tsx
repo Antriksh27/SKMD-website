@@ -1,6 +1,7 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import React, { useRef } from 'react';
+import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 
 const pillars = [
   {
@@ -26,56 +27,85 @@ const pillars = [
 ];
 
 export function Philosophy() {
+  const sectionRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start end", "end start"]
+  });
+
+  const springProgress = useSpring(scrollYProgress, { stiffness: 100, damping: 30, restDelta: 0.001 });
+  
+  // Parallax for the header content
+  const headerY = useTransform(springProgress, [0, 0.5], [50, 0]);
+  const headerOpacity = useTransform(springProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
+
   return (
     <section
+      ref={sectionRef}
       id="philosophy"
-      className="min-h-screen flex items-center py-24 bg-background text-foreground relative overflow-hidden"
+      className="py-16 lg:py-24 bg-offwhite text-foreground relative"
     >
+      {/* Dynamic Background Element */}
+      <motion.div 
+        style={{ 
+            scale: useTransform(springProgress, [0, 1], [0.8, 1.2]),
+            opacity: useTransform(springProgress, [0, 0.5, 1], [0.03, 0.07, 0.03])
+        }}
+        className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-accent rounded-full -z-0 pointer-events-none"
+      />
+
       <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
-        <div className="grid lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
           
           {/* Left Column: Asymmetric Sticky Header */}
           <div className="lg:col-span-5 relative">
             <div className="lg:sticky lg:top-32">
               <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                className="mb-8"
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 1.5 }}
+                className="mb-6"
               >
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-6 h-[1px] bg-accent" />
-                  <p className="font-sans text-[10px] md:text-[11px] tracking-[0.4em] uppercase text-accent font-medium">
-                  The SK|MD Approach
-                </p>
-                </div>
-                <h2 className="font-sans text-4xl md:text-5xl lg:text-6xl text-foreground font-light leading-[1.1] tracking-[0.05em] uppercase mb-8">
+
+                <h2 className="font-sans text-3xl md:text-4xl lg:text-5xl text-foreground font-light leading-[1.05] tracking-[0.05em] uppercase mb-6">
                   Skin health is
                   <br />
-                  <span className="text-accent italic normal-case">whole-body health</span>
+                  <span className="text-accent italic normal-case block mt-1">whole-body health</span>
                 </h2>
-                <p className="font-sans text-foreground/70 leading-[1.6] text-sm md:text-base font-light max-w-sm">
-                  Psychodermatology is the bridge between the mind and the skin. At SK|MD Clinic,
-                  it is not a specialty add-on — it is the foundation of every consultation.
-                </p>
+                <div className="space-y-4">
+                    <p className="font-sans text-foreground/70 leading-[1.6] text-xs md:text-sm font-light max-w-sm">
+                    Psychodermatology is the bridge between the mind and the skin. At SK|MD Clinic,
+                    it is not a specialty add-on — it is the foundation of every consultation.
+                    </p>
+                    <motion.div 
+                        initial={{ scaleX: 0 }}
+                        whileInView={{ scaleX: 1 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 1.5, delay: 0.8 }}
+                        className="w-16 h-[1px] bg-accent/30 origin-left"
+                    />
+                </div>
               </motion.div>
 
               {/* Quote positioned asymmetrically */}
               <motion.div 
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                className="mt-8 pt-6 border-t border-charcoal/10 max-w-sm hidden lg:block"
+                transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                className="mt-8 pt-6 border-t border-accent/10 max-w-sm hidden lg:block"
               >
                 <blockquote className="relative">
-                  <span className="absolute -top-4 -left-4 font-serif text-5xl text-accent/20">"</span>
-                  <p className="font-serif text-lg text-charcoal font-light italic leading-snug relative z-10">
+                  <span className="absolute -top-3 -left-4 font-serif text-5xl text-accent/10">"</span>
+                  <p className="font-serif text-lg text-foreground font-light italic leading-relaxed relative z-10">
                     The skin speaks the language the mind cannot always articulate. We listen to both.
                   </p>
-                  <footer className="mt-4 font-sans text-[8px] uppercase tracking-[0.2em] text-foreground/40 font-bold">
-                    — Dr. Shrea Kapoor
+                  <footer className="mt-4 flex items-center gap-3">
+                    <div className="w-3 h-[1px] bg-accent/40" />
+                    <span className="font-sans text-[8px] uppercase tracking-[0.2em] text-foreground/40 font-bold">
+                        Dr. Shrea Kapoor
+                    </span>
                   </footer>
                 </blockquote>
               </motion.div>
@@ -83,30 +113,54 @@ export function Philosophy() {
           </div>
 
           {/* Right Column: Premium Editorial List */}
-          <div className="lg:col-span-7 pt-4 lg:pt-0">
+          <div className="lg:col-span-7 pt-2 lg:pt-0">
             <div className="flex flex-col">
               {pillars.map(({ number, title, body }, i) => (
                 <motion.div
                   key={number}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  transition={{ delay: i * 0.15, duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                  className={`group flex flex-col md:flex-row gap-6 md:gap-10 items-start py-6 md:py-8 border-t border-charcoal/10 transition-colors duration-500 hover:bg-[#F4F3F0]/40 px-4 -mx-4 rounded-sm ${i === pillars.length - 1 ? 'border-b' : ''}`}
+                  initial={{ opacity: 0, y: 50, filter: 'blur(10px)' }}
+                  whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+                  viewport={{ once: false, margin: "-20% 0px -20% 0px" }}
+                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                  className={`group relative flex flex-col md:flex-row gap-4 md:gap-8 items-start py-6 md:py-10 border-t border-accent/5 transition-all duration-700 hover:bg-accent/[0.02] px-4 -mx-4 rounded-sm ${i === pillars.length - 1 ? 'border-b' : ''}`}
                 >
-                  {/* Numeral */}
-                  <div className="font-serif text-2xl text-accent/50 group-hover:text-accent transition-colors duration-500 min-w-[2.5rem] pt-1">
-                    {number}
+                  {/* Numeral with hover effect */}
+                  <div className="relative pt-1">
+                    <span className="font-serif text-2xl text-accent/30 group-hover:text-accent group-hover:scale-110 transition-all duration-500 block">
+                        {number}
+                    </span>
+                    <motion.div 
+                        initial={{ scaleX: 0 }}
+                        whileInView={{ scaleX: 1 }}
+                        viewport={{ once: false }}
+                        transition={{ duration: 1, delay: 0.2 }}
+                        className="absolute -bottom-1 left-0 h-[1px] bg-accent origin-left"
+                    />
                   </div>
                   
                   {/* Content */}
-                  <div className="space-y-2 flex-1">
-                    <h3 className="font-serif text-xl md:text-2xl text-charcoal tracking-tight group-hover:text-accent transition-colors duration-500">
+                  <div className="space-y-3 flex-1">
+                    <motion.h3 
+                      initial={{ opacity: 0, x: -10 }}
+                      whileInView={{ opacity: 1, x: 0 }}
+                      transition={{ duration: 0.6, delay: 0.1 }}
+                      className="font-sans uppercase tracking-[0.1em] text-lg md:text-xl text-foreground font-light group-hover:text-accent transition-colors duration-500"
+                    >
                       {title}
-                    </h3>
-                    <p className="font-sans text-xs md:text-sm text-foreground/60 leading-relaxed font-light">
+                    </motion.h3>
+                    <motion.p 
+                      initial={{ opacity: 0 }}
+                      whileInView={{ opacity: 1 }}
+                      transition={{ duration: 0.6, delay: 0.2 }}
+                      className="font-sans text-xs md:text-sm text-foreground/60 leading-relaxed font-light max-w-xl"
+                    >
                       {body}
-                    </p>
+                    </motion.p>
+                  </div>
+
+                  {/* Geometric accent */}
+                  <div className="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none hidden md:block">
+                     <div className="w-1 h-1 rounded-full bg-accent/40" />
                   </div>
                 </motion.div>
               ))}
@@ -118,15 +172,18 @@ export function Philosophy() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 1 }}
-              className="mt-12 pt-8 border-t border-charcoal/10 lg:hidden px-4"
+              className="mt-16 pt-10 border-t border-accent/10 lg:hidden px-4"
             >
               <blockquote className="relative">
-                <span className="absolute -top-6 -left-4 font-serif text-6xl text-accent/20">"</span>
-                <p className="font-serif text-xl text-charcoal font-light italic leading-snug relative z-10">
+                <span className="absolute -top-6 -left-4 font-serif text-7xl text-accent/10">"</span>
+                <p className="font-serif text-2xl text-foreground font-light italic leading-snug relative z-10">
                   The skin speaks the language the mind cannot always articulate. We listen to both.
                 </p>
-                <footer className="mt-4 font-sans text-[9px] uppercase tracking-[0.2em] text-foreground/40 font-bold">
-                  — Dr. Shrea Kapoor
+                <footer className="mt-6 flex items-center gap-4">
+                  <div className="w-4 h-[1px] bg-accent/40" />
+                  <span className="font-sans text-[10px] uppercase tracking-[0.3em] text-foreground/40 font-bold">
+                    Dr. Shrea Kapoor
+                  </span>
                 </footer>
               </blockquote>
             </motion.div>
@@ -136,3 +193,4 @@ export function Philosophy() {
     </section>
   );
 }
+

@@ -37,7 +37,7 @@ const Navbar1 = () => {
       >
         <div className="flex items-center">
           <motion.div
-            className="font-sans font-bold text-2xl tracking-[0.3em] text-foreground mr-10 cursor-pointer"
+            className="font-ovo text-2xl tracking-[0.3em] text-foreground mr-10 cursor-pointer"
             whileHover={{ scale: 1.02 }}
           >
             <Link href="/">

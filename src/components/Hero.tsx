@@ -11,19 +11,17 @@ const Hero = () => {
           Mindful Dermatology
         </>
       }
-      subtitle="Excellence in Clinical & Psychodermatological Care"
       benefits={[
         "Mind-Body Clinical Approach",
         "Harvard-Trained Excellence",
-        "Personalized Skin Biology",
-        "Psychodermatology Focused"
+        "Personalized Skin Biology"
       ]}
       callToAction={{
         text: "Schedule Consultation",
         href: "https://web.docterz.in/#/clinics/5263/book_online_appointment",
       }}
       backgroundImage="/untitled-design-2.png"
-      sectionBackgroundImage="/hero-bg.png"
+      sectionBackgroundImage="/hero-bg-chatgpt.png"
       className="" 
     />
   );

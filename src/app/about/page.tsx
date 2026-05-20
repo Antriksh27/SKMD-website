@@ -79,7 +79,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           <div className="relative aspect-[3/4] w-full rounded-t-full overflow-hidden bg-accent/5 border border-accent/10 shadow-2xl">
             <Image 
-              src="/1430ab23-a736-4ca5-a367-2e43ab5bf0dd.jpg"
+              src="/Screenshot 2026-01-16 at 10_02_06 AM.avif"
               alt="Dr. Shrea Kapoor"
               fill
               className="object-cover transition-transform duration-1000 hover:scale-110"

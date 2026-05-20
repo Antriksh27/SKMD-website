@@ -42,7 +42,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link 
             href="/" 
-            className="font-sans font-bold text-2xl tracking-[0.3em] text-foreground z-50"
+            className="font-ovo text-2xl tracking-[0.3em] text-foreground z-50"
           >
             SK<span className="text-accent/60 mx-0.5">|</span>MD
           </Link>

@@ -69,9 +69,9 @@ export function Philosophy() {
               >
 
                 <h2 className="font-sans text-3xl md:text-4xl lg:text-5xl text-foreground font-light leading-[1.05] tracking-[0.05em] uppercase mb-6">
-                  Skin health is
+                  The SK|MD
                   <br />
-                  <span className="text-accent italic normal-case block mt-1">whole-body health</span>
+                  <span className="text-accent italic normal-case block mt-1">Approach</span>
                 </h2>
                 <div className="space-y-4">
                     <p className="font-sans text-foreground/70 leading-[1.6] text-xs md:text-sm font-light max-w-sm">

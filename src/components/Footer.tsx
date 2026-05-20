@@ -16,7 +16,7 @@ const Footer = () => {
         >
           {/* Brand Column */}
           <div className="space-y-8 max-w-sm">
-            <h2 className="font-sans text-4xl tracking-[0.2em] uppercase font-light text-background">
+            <h2 className="font-ovo text-4xl tracking-[0.2em] uppercase text-background">
               SK<span className="text-accent/60 mx-1">|</span>MD
             </h2>
             <p className="font-sans text-[11px] text-background/50 leading-relaxed font-light tracking-widest uppercase">

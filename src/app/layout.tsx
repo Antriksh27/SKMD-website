@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Cormorant_Garamond, DM_Sans, Bodoni_Moda } from 'next/font/google';
+import { Cormorant_Garamond, DM_Sans, Bodoni_Moda, Ovo } from 'next/font/google';
 import './globals.css';
 
 const cormorant = Cormorant_Garamond({
@@ -22,6 +22,13 @@ const dmSans = DM_Sans({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700'],
   variable: '--font-dm-sans',
+  display: 'swap',
+});
+
+const ovo = Ovo({
+  subsets: ['latin'],
+  weight: ['400'],
+  variable: '--font-ovo',
   display: 'swap',
 });
 
@@ -100,7 +107,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${dmSans.variable} ${bodoniModa.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${dmSans.variable} ${bodoniModa.variable} ${ovo.variable}`}>
       <head>
         <script
           type="application/ld+json"

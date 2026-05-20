@@ -6,6 +6,7 @@ module.exports = {
       fontFamily: {
         serif: ['var(--font-cormorant)', 'serif'],
         sans: ['var(--font-dm-sans)', 'sans-serif'],
+        ovo: ['var(--font-ovo)', 'serif'],
       },
         colors: {
           background: '#FFFFFF', // Pure White

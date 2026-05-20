@@ -6,7 +6,7 @@ import { Check } from 'lucide-react';
 interface HeroSectionProps {
   className?: string;
   title: React.ReactNode;
-  subtitle: string;
+  subtitle?: string;
   benefits: string[];
   callToAction: {
     text: string;
@@ -81,11 +81,13 @@ const HeroSection = React.forwardRef<HTMLElement, HeroSectionProps>(
         {/* Left Side: Content */}
         <div className="flex w-full lg:w-[65%] flex-col justify-center px-6 md:px-12 lg:pl-32 lg:pr-12 pt-32 pb-8 relative z-10 h-1/2 lg:h-full">
             <div className="max-w-2xl">
-                <motion.div variants={itemVariants} className="mb-4 lg:mb-4">
-                   <h4 className="text-foreground leading-relaxed text-xs lg:text-sm">
-                      {subtitle}
-                   </h4>
-                </motion.div>
+                {subtitle && (
+                  <motion.div variants={itemVariants} className="mb-4 lg:mb-4">
+                     <h4 className="text-foreground leading-relaxed text-xs lg:text-sm">
+                        {subtitle}
+                     </h4>
+                  </motion.div>
+                )}
 
                 <motion.h1 
                    className="text-foreground mb-4 lg:mb-6"

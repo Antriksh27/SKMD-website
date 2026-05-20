@@ -17,7 +17,7 @@ const About = () => {
             transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-5 relative h-[40vh] lg:h-[55vh] max-h-[550px] w-full"
           >
-            <div className="relative w-full h-full overflow-hidden rounded-sm shadow-2xl shadow-foreground/10 border border-accent/5">
+            <div className="relative w-full h-full overflow-hidden rounded-2xl shadow-2xl shadow-foreground/10 border border-accent/5">
               <motion.div
                 initial={{ scale: 1.05 }}
                 whileInView={{ scale: 1 }}
@@ -26,7 +26,7 @@ const About = () => {
                 className="w-full h-full relative"
               >
                 <Image 
-                  src="/1430ab23-a736-4ca5-a367-2e43ab5bf0dd.jpg" 
+                  src="/Screenshot 2026-01-16 at 10_02_06 AM.avif" 
                   alt="Dr. Shrea Kapoor"
                   fill
                   className="object-cover transition-all duration-1000 hover:scale-110"
@@ -45,19 +45,17 @@ const About = () => {
             className="lg:col-span-7 flex flex-col"
           >
             <div className="max-w-3xl space-y-8">
-              <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ delay: 0.5 }} className="flex items-center gap-3">
-                <div className="w-8 h-[1px] bg-accent" />
-                <h4 className="text-accent text-[10px] uppercase tracking-widest">The Founder</h4>
-              </motion.div>
-
               <h2 className="text-3xl lg:text-4xl xl:text-5xl text-foreground leading-[1.1]">
                 The Science of <br />
                 <span className="text-accent">Mind–Skin Connection</span>
               </h2>
               
               <div className="space-y-4 pt-1">
+                <p className="text-sm lg:text-base text-accent font-medium leading-relaxed max-w-2xl">
+                  A globally trained dermatologist specializing in the Mind–Skin Connection
+                </p>
                 <p className="text-sm lg:text-base text-foreground/90 leading-relaxed max-w-2xl">
-                  Dr. Shrea Kapoor is a pioneer in <span className="text-accent font-medium">Psychodermatology</span> — holding a Level 1 Diploma from ESDaP and training at Harvard’s Mind-Body Institute for Stress Management.
+                  Dr Shrea Kapoor combines advanced medical, laser, and aesthetic dermatology with clinical psychology to treat skin conditions from the inside out—addressing visible concerns while identifying underlying stress-related and systemic triggers.
                 </p>
                 
                 <div className="py-1">

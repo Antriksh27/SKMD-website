@@ -18,7 +18,7 @@ const BookingCTA = () => {
             <span className="text-accent font-accent italic">Consultation</span>
           </h2>
           <p className="text-foreground/60 text-sm md:text-base max-w-md mx-auto leading-relaxed">
-            Schedule your personalized assessment with Dr. Kapoor to curate a bespoke dermatological regimen tailored to your unique biology.
+            Ready to understand your skin? — Your first consultation is a conversation, not a procedure. Dr. Kapoor will listen to your history, examine your skin, and build a plan that treats the cause — not just the surface.
           </p>
           <div className="pt-8">
             <a 

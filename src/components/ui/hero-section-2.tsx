@@ -7,6 +7,7 @@ interface HeroSectionProps {
   className?: string;
   title: React.ReactNode;
   subtitle?: string;
+  description?: string;
   benefits: string[];
   callToAction: {
     text: string;
@@ -17,7 +18,7 @@ interface HeroSectionProps {
 }
 
 const HeroSection = React.forwardRef<HTMLElement, HeroSectionProps>(
-  ({ className, title, subtitle, benefits, callToAction, backgroundImage, sectionBackgroundImage }, ref) => {
+  ({ className, title, subtitle, description, benefits, callToAction, backgroundImage, sectionBackgroundImage }, ref) => {
     const internalRef = useRef<HTMLElement>(null);
     const { scrollYProgress } = useScroll({
       target: internalRef,
@@ -95,6 +96,17 @@ const HeroSection = React.forwardRef<HTMLElement, HeroSectionProps>(
                 >
                     {title}
                 </motion.h1>
+
+                {description && (
+                  <motion.div
+                    variants={itemVariants}
+                    className="relative mb-8 pl-5 border-l-2 border-accent"
+                  >
+                    <p className="text-foreground/90 font-serif italic text-lg lg:text-xl leading-relaxed max-w-[90%] lg:max-w-md">
+                      "{description}"
+                    </p>
+                  </motion.div>
+                )}
 
                 {/* Benefits Pills */}
                 <div className="flex flex-wrap gap-2 mb-4 lg:mb-6">

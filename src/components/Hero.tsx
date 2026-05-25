@@ -11,8 +11,9 @@ const Hero = () => {
           Mindful Dermatology
         </>
       }
+      description="Expert dermatology for skin, hair and the stress patterns that drive both"
       benefits={[
-        "Mind-Body Clinical Approach",
+        "Mind-Skin Clinical Approach",
         "Harvard-Trained Excellence",
         "Personalized Skin Biology"
       ]}

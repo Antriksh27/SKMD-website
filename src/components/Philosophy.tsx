@@ -12,7 +12,7 @@ const pillars = [
   {
     number: '02',
     title: 'Psychological Context',
-    body: 'Stress, anxiety, and emotions directly affect skin. Dr. Kapoor uniquely incorporates psychodermatological evaluation into every care plan.',
+    body: 'Stress, anxiety, grief, hormones, and sleep all show up on your skin. Dr. Kapoor is one of the few dermatologists in India trained to treat this formally.',
   },
   {
     number: '03',
@@ -21,7 +21,7 @@ const pillars = [
   },
   {
     number: '04',
-    title: 'Advanced Intervention',
+    title: 'Advanced Targeted Treatment',
     body: 'Where needed, state-of-the-art laser, medical, and aesthetic procedures deliver precise, evidence-based results.',
   },
 ];

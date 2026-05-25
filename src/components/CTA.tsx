@@ -63,7 +63,7 @@ const CTA = () => {
               </h2>
               
               <p className="text-sm lg:text-base text-background/80 max-w-md font-light leading-relaxed">
-                Step into a sanctuary of clinical excellence. Schedule your personalized consultation with Dr. Kapoor to curate a bespoke dermatological regimen tailored to your unique biology.
+                Ready to understand your skin? — Your first consultation is a conversation, not a procedure. Dr. Kapoor will listen to your history, examine your skin, and build a plan that treats the cause — not just the surface.
               </p>
             </motion.div>
 

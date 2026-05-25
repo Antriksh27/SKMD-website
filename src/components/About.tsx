@@ -52,35 +52,31 @@ const About = () => {
               
               <div className="space-y-4 pt-1">
                 <p className="text-sm lg:text-base text-accent font-medium leading-relaxed max-w-2xl">
-                  A globally trained dermatologist specializing in the Mind–Skin Connection
+                  A Globally Trained Dermatologist Specializing In The Mind–Skin Connection
                 </p>
-                <p className="text-sm lg:text-base text-foreground/90 leading-relaxed max-w-2xl">
-                  Dr Shrea Kapoor combines advanced medical, laser, and aesthetic dermatology with clinical psychology to treat skin conditions from the inside out—addressing visible concerns while identifying underlying stress-related and systemic triggers.
+                <p className="text-sm lg:text-base font-light text-foreground/80 leading-relaxed max-w-2xl">
+                  Dr. Shrea Kapoor combines advanced dermatology with clinical psychology to treat skin concerns holistically—addressing both visible symptoms and their underlying causes. At SK|MD, her globally trained approach brings together clinical precision, aesthetics, and psychological well-being.
                 </p>
                 
-                <div className="py-1">
+                <div className="py-1 mb-6">
                   <blockquote className="border-l-2 border-accent/40 pl-5 max-w-2xl">
                     <p className="italic text-lg lg:text-xl text-foreground/80 leading-snug" style={{ fontFamily: 'var(--font-display)' }}>
-                      &ldquo;Skin health is a dialogue between the internal and the external. We listen to both.&rdquo;
+                      &ldquo;Your skin is a mirror to your internal health&rdquo;
                     </p>
                   </blockquote>
                 </div>
-                
-                <p className="text-xs lg:text-sm text-foreground/80 leading-relaxed max-w-2xl">
-                  At SK|MD, we move beyond surface-level aesthetics. Our practice integrates clinical dermatology with psychological well-being. Trained across Harvard, Rome, and San Diego, Dr. Kapoor brings global clinical rigor to Mumbai.
-                </p>
 
                 <div className="pt-8 border-t border-foreground/10">
                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
                       <div className="space-y-2">
-                        <h4 className="text-lg lg:text-xl text-accent font-medium">Academic Excellence</h4>
-                        <p className="text-xs text-foreground/80 leading-relaxed">
-                          Research contributor at Johns Hopkins and Wellman Laboratory, Harvard.
+                        <h4 className="text-base lg:text-lg font-medium text-foreground">Academic Excellence</h4>
+                        <p className="text-sm lg:text-base font-light text-foreground/80 leading-relaxed">
+                          Research contributor at John Hopkins, Presented at Harvard
                         </p>
                       </div>
                       <div className="space-y-2">
-                        <h4 className="text-lg lg:text-xl text-accent font-medium">Global Expertise</h4>
-                        <p className="text-xs text-foreground/80 leading-relaxed">
+                        <h4 className="text-base lg:text-lg font-medium text-foreground">Global Expertise</h4>
+                        <p className="text-sm lg:text-base font-light text-foreground/80 leading-relaxed">
                           International training in laser surgery and advanced aesthetics across Europe and the USA.
                         </p>
                       </div>

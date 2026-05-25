@@ -8,36 +8,36 @@ const servicesData = [
     title: 'Skin Care & Dermatology',
     category: 'SKIN',
     description: 'Advanced medical, corrective, and aesthetic dermatology targeting acne, scarring, pigmentation, and chronic skin conditions with clinical precision.',
-    image: 'https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/pexels-denys-12115041.jpg',
     subServices: [
-      { title: 'Clinical Dermatology', desc: 'Acne, pigmentation, eczema, and chronic skin care.' },
-      { title: 'Acne Scar Correction', desc: 'Bespoke subcision, microneedling, and laser resurfacing.' },
-      { title: 'Aesthetic Rejuvenation', desc: 'Bespoke glow, structural lifting, and anti-aging protocols.' },
-      { title: 'Laser & Pigment Care', desc: 'Targeted wavelength therapies for pigmentation & rejuvenation.' }
+      { title: 'Medical Dermatology', desc: 'Psoriasis, vitiligo, eczema, urticaria, and autoimmune skin conditions' },
+      { title: 'Acne & Scar Correction', desc: 'Chronic acne treated at its hormonal, dietary, and stress-related source.' },
+      { title: 'Skin Longevity Science', desc: 'Keeping skin healthy, resilient, and functioning well through every decade of life. Preventive, regenerative, and honest.' },
+      { title: 'Laser & Pigment Care', desc: 'Q-switch and targeted wavelength therapies for melasma, dark spots, and skin rejuvenation.' }
     ]
   },
   {
-    title: 'Hair Restoration & Science',
+    title: 'Growth and Restoration',
     category: 'HAIR',
     description: 'Targeted and evidence-based clinical treatments to address hair loss, optimize scalp health, and promote cellular hair restoration.',
-    image: 'https://images.pexels.com/photos/7578803/pexels-photo-7578803.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/pexels-hson-13899821.jpg',
     subServices: [
-      { title: 'PRP & GFC Therapy', desc: 'Platelet-rich plasma & growth factor concentrates.' },
-      { title: 'Hair Fall Interventions', desc: 'Evidence-based clinical treatments for structural thinning.' },
+      { title: 'PRP & GFC Therapy', desc: 'Platelet-rich plasma & growth factor concentrates to boost hair growth.' },
+      { title: 'Hair Fall Interventions', desc: 'Evidence based clinical treatments to stop hair fall.' },
       { title: 'Scalp Diagnostics', desc: 'Microscopic scalp analysis & follicle health mapping.' },
       { title: 'Nutrient Infusions', desc: 'Advanced mesotherapy & nourishing root treatments.' }
     ]
   },
   {
-    title: 'Mind & Body Integration',
+    title: 'Mind & Skin Integration',
     category: 'MIND AND BODY',
     description: 'Harvard-inspired stress management and psychodermatological therapies addressing the crucial connection between psychological well-being and skin health.',
-    image: 'https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/pexels-goksutaymaz-33242625.jpg',
     subServices: [
-      { title: 'Psychodermatology', desc: 'Diploma-certified evaluation of mind-skin triggers.' },
-      { title: 'Stress & Skin Management', desc: 'Harvard Mind-Body stress resilience tools.' },
-      { title: 'Neuro-Skin Rebalancing', desc: 'Soothe neurological skin conditions from within.' },
-      { title: 'Systemic Skin Wellness', desc: 'Integrating sleep, nutrition, and nervous system biology.' }
+      { title: 'Psychodermatology', desc: 'Evaluation and resolution of mind-skin triggers' },
+      { title: 'Stress & Skin Management', desc: 'Tools and techniques that build mind-skin resilience' },
+      { title: 'Neuro-Skin Rebalancing', desc: 'Nervous system therapies to calm the skin' },
+      { title: 'Systemic Skin Wellness', desc: 'Integrating sleep, nutrition and lifestyle changes' }
     ]
   }
 ];
@@ -193,12 +193,9 @@ const Services = () => {
             className="space-y-8"
           >
             <h2 className="text-foreground mb-8">
-              Clinical & Therapeutic <br />
+              Clinical & Aesthetic <br />
               <span className="text-accent/90 font-accent">Services</span>
             </h2>
-            <p className="text-body text-foreground/70 max-w-md">
-              A bespoke integration of clinical science, aesthetic refinement, and holistic mental wellness.
-            </p>
           </motion.div>
         </div>
 

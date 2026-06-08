@@ -65,10 +65,10 @@ export default function Page() {
         condition="Acne"
         category="Skin"
         categorySlug="skin"
-        description="Acne is a chronic inflammatory skin condition affecting the hair follicles and sebaceous glands. It ranges from comedones (blackheads and whiteheads) to nodular and cystic acne. At SK|MD, acne is never just a topical problem — hormonal patterns, dietary factors, stress triggers, and the gut-skin axis are all evaluated."
-        approach="Comprehensive clinical assessment including hormonal evaluation. Psychodermatological screening for stress and anxiety patterns. Personalised prescription regimen — topical, oral, or combination. No unnecessary treatments. Honest, evidence-based guidance."
-        symptoms={["Persistent breakouts","Cystic or nodular acne","Acne that flares with stress or hormonal changes","Post-acne dark marks","Acne that didn't respond to earlier treatments"]}
-        treatments={["Prescription topicals and orals (including isotretinoin where appropriate)","Chemical peels","LED phototherapy","Lifestyle and nutritional guidance","Stress management integration"]}
+        description="Acne is an inflammatory condition — not a cosmetic inconvenience. What appears as surface breakouts often reflects deeper inflammatory activity. When not managed decisively and early, this can result in pigmentation and permanent scarring."
+        approach="At SK|MD, acne treatment begins with: Clinical grading, Trigger identification (hormonal, stress-related, lifestyle), Inflammation suppression, and Barrier repair. We stabilise acne first — because stable skin heals better."
+        symptoms={["Surface breakouts", "Deep inflammatory activity", "Pigmentation", "Permanent scarring"]}
+        treatments={["Prescription medical therapy", "Personalised home-care regimens", "Chemical peels for active acne", "Laser treatments when required"]}
       />
       <Footer />
     </>

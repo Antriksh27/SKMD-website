@@ -62,13 +62,13 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Skin Ageing"
+        condition="Healthy Skin Ageing & Regeneration"
         category="Skin"
         categorySlug="skin"
-        description="Healthy skin ageing is about maintaining skin resilience, not reversing time. The SK|MD approach to ageing focuses on collagen preservation, barrier strengthening, and evidence-based regenerative protocols — starting earlier rather than correcting later."
-        approach="We practice \'Pro-Ageing\' dermatology. The goal is elegant, healthy skin at any decade. We rely on scientifically proven actives and structural support to keep the skin functioning optimally."
-        symptoms={["Fine lines and dynamic wrinkles","Loss of volume or plumpness","Dull, sluggish skin turnover","Increased dryness and sensitivity"]}
-        treatments={["Preventive retinoid and antioxidant protocols","Collagen-stimulating laser treatments","PRP and growth factor therapies","Medical-grade skincare regimens","Nutritional and lifestyle optimisation"]}
+        description="Ageing is natural. Premature decline is modifiable. We help patients invest in skin longevity — not reactive correction. Longevity is deliberate."
+        approach="Healthy skin ageing focuses on collagen preservation, preventive intervention, structural support, and long-term planning."
+        symptoms={["Premature skin decline", "Loss of collagen", "Need for preventive intervention", "Signs of natural ageing"]}
+        treatments={["Preventive neuromodulators", "Biostimulators", "PRP and regenerative therapies", "Energy-based collagen stimulation", "Maintenance treatment mapping"]}
       />
       <Footer />
     </>

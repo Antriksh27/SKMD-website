@@ -90,9 +90,11 @@ export default function AboutPage() {
 
             <h2 className="text-4xl md:text-5xl font-light text-foreground">Skin Health From the Inside Out</h2>
             <div className="space-y-6 text-foreground/90 leading-relaxed font-light">
-              <p>Dr. Shrea Kapoor is a consultant dermatologist based in Juhu, Mumbai, with a practice uniquely built at the intersection of clinical dermatology and psychology.</p>
-              <p>She holds an MD in Dermatology from DY Patil University, an MA in Clinical Psychology from IGNOU, and a Level 1 Diploma in Psychodermatology from ESDaP — the European Society of Dermatology and Psychiatry. She has trained at Harvard's Mind-Body Institute for Stress Management and Resiliency, attended laser observerships at Cosmetic Laser Dermatology in San Diego and Policlinico Umberto Hospital in Rome, and contributed to research at the Wellman Laboratory, Harvard and Johns Hopkins.</p>
-              <p>Her clinical philosophy is grounded in one belief: that skin is a reflection of what the body and mind are processing. Every treatment at SK|MD begins with understanding not just the skin, but the person inside it.</p>
+              <p>I came to medicine knowing one thing: that the people who show up when someone is unwell — really show up — are remembered for decades. That kind of care seemed worth building a life around.</p>
+              <p>Dermatology chose me as much as I chose it — because the skin, it turns out, is the least superficial organ in the body. It is the first thing that signals internal disease. It reflects hormonal shifts, nutritional deficiencies, autoimmune activity, and psychological stress before most other systems do. Every condition I treat — whether it's acne, psoriasis, pigmentation, or hair loss — is a conversation the body is having with itself, made visible. Learning to read that conversation properly, and then respond to what's actually being said, is what drew me deeper into this field — and eventually into psychodermatology, where the conversation becomes explicit.</p>
+              <p>The case that stayed with me was a young girl with psoriasis who had been asked to leave her school. We treated the skin. We worked with the school. She went back. She called me every year for six or seven years after that — just to say hello and thank me. That call taught me more about what dermatology can be than any training did.</p>
+              <p>I pursued my MA in Clinical Psychology, trained with ESDaP in psychodermatology, and completed the SMART programme at the Benson-Henry Institute at Harvard because I kept seeing the same thing in practice: the mind-skin connection doesn't announce itself dramatically. It works in small boluses — a flare up before an exam, hair fall that began three months after a loss, eczema that clears on holiday and returns on Monday. The pattern is always there. Most consultations just aren't long enough to find it.</p>
+              <p>I want my patients to feel their best in their own skin- healthy, clear and one that ages well. That's the practice I wanted to build in Mumbai.</p>
             </div>
           </div>
         </div>
@@ -210,7 +212,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 opacity-10 mix-blend-multiply" style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #ffffff 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
         <div className="container mx-auto px-6 relative z-10">
           <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl font-light italic leading-tight max-w-4xl mx-auto">
-            "Skin health is a dialogue between the internal and the external. We listen to both."
+            "Not every patient comes with a complex condition. Some come wanting great skin. That goal deserves the same clinical rigour."
           </h2>
           <p className="mt-8 font-sans text-[11px] uppercase tracking-[0.3em] font-bold">— Dr. Shrea Kapoor</p>
         </div>

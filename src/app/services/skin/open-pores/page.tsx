@@ -62,13 +62,13 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Open Pores"
+        condition="Enlarged Pores & Skin Texture"
         category="Skin"
         categorySlug="skin"
-        description="Enlarged or visible pores are caused by excess sebum production, loss of skin elasticity, and collagen decline. They are most prominent on the nose, cheeks, and forehead. They cannot be permanently \'closed\' but can be significantly minimised with the right protocols."
-        approach="We combine sebum-regulating medical therapy with collagen-stimulating procedures. By tightening the skin structure around the pore and reducing the oil flow, we achieve a refined, smoother skin surface."
-        symptoms={["Visible indentations on cheeks and nose","Excessive oiliness or sebum production","Skin losing firmness causing pores to stretch","Recurrent blackheads"]}
-        treatments={["Fractional laser","Chemical peels (salicylic, glycolic)","Retinoid-based regimens","Radiofrequency microneedling","Sebum-regulating medical therapy"]}
+        description="Texture irregularities are often linked to oil imbalance, acne-related collagen loss, early dermal thinning, and genetic predisposition. As collagen integrity improves, pores appear refined and skin feels firmer. Structure determines surface."
+        approach="We treat texture at a structural level, focusing on collagen renewal and structural refinement."
+        symptoms={["Oil imbalance", "Acne-related collagen loss", "Early dermal thinning", "Texture irregularities"]}
+        treatments={["Microneedling", "Fractional laser resurfacing", "RF-based collagen stimulation", "Biostimulators", "Energy-based devices"]}
       />
       <Footer />
     </>

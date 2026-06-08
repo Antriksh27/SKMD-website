@@ -65,10 +65,10 @@ export default function Page() {
         condition="Acne Scars"
         category="Skin"
         categorySlug="skin"
-        description="Acne scars represent structural collagen loss caused by inflammatory acne. They are classified as atrophic (ice pick, boxcar, rolling), hypertrophic, or post-inflammatory hyperpigmentation. Treatment requires accurate typing before any intervention."
-        approach="We use a multi-modality approach because no single device treats all types of acne scars. After accurate typing, we combine fractional resurfacing with collagen induction for optimal, natural structural recovery."
-        symptoms={["Pitted or depressed scars","Raised or thickened scars","Dark marks remaining after acne","Uneven skin texture"]}
-        treatments={["Fractional laser resurfacing","Microneedling with radiofrequency","Chemical peels","PRP (platelet-rich plasma)","Dermal fillers for deep atrophic scars","Combination protocols"]}
+        description="Scars are structural changes caused by collagen loss. Each scar type — rolling, boxcar, ice-pick — requires a different strategy. Our objective is progressive dermal remodelling and collagen restoration — not temporary smoothing. Clear skin is built methodically."
+        approach="We treat texture at a structural level. Each scar type requires a specific, targeted strategy aimed at progressive dermal remodelling and collagen restoration rather than temporary smoothing."
+        symptoms={["Rolling scars", "Boxcar scars", "Ice-pick scars", "Uneven skin texture"]}
+        treatments={["Fractional laser resurfacing", "Microneedling & collagen induction", "Subcision", "Biostimulatory injectables", "Regenerative therapies", "Combination protocols for advanced cases"]}
       />
       <Footer />
     </>

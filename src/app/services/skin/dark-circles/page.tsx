@@ -62,13 +62,13 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Dark Circles"
+        condition="Under-Eye Pigmentation & Dark Circles"
         category="Skin"
         categorySlug="skin"
-        description="Dark circles are multifactorial. They can be vascular (visible blood vessels), pigmented (excess melanin), or structural (tear trough hollowing). Accurate diagnosis before treatment is essential — the wrong treatment for the wrong cause makes dark circles worse."
-        approach="We first diagnose the exact cause (or combination of causes) of your dark circles. Only then do we recommend targeted medical or aesthetic interventions, bypassing generic eye creams that rarely work."
-        symptoms={["Persistent dark discolouration under eyes","Hollow or sunken under-eye area","Puffiness combined with darkness","Dark circles worsening with stress or poor sleep"]}
-        treatments={["Vascular laser","Pigmentation peels and topicals","Under-eye filler for structural hollowing","Lifestyle and nutrition guidance"]}
+        description="Dark circles are multifactorial. They may result from pigmentation, vascular visibility, tear trough hollowing, skin thinning, or chronic stress patterns."
+        approach="At SK|MD, we identify the underlying cause before recommending intervention. The aim is structural balance and improved skin quality — not artificial brightness."
+        symptoms={["Pigmentation", "Vascular visibility", "Tear trough hollowing", "Skin thinning", "Chronic stress patterns"]}
+        treatments={["Targeted laser therapy", "PRP and regenerative under-eye treatments", "Tear trough fillers where appropriate", "Collagen-stimulating therapies"]}
       />
       <Footer />
     </>

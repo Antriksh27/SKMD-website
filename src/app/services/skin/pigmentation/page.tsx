@@ -62,13 +62,13 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Pigmentation"
+        condition="Pigmentation & Uneven Skin Tone"
         category="Skin"
         categorySlug="skin"
-        description="Pigmentation disorders including melasma, post-inflammatory hyperpigmentation, and sun spots result from dysregulated melanin production. Triggers include sun exposure, hormonal changes, medications, and inflammation. At SK|MD, pigmentation is always traced to its source before treatment."
-        approach="Pigmentation cannot just be \'bleached\' away. We identify the trigger, stabilise the melanocyte activity, clear the existing pigment using advanced medical lasers or peels, and establish a strict maintenance routine."
-        symptoms={["Patchy brown or grey discolouration","Dark spots after acne or injury","Uneven skin tone","Darkening around mouth, cheeks, or forehead"]}
-        treatments={["Medical-grade peels","Laser toning","Prescription depigmenting agents","SPF and photoprotection protocols","Hormonal evaluation where relevant"]}
+        description="Persistent pigmentation requires disciplined management. Pigmentation improves with consistency, not aggression."
+        approach="We offer long-term correction for Melasma and Post-Inflammatory Hyperpigmentation. Protocols combine medical depigmenting agents, barrier repair, and maintenance planning to reduce relapse."
+        symptoms={["Melasma", "Sun damage", "Post-acne pigmentation", "Uneven complexion"]}
+        treatments={["Medical depigmenting agents", "Barrier repair strategies", "Chemical peels", "Laser treatments when indicated", "Maintenance planning to reduce relapse"]}
       />
       <Footer />
     </>

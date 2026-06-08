@@ -62,13 +62,13 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Skin Tags & Warts"
+        condition="Wart Removal & Skin Growths"
         category="Skin"
         categorySlug="skin"
-        description="Skin tags and warts are benign skin growths but require accurate diagnosis before removal. Skin tags (acrochordons) are soft, flesh-coloured growths in skin folds. Warts are caused by HPV and require specific treatment. Moles require evaluation before any intervention."
-        approach="Clinical diagnosis is mandatory before any destructive procedure to ensure the lesion is completely benign. We then use minimally invasive techniques to ensure cosmetically elegant removal with rapid healing."
-        symptoms={["Flesh-coloured hanging growths (tags)","Rough, hard bumps (warts)","Growths that catch on clothing","Multiple small lesions appearing suddenly"]}
-        treatments={["Radiofrequency ablation","Cryotherapy","Laser removal","Electrocautery — all under sterile conditions with minimal downtime"]}
+        description="Benign lesions require accurate diagnosis and careful removal. Medical dermatology remains the foundation of aesthetic excellence."
+        approach="We offer medical dermatology with aesthetic precision, ensuring minimal scarring protocols and assessment of suspicious growths."
+        symptoms={["Benign lesions", "Warts", "Skin tags", "Suspicious growths"]}
+        treatments={["Clinical evaluation", "Safe removal techniques", "Minimal scarring protocols", "Assessment of suspicious growths"]}
       />
       <Footer />
     </>

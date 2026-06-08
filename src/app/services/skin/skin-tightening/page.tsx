@@ -62,13 +62,13 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Skin Tightening"
+        condition="Skin Tightening & Lifting"
         category="Skin"
         categorySlug="skin"
-        description="With age, collagen and elastin fibres in the skin break down, causing skin to lose firmness and begin to sag. Skin tightening treatments stimulate new collagen production and restore structural support without surgery."
-        approach="We believe in regenerative lifting. By using energy-based devices and bio-stimulators, we encourage your own body to produce fresh collagen, resulting in a natural, lifted, and refreshed appearance."
-        symptoms={["Mild to moderate skin laxity","Softening of the jawline","Drooping cheeks or jowls","Loss of facial contour"]}
-        treatments={["HIFU (High-Intensity Focused Ultrasound)","Radiofrequency skin tightening","Thread lifts (where indicated)","Collagen-stimulating injectables","Regenerative protocols"]}
+        description="Collagen and elastin decline gradually. Jawlines soften. Skin loses recoil. Enhancement should preserve identity — never distort it."
+        approach="Our approach to non-surgical structural support is conservative and architectural."
+        symptoms={["Gradual decline of collagen and elastin", "Softening jawlines", "Loss of skin recoil", "Loss of structural support"]}
+        treatments={["Energy-based tightening devices", "RF or HIFU technologies", "Neuromodulators", "Dermal fillers for structural support", "Biostimulators", "Regenerative injectables"]}
       />
       <Footer />
     </>

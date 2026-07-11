@@ -1,14 +1,18 @@
 import PageHero from './PageHero';
 import BookingCTA from './BookingCTA';
+import React from 'react';
 
 interface ConditionPageLayoutProps {
   condition: string;
   category: 'Skin' | 'Hair' | 'Mind & Body';
   categorySlug: 'skin' | 'hair' | 'mind-body';
-  description: string;
+  description: React.ReactNode;
   symptoms: string[];
-  approach: string;
+  approach: React.ReactNode;
   treatments: string[];
+  heroTitle?: string;
+  heroSubtitle?: string;
+  faqs?: { question: string, answer: string }[];
 }
 
 export default function ConditionPageLayout({
@@ -19,6 +23,9 @@ export default function ConditionPageLayout({
   symptoms,
   approach,
   treatments,
+  heroTitle,
+  heroSubtitle,
+  faqs,
 }: ConditionPageLayoutProps) {
   const breadcrumbs = [
     { label: 'Home', href: '/' },
@@ -30,8 +37,8 @@ export default function ConditionPageLayout({
   return (
     <main className="min-h-screen bg-background text-foreground">
       <PageHero 
-        title={`${condition} Treatment`}
-        subtitle="A root-cause, clinical approach to lasting skin health."
+        title={heroTitle || `${condition} Treatment`}
+        subtitle={heroSubtitle || "A root-cause, clinical approach to lasting skin health."}
         breadcrumbs={breadcrumbs}
       />
       
@@ -43,16 +50,16 @@ export default function ConditionPageLayout({
             {/* What is it */}
             <section className="space-y-6">
               <h2 className="text-3xl font-light text-foreground">What is {condition}?</h2>
-              <div className="text-foreground/70 leading-relaxed space-y-4">
-                <p>{description}</p>
+              <div className="text-foreground/70 leading-relaxed space-y-4 font-light">
+                {description}
               </div>
             </section>
 
             {/* The Approach */}
             <section className="space-y-6">
               <h2 className="text-3xl font-light text-foreground">The SK|MD Approach</h2>
-              <div className="p-8 bg-foreground text-background/80 leading-relaxed rounded-sm border border-accent/10">
-                <p>{approach}</p>
+              <div className="p-8 bg-foreground text-background/80 leading-relaxed rounded-sm border border-accent/10 space-y-4 font-light">
+                {approach}
               </div>
             </section>
             
@@ -107,6 +114,23 @@ export default function ConditionPageLayout({
         </div>
       </div>
       
+      {/* FAQs Section */}
+      {faqs && faqs.length > 0 && (
+        <section className="py-20 lg:py-32 bg-white relative border-t border-accent/10">
+          <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-4xl">
+            <h2 className="text-3xl font-light text-foreground mb-8">Frequently Asked Questions</h2>
+            <div className="space-y-6">
+              {faqs.map((faq, idx) => (
+                <div key={idx} className="p-6 bg-pearl rounded-lg border border-accent/10">
+                  <h3 className="text-xl font-medium text-foreground mb-3">{faq.question}</h3>
+                  <p className="text-foreground/80 font-light leading-relaxed">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <BookingCTA />
     </main>
   );

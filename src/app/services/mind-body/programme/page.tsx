@@ -1,163 +1,95 @@
 import { Metadata } from 'next';
 import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
-import PageHero from '@/components/ui/PageHero';
-import Link from 'next/link';
+import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
 
 export const metadata: Metadata = {
-  title: 'The SK|MD Mind-Skin Programme | Dr. Shrea Kapoor',
-  description: 'An 8-week structured dermatology protocol integrating medical dermatology with nervous system regulation for long-term skin stability.',
+  title: 'The Mind-Skin Programme | Psychodermatology Mumbai | SK|MD',
+  description: 'A structured 8-week psychodermatology intervention at SK|MD for chronic, stress-exacerbated skin conditions. Heal the connection between mind and skin.',
   alternates: {
     canonical: 'https://www.skmdclinic.com/services/mind-body/programme',
   },
 };
 
-export default function ProgrammePage() {
-  const breadcrumbs = [
-    { label: 'Home', href: '/' },
-    { label: 'Services', href: '/services' },
-    { label: 'Mind-Skin Programme', href: '/services/mind-body' },
-    { label: '8-Week Protocol' }
-  ];
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "The Mind-Skin Programme | Psychodermatology Mumbai | SK|MD",
+  "description": "A structured 8-week psychodermatology intervention at SK|MD for chronic, stress-exacerbated skin conditions. Heal the connection between mind and skin.",
+  "url": "https://www.skmdclinic.com/services/mind-body/programme",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "The Mind-Skin Programme"
+  },
+  "author": {
+    "@type": "Physician",
+    "name": "Dr. Shrea Kapoor"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.skmdclinic.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://www.skmdclinic.com/services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mind & Body",
+        "item": "https://www.skmdclinic.com/services/mind-body"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "The Mind-Skin Programme",
+        "item": "https://www.skmdclinic.com/services/mind-body/programme"
+      }
+    ]
+  }
+};
 
-  const whoItsFor = [
-    "Recurrent psoriasis, eczema, urticaria",
-    "Stress-triggered acne or rosacea",
-    "Skin picking",
-    "Vitiligo with flare patterns",
-    "Menopause-related skin changes",
-    "PCOS, insulin resistance or metabolic triggers affecting skin"
-  ];
-
-  const eightWeekStructure = [
-    { week: "Week 1", title: "Clinical assessment & trigger mapping" },
-    { week: "Week 2", title: "Stress physiology evaluation" },
-    { week: "Week 3", title: "Regulation training & barrier repair" },
-    { week: "Week 4", title: "Inflammation & metabolic review" },
-    { week: "Week 5", title: "Regenerative intervention (if indicated)" },
-    { week: "Week 6", title: "Structural reinforcement" },
-    { week: "Week 7", title: "Flare prevention strategy" },
-    { week: "Week 8", title: "Outcome review & maintenance plan" },
-  ];
-
-  const whatsIncluded = [
-    "Dermatologist-led consultations",
-    "Medical therapy optimisation",
-    "Nervous system tools",
-    "Lifestyle & metabolic guidance (if required)",
-    "Regenerative treatments where indicated",
-    "Long-term prevention planning"
-  ];
-
+export default function Page() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
-      
-      <PageHero 
-        title="The SK|MD Mind–Skin Programme"
-        subtitle="8-Week Structured Dermatology Protocol"
-        breadcrumbs={breadcrumbs}
-      />
-
-      {/* Intro Section */}
-      <section className="py-16 lg:py-24 bg-white relative border-b border-accent/10">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20 text-center max-w-4xl">
-          <div className="space-y-6 text-foreground/80 font-light text-xl leading-relaxed">
-            <p>Chronic skin conditions are influenced by stress, inflammation, hormones and metabolic health.</p>
-            <p>This programme integrates dermatology with nervous system regulation for long-term stability.</p>
-            <p className="font-serif italic text-2xl text-accent pt-6">Clinical. Structured. Outcome-focused.</p>
-          </div>
-        </div>
-      </section>
-
-      {/* Main Details */}
-      <section className="py-20 lg:py-32 bg-pearl relative overflow-hidden">
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '40px 40px' }} />
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
-          
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
+      <ConditionPageLayout
+        condition="The Mind-Skin Programme"
+        category="Mind & Body"
+        categorySlug="mind-body"
+        heroTitle="The SK|MD Mind-Skin Programme"
+        heroSubtitle="An 8-week structured intervention designed for chronic, inflammatory, and stress-exacerbated skin conditions."
+        description={
+          <div className="space-y-4">
             
-            {/* Left Column: 8 Week Structure */}
-            <div className="lg:col-span-7 space-y-12">
-              <div>
-                <h2 className="text-3xl md:text-4xl font-light mb-8">8-Week Structure</h2>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {eightWeekStructure.map((item, idx) => (
-                    <div key={idx} className="p-6 bg-white border border-accent/10 rounded-xl shadow-lg shadow-foreground/[0.02]">
-                      <span className="text-accent uppercase tracking-widest text-xs font-bold block mb-2">{item.week}</span>
-                      <p className="text-foreground/90 font-light text-lg">{item.title}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="p-10 bg-white border border-accent/10 rounded-tr-[40px] rounded-bl-[40px] rounded-tl-lg rounded-br-lg shadow-xl shadow-foreground/[0.02]">
-                <h3 className="text-2xl font-light mb-6">What’s Included</h3>
-                <ul className="space-y-4">
-                  {whatsIncluded.map((item, idx) => (
-                    <li key={idx} className="flex gap-4 items-start">
-                      <span className="text-accent mt-1">✦</span>
-                      <span className="text-foreground/80 font-light text-lg">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            {/* Right Column: Sidebar Info */}
-            <div className="lg:col-span-5 space-y-8">
-              
-              <div className="p-10 bg-background border border-accent/20 rounded-tl-[60px] rounded-br-[60px] rounded-tr-lg rounded-bl-lg shadow-2xl">
-                <h3 className="text-2xl font-light mb-6">Who It’s For</h3>
-                <ul className="space-y-4 mb-8">
-                  {whoItsFor.map((item, idx) => (
-                    <li key={idx} className="flex gap-3 items-start">
-                      <div className="w-1.5 h-1.5 rounded-full bg-accent mt-2.5 shrink-0" />
-                      <span className="text-foreground/80 font-light text-lg">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="text-xs text-foreground/50 uppercase tracking-widest pt-6 border-t border-accent/10">
-                  * Entry after dermatologic evaluation.
-                </p>
-              </div>
-
-              <div className="p-10 bg-white border border-accent/10 rounded-xl shadow-lg">
-                <h3 className="text-xl font-light mb-6 uppercase tracking-widest text-accent">Format</h3>
-                <div className="space-y-4 text-foreground/80 font-light text-lg">
-                  <p><strong>Hybrid model:</strong></p>
-                  <ul className="list-disc pl-5 space-y-2">
-                    <li>Clinic visits at SK|MD, Mumbai</li>
-                    <li>Structured online follow-ups</li>
-                  </ul>
-                  <p className="pt-4 mt-4 border-t border-accent/10">
-                    <strong>Duration:</strong> 8 weeks
-                  </p>
-                </div>
-              </div>
-
-            </div>
-
+      <p>The skin and the brain share an incredibly intimate connection; they develop from the exact same embryonic tissue (the ectoderm) and remain hardwired together through a complex network of nerves and chemical messengers. When you experience psychological stress, anxiety, or emotional trauma, your brain signals the release of cortisol and neuropeptides directly into your skin. This instantly triggers severe inflammation, impairs the skin's ability to heal, and exacerbates chronic skin conditions.</p>
+      <p>For patients suffering from chronic psoriasis, persistent eczema, severe adult acne, or compulsive skin-picking disorders, this creates a devastating cycle. The stress causes a skin flare-up, and the visible skin flare-up causes immense social anxiety and further stress, continuing the loop indefinitely. Standard dermatological creams alone cannot break this cycle.</p>
+      <p>The SK|MD Mind-Skin Programme is a pioneering, Harvard-inspired 8-week intervention that bridges the critical gap between medical dermatology and mental well-being. It goes beyond treating the surface, integrating intensive medical therapy with nervous system regulation to heal the mind-skin connection.</p>
+    
           </div>
-
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-20 lg:py-32 bg-accent text-background text-center relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 mix-blend-multiply" style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #ffffff 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
-        <div className="container mx-auto px-6 relative z-10 max-w-2xl">
-          <h2 className="text-3xl md:text-5xl font-light mb-6">Programme Consultation</h2>
-          <p className="text-background/80 font-light text-xl mb-12">
-            Assessment required prior to enrolment.
-          </p>
-          <Link href="/contact" className="inline-block px-10 py-5 bg-background text-foreground text-sm tracking-widest uppercase hover:bg-foreground hover:text-background transition-colors duration-300">
-            Schedule a Programme Evaluation
-          </Link>
-        </div>
-      </section>
-
+        }
+        approach={
+          <div className="space-y-4">
+            
+      <p>The programme begins with a deeply holistic assessment of your current skin health, hormonal balance, lifestyle factors, and chronic stress levels. We construct a robust medical-grade dermatological treatment plan to aggressively calm the physical inflammation and heal the skin barrier.</p>
+      <p>Simultaneously, we introduce proven psychodermatological practices. This includes guided nervous system regulation, stress-management tools, and habit-reversal techniques designed specifically to calm the body's internal fight-or-flight response, thereby shutting off the inflammatory signals being sent to your skin.</p>
+      <p>Over the 8 weeks, we work closely with you to restructure lifestyle triggers, improve sleep quality, and build emotional resilience. The ultimate goal is not just temporary clearance, but creating a long-term stability plan that prevents relapse and empowers you to reclaim control over both your skin and your confidence.</p>
+    
+          </div>
+        }
+        symptoms={["A chronic skin condition (acne, eczema, psoriasis) that flares up exclusively during stressful life events?","Feeling trapped in an endless, exhausting cycle of treating symptoms without finding long-term relief?","Your skin condition is causing significant anxiety, impacting your confidence, mood, and daily social life?"]}
+        treatments={["Intensive, root-cause medical dermatology","Targeted nervous system regulation techniques","Comprehensive hormonal and lifestyle assessment","Habit-reversal and emotional resilience building"]}
+        faqs={[{"question":"Who is the ideal candidate for the Mind-Skin Programme?","answer":"This programme is designed for individuals who have struggled with chronic, stubborn skin conditions for years, who notice clear links between their stress levels and their flare-ups, and who are ready to commit to a holistic, root-cause approach rather than relying solely on quick-fix creams."},{"question":"Is this a replacement for traditional medical dermatology?","answer":"Not at all. The programme integrates the highest standard of evidence-based medical dermatology (prescriptions, clinical treatments) WITH psychological and lifestyle interventions. It is a dual-pronged approach, making the medical treatments significantly more effective."}]}
+      />
       <Footer />
-    </main>
+    </>
   );
 }

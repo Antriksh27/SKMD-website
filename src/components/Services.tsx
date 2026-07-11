@@ -2,22 +2,23 @@
 
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
+import { CompareDemo } from './CompareDemo';
 
 const servicesData = [
   {
-    title: 'Skin Care & Dermatology',
+    title: 'Skin | Care & Dermatology',
     category: 'SKIN',
     description: 'Advanced medical, corrective, and aesthetic dermatology targeting acne, scarring, pigmentation, and chronic skin conditions with clinical precision.',
     image: '/pexels-denys-12115041.jpg',
     subServices: [
       { title: 'Medical Dermatology', desc: 'Psoriasis, vitiligo, eczema, urticaria, and autoimmune skin conditions' },
       { title: 'Acne & Scar Correction', desc: 'Chronic acne treated at its hormonal, dietary, and stress-related source.' },
-      { title: 'Skin Longevity Science', desc: 'Keeping skin healthy, resilient, and functioning well through every decade of life. Preventive, regenerative, and honest.' },
+      { title: 'Skin Longevity Science', desc: 'Keeping skin healthy, resilient, and functioning well through every decade of life.' },
       { title: 'Laser & Pigment Care', desc: 'Q-switch and targeted wavelength therapies for melasma, dark spots, and skin rejuvenation.' }
     ]
   },
   {
-    title: 'Growth and Restoration',
+    title: 'Hair | Growth and Restoration',
     category: 'HAIR',
     description: 'Targeted and evidence-based clinical treatments to address hair loss, optimize scalp health, and promote cellular hair restoration.',
     image: '/pexels-hson-13899821.jpg',
@@ -29,7 +30,7 @@ const servicesData = [
     ]
   },
   {
-    title: 'Mind & Skin Integration',
+    title: 'Mind, Body | & Skin Integration',
     category: 'MIND AND BODY',
     description: 'Harvard-inspired stress management and psychodermatological therapies addressing the crucial connection between psychological well-being and skin health.',
     image: '/pexels-goksutaymaz-33242625.jpg',
@@ -74,11 +75,8 @@ const PortfolioItem = ({ service, index, isReversed = false }: { service: any, i
           >
             <motion.div style={{ y: yText }} className="space-y-10">
               <div className="space-y-6">
-                <div className="inline-flex items-center bg-white rounded-full px-5 py-2 shadow-sm border border-accent/5">
-                  <span className="text-[10px] text-accent font-heading font-bold uppercase tracking-widest">{service.category}</span>
-                </div>
                 <h3 className="text-foreground leading-tight text-3xl md:text-4xl">
-                  {service.title.split(' ')[0]} <br /> <span className="text-accent font-accent">{service.title.split(' ').slice(1).join(' ')}</span>
+                  {service.title.split('|')[0]} <br /> <span className="text-accent font-accent">{service.title.split('|')[1]}</span>
                 </h3>
                 <div className="w-12 h-[1px] bg-accent/40" />
               </div>
@@ -149,11 +147,8 @@ const PortfolioItem = ({ service, index, isReversed = false }: { service: any, i
           >
             <motion.div style={{ y: yText }} className="space-y-10">
               <div className="space-y-6">
-                <div className="inline-flex items-center bg-white rounded-full px-5 py-2 shadow-sm border border-accent/5">
-                  <span className="text-[10px] text-accent font-heading font-bold uppercase tracking-widest">{service.category}</span>
-                </div>
                 <h3 className="text-foreground leading-tight text-3xl md:text-4xl">
-                  {service.title.split(' ')[0]} <br /> <span className="text-accent font-accent">{service.title.split(' ').slice(1).join(' ')}</span>
+                  {service.title.split('|')[0]} <br /> <span className="text-accent font-accent">{service.title.split('|')[1]}</span>
                 </h3>
                 <div className="w-12 h-[1px] bg-accent/40" />
               </div>
@@ -204,6 +199,24 @@ const Services = () => {
             <PortfolioItem service={servicesData[0]} index={0} />
             <PortfolioItem service={servicesData[1]} index={1} isReversed />
             <PortfolioItem service={servicesData[2]} index={2} />
+        </div>
+
+        {/* Results: Before and After */}
+        <div className="max-w-6xl mx-auto mt-20 relative">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
+            className="space-y-8 mb-12 text-center"
+          >
+            <h2 className="text-foreground">
+              Clinical Results <br />
+              <span className="text-accent/90 font-accent">Before & After</span>
+            </h2>
+          </motion.div>
+          
+          <CompareDemo />
         </div>
       </div>
     </section>

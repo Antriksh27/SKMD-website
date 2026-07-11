@@ -22,11 +22,11 @@ const PageHero = ({ title, subtitle, breadcrumbs }: PageHeroProps) => {
   return (
     <section 
       ref={sectionRef}
-      className="pt-32 pb-20 lg:pt-44 lg:pb-28 bg-foreground relative overflow-hidden"
+      className="pt-32 pb-20 lg:pt-44 lg:pb-28 bg-pearl relative overflow-hidden"
     >
       {/* Background Image with Parallax */}
       <motion.div 
-        className="absolute inset-0 z-0 opacity-40 scale-110"
+        className="absolute inset-0 z-0 opacity-15 scale-110 grayscale"
         style={{ 
           backgroundImage: 'url("/hero-bg.png")',
           backgroundSize: 'cover',
@@ -36,10 +36,10 @@ const PageHero = ({ title, subtitle, breadcrumbs }: PageHeroProps) => {
       />
 
       {/* Sage Green Tint Overlay */}
-      <div className="absolute inset-0 bg-accent opacity-30 z-0" />
+      <div className="absolute inset-0 bg-accent opacity-10 z-0" />
 
       {/* Decorative Gradient Overlay for Text Readability */}
-      <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 via-transparent to-transparent z-0" />
+      <div className="absolute inset-0 bg-gradient-to-t from-pearl/80 via-transparent to-transparent z-0" />
 
       <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
         <BreadcrumbBar items={breadcrumbs} className="mb-8" />
@@ -50,11 +50,11 @@ const PageHero = ({ title, subtitle, breadcrumbs }: PageHeroProps) => {
           transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-4xl"
         >
-          <h1 className="text-4xl md:text-5xl lg:text-7xl text-background font-light leading-tight mb-6 uppercase tracking-tight">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl text-foreground font-light leading-tight mb-6 uppercase tracking-tight">
             {title}
           </h1>
           {subtitle && (
-            <p className="text-background/80 text-base md:text-lg font-light tracking-wide max-w-2xl leading-relaxed">
+            <p className="text-foreground/80 text-base md:text-lg font-light tracking-wide max-w-2xl leading-relaxed">
               {subtitle}
             </p>
           )}

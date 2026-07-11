@@ -4,8 +4,8 @@ import Footer from '@/components/Footer';
 import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
 
 export const metadata: Metadata = {
-  title: 'Skin Tightening & Lifting Mumbai | Non-Invasive Treatments | SK|MD',
-  description: 'Non-invasive skin tightening and lifting treatments in Juhu, Mumbai by Dr. Shrea Kapoor. Collagen stimulation, HIFU, and radiofrequency for natural facial lifting.',
+  title: 'Non-Surgical Skin Tightening Mumbai | Firming Treatments | SK|MD',
+  description: 'Lift, firm, and tighten sagging skin without surgery at SK|MD in Mumbai. Advanced skin tightening therapies for a more contoured, youthful appearance.',
   alternates: {
     canonical: 'https://www.skmdclinic.com/services/skin/skin-tightening',
   },
@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Skin Tightening Treatment in Mumbai | SK|MD Clinic",
-  "description": "Non-invasive skin tightening and lifting treatments in Juhu, Mumbai by Dr. Shrea Kapoor. Collagen stimulation, HIFU, and radiofrequency for natural facial lifting.",
+  "name": "Non-Surgical Skin Tightening Mumbai | Firming Treatments | SK|MD",
+  "description": "Lift, firm, and tighten sagging skin without surgery at SK|MD in Mumbai. Advanced skin tightening therapies for a more contoured, youthful appearance.",
   "url": "https://www.skmdclinic.com/services/skin/skin-tightening",
   "about": {
     "@type": "MedicalCondition",
@@ -62,13 +62,32 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Skin Tightening & Lifting"
+        condition="Skin Tightening"
         category="Skin"
         categorySlug="skin"
-        description="Collagen and elastin decline gradually. Jawlines soften. Skin loses recoil. Enhancement should preserve identity — never distort it."
-        approach="Our approach to non-surgical structural support is conservative and architectural."
-        symptoms={["Gradual decline of collagen and elastin", "Softening jawlines", "Loss of skin recoil", "Loss of structural support"]}
-        treatments={["Energy-based tightening devices", "RF or HIFU technologies", "Neuromodulators", "Dermal fillers for structural support", "Biostimulators", "Regenerative injectables"]}
+        heroTitle="Non-Surgical Skin Tightening and Lifting"
+        heroSubtitle="Firm sagging skin, redefine your contours, and boost collagen production for a naturally lifted appearance."
+        description={
+          <div className="space-y-4">
+            
+      <p>A firm, lifted facial contour is a hallmark of youthful skin. However, starting in our late 20s, our body's natural production of collagen and elastin—the structural proteins that keep our skin taut and bouncy—begins to steadily decline. Compounded by gravity, sun damage, and age-related bone resorption, this loss of structural support leads to visible skin laxity.</p>
+      <p>You may begin to notice a loss of definition along the jawline (early jowling), loose, crepey skin on the neck, or a general heaviness in the lower face. In the past, addressing these concerns required invasive surgical facelifts. Today, advanced aesthetic medicine offers highly effective, non-surgical alternatives to tighten and lift the skin.</p>
+      <p>At SK|MD, we offer state-of-the-art, non-surgical skin tightening treatments that deliver targeted, controlled energy deep into the dermal and subdermal layers. These treatments stimulate your body’s natural regenerative healing processes, effectively "shrink-wrapping" the tissue and creating new, healthy collagen to firm and tighten the skin from within.</p>
+    
+          </div>
+        }
+        approach={
+          <div className="space-y-4">
+            
+      <p>Our approach to skin tightening is tailored to the degree of laxity and the specific anatomy of your face and neck. We utilize sophisticated energy-based devices (such as Radiofrequency or targeted ultrasound) that safely bypass the surface of the skin to deliver therapeutic heat deep into the dermis.</p>
+      <p>This deep dermal heating causes immediate contraction of existing collagen fibers (providing an initial visible tightening) and kicks off a long-term process of neocollagenesis—the synthesis of fresh, strong collagen over the following 2 to 6 months. This results in progressive, natural-looking lifting and firming.</p>
+      <p>To maximize results, we frequently combine energy-based tightening procedures with specialized firming skincare and, when necessary, strategic dermal fillers to provide structural support where bone and fat loss have occurred.</p>
+    
+          </div>
+        }
+        symptoms={["Noticeable skin laxity, softening of the jawline, or early jowling?","Loose, thin, or crepey skin on the neck, décolletage, or lower face?","A desire for facial contouring and lifting without the risks or downtime of invasive surgery?"]}
+        treatments={["Energy-based deep dermal heating (RF)","Collagen synthesis stimulation protocols","Structural support with dermal fillers","Specialized firming and lifting skincare"]}
+        faqs={[{"question":"How long does non-surgical skin tightening last?","answer":"Because these treatments stimulate your own natural collagen production, results are long-lasting, typically enduring for 1 to 2 years. Maintenance sessions can help prolong the firming effects indefinitely."},{"question":"Is there any downtime after the procedure?","answer":"Most energy-based skin tightening treatments involve zero to minimal downtime. You may experience slight redness or warmth immediately after, but you can return to your normal activities right away."}]}
       />
       <Footer />
     </>

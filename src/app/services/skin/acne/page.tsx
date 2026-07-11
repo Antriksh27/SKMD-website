@@ -4,8 +4,8 @@ import Footer from '@/components/Footer';
 import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
 
 export const metadata: Metadata = {
-  title: 'Acne Treatment in Mumbai | Dr. Shrea Kapoor – SK|MD Clinic',
-  description: 'Expert acne treatment in Juhu, Mumbai. Dr. Shrea Kapoor treats chronic acne with a root-cause medical approach — no quick fixes, long-term clear skin.',
+  title: 'Acne Treatment in Mumbai | Pimple Cure & Cystic Acne | SK|MD',
+  description: 'Effective acne treatment at SK|MD in Mumbai. We target the root cause of breakouts, hormonal acne, and cystic acne for clear, blemish-free skin. Book now.',
   alternates: {
     canonical: 'https://www.skmdclinic.com/services/skin/acne',
   },
@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Acne Treatment in Mumbai | SK|MD Clinic",
-  "description": "Expert acne treatment in Juhu, Mumbai. Dr. Shrea Kapoor treats chronic acne with a root-cause medical approach — no quick fixes, long-term clear skin.",
+  "name": "Acne Treatment in Mumbai | Pimple Cure & Cystic Acne | SK|MD",
+  "description": "Effective acne treatment at SK|MD in Mumbai. We target the root cause of breakouts, hormonal acne, and cystic acne for clear, blemish-free skin. Book now.",
   "url": "https://www.skmdclinic.com/services/skin/acne",
   "about": {
     "@type": "MedicalCondition",
@@ -65,10 +65,29 @@ export default function Page() {
         condition="Acne"
         category="Skin"
         categorySlug="skin"
-        description="Acne is an inflammatory condition — not a cosmetic inconvenience. What appears as surface breakouts often reflects deeper inflammatory activity. When not managed decisively and early, this can result in pigmentation and permanent scarring."
-        approach="At SK|MD, acne treatment begins with: Clinical grading, Trigger identification (hormonal, stress-related, lifestyle), Inflammation suppression, and Barrier repair. We stabilise acne first — because stable skin heals better."
-        symptoms={["Surface breakouts", "Deep inflammatory activity", "Pigmentation", "Permanent scarring"]}
-        treatments={["Prescription medical therapy", "Personalised home-care regimens", "Chemical peels for active acne", "Laser treatments when required"]}
+        heroTitle="Targeted Acne Treatments for Clear, Healthy Skin"
+        heroSubtitle="Stop the cycle of breakouts with medical-grade treatments designed to heal inflammation and prevent future pimples."
+        description={
+          <div className="space-y-4">
+            
+      <p>Acne is a complex, multi-factorial skin condition that goes far beyond a simple surface breakout. It occurs when hair follicles become plugged with oil (sebum) and dead skin cells, creating an ideal environment for bacteria (Cutibacterium acnes) to thrive and cause intense inflammation. While it is incredibly common during puberty, adult acne—particularly hormonal acne along the jawline and chin—is a rising concern.</p>
+      <p>Over-the-counter drying lotions or generic spot treatments often fail because they only treat the symptom, completely ignoring the root cause. Factors such as hormonal fluctuations, high-glycemic diets, chronic stress, and compromised skin barriers heavily influence acne severity. Whether you struggle with occasional flare-ups, persistent blackheads, or deep, painful cystic breakouts, an accurate diagnosis is the critical first step to clear skin.</p>
+      <p>At SK|MD, we move beyond generic creams. We understand the profound psychological impact acne can have on self-esteem. Our goal is to quickly soothe active inflammation to prevent permanent scarring, while simultaneously regulating your skin's natural oil production and restoring its clarity.</p>
+    
+          </div>
+        }
+        approach={
+          <div className="space-y-4">
+            
+      <p>Our approach at SK|MD begins with a detailed, root-cause assessment. We don't just look at the pimple; we evaluate your lifestyle, diet, stress levels, and hormonal health to identify exact triggers. Once the root cause is established, we create a highly customized treatment plan tailored specifically to your skin's tolerance.</p>
+      <p>This includes prescribing targeted topical and oral medications to address infection and inflammation from within. We focus heavily on barrier repair—using the right cleansers and moisturizers so your skin isn't stripped and irritated by acne medications.</p>
+      <p>To accelerate your results, we incorporate advanced, medical-grade in-clinic procedures. This may include customized chemical peels (like Salicylic or Mandelic acid) to deeply exfoliate the pores, precise extraction therapies to safely remove comedones, and specialized therapies to fade the red or brown marks left behind.</p>
+    
+          </div>
+        }
+        symptoms={["Painful, deep cystic pimples under the skin?","Frequent blackheads and whiteheads across the T-zone?","Breakouts that consistently worsen during stressful periods or hormonal shifts?"]}
+        treatments={["Prescription medical therapy (topical and oral)","Personalised, barrier-safe home-care regimens","Medical-grade chemical peels for active acne","Safe extraction therapies when required"]}
+        faqs={[{"question":"Can cystic acne be cured completely?","answer":"While acne is a chronic condition that can fluctuate with hormones and stress, it can be highly effectively managed. With the right medical intervention, we can bring severe cystic acne under complete control, preventing future flare-ups and avoiding permanent scarring."},{"question":"How long does it take for acne treatments to work?","answer":"Topical and oral acne treatments typically take 4 to 8 weeks to show significant results, as the skin needs time to turn over and heal deeply. However, in-clinic treatments like chemical peels can help dry out active pimples and reduce inflammation much faster."}]}
       />
       <Footer />
     </>

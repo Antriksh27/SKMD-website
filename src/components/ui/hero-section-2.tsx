@@ -100,26 +100,26 @@ const HeroSection = React.forwardRef<HTMLElement, HeroSectionProps>(
                 {description && (
                   <motion.div
                     variants={itemVariants}
-                    className="relative mb-8 pl-5 border-l-2 border-accent"
+                    className="relative mb-8 pl-5 border-l-2 border-accent/40"
                   >
-                    <p className="text-foreground/90 font-serif italic text-lg lg:text-xl leading-relaxed max-w-[90%] lg:max-w-md">
+                    <p className="italic text-xl lg:text-2xl text-foreground/80 leading-snug max-w-[90%] lg:max-w-md" style={{ fontFamily: 'var(--font-display)' }}>
                       "{description}"
                     </p>
                   </motion.div>
                 )}
 
                 {/* Benefits Pills */}
-                <div className="flex flex-wrap gap-2 mb-4 lg:mb-6">
+                <div className="flex flex-wrap gap-3 mb-4 lg:mb-6">
                     {benefits.map((benefit, index) => (
                         <motion.div 
                           key={index}
                           variants={itemVariants}
-                          className="inline-flex items-center bg-white rounded-full px-3 py-1.5 shadow-sm border border-[#2D4A23]/10 hover:shadow-md transition-shadow cursor-default"
+                          className="inline-flex items-center bg-white rounded-full px-4 py-2 shadow-sm border border-[#2D4A23]/10 hover:shadow-md transition-shadow cursor-default"
                         >
-                            <div className="w-3 h-3 rounded-full bg-[#2D4A23]/10 flex items-center justify-center mr-2">
-                                <Check className="w-1.5 h-1.5 text-[#2D4A23]" />
+                            <div className="w-4 h-4 rounded-full bg-[#2D4A23]/10 flex items-center justify-center mr-2.5">
+                                <Check className="w-2.5 h-2.5 text-[#2D4A23]" />
                             </div>
-                            <span className="text-[10px] lg:text-[11px] text-foreground font-bold">
+                            <span className="text-xs lg:text-sm text-foreground font-bold">
                                 {benefit}
                             </span>
                         </motion.div>

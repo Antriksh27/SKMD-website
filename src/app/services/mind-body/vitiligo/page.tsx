@@ -4,25 +4,90 @@ import Footer from '@/components/Footer';
 import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
 
 export const metadata: Metadata = {
-  title: 'Vitiligo Treatment Mumbai | SK|MD Clinic',
-  description: 'Manage vitiligo with targeted repigmentation and an understanding of the psychological stress axis. Expert care in Juhu, Mumbai.',
+  title: 'Vitiligo Treatment in Mumbai | Pigmentation Restoration | SK|MD',
+  description: 'Evidence-based vitiligo treatment in Mumbai. SK|MD provides advanced medical therapies to stabilize pigment loss and promote repigmentation.',
   alternates: {
     canonical: 'https://www.skmdclinic.com/services/mind-body/vitiligo',
   },
 };
 
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Vitiligo Treatment in Mumbai | Pigmentation Restoration | SK|MD",
+  "description": "Evidence-based vitiligo treatment in Mumbai. SK|MD provides advanced medical therapies to stabilize pigment loss and promote repigmentation.",
+  "url": "https://www.skmdclinic.com/services/mind-body/vitiligo",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "Vitiligo"
+  },
+  "author": {
+    "@type": "Physician",
+    "name": "Dr. Shrea Kapoor"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.skmdclinic.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://www.skmdclinic.com/services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mind & Body",
+        "item": "https://www.skmdclinic.com/services/mind-body"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Vitiligo",
+        "item": "https://www.skmdclinic.com/services/mind-body/vitiligo"
+      }
+    ]
+  }
+};
+
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
         condition="Vitiligo"
         category="Mind & Body"
         categorySlug="mind-body"
-        description="Vitiligo is an autoimmune condition leading to pigment loss. Psychological stress may influence immune activity and progression patterns. Treatment begins with mapping distribution and immune assessment."
-        approach="Management focuses on immune stability and pigment restoration. For patients with stress-triggered flares, the structured Mind-Skin intervention is recommended alongside medical management."
-        symptoms={["Autoimmune pigment loss", "White patches", "Stress-influenced immune activity", "Progression patterns linked to emotional triggers"]}
-        treatments={["Targeted repigmentation therapy", "Immune-modulating topical treatment", "Light-based therapy when indicated", "Long-term monitoring", "Surgical Options (Skin Transplant, NCES)", "Autoimmune Reset Programme"]}
+        heroTitle="Specialized Care for Vitiligo"
+        heroSubtitle="Compassionate, medical-grade treatments aimed at stabilizing pigment loss and encouraging repigmentation."
+        description={
+          <div className="space-y-4">
+            
+      <p>Vitiligo is a complex autoimmune condition in which the body’s own immune system mistakenly attacks and destroys melanocytes—the specialized cells responsible for producing melanin (the pigment that gives skin its color). This destruction results in the appearance of distinct, milky-white patches on the skin, which can spread progressively over time and may also affect the hair, causing premature whitening.</p>
+      <p>While vitiligo is not physically painful or medically dangerous, its psychological and social impact can be incredibly profound. The visible loss of pigment often leads to severe emotional distress, anxiety, and a loss of self-confidence. Furthermore, the condition is highly reactive to the nervous system; significant emotional stress, physical trauma to the skin, or severe illness can act as a trigger, rapidly accelerating the spread of the white patches.</p>
+      <p>At SK|MD, we recognize the immense emotional weight of living with vitiligo. Our psychodermatology approach is deeply comprehensive and two-fold: we utilize aggressive, advanced medical therapies to halt the progression of the disease and stimulate repigmentation, while simultaneously providing the crucial emotional support and stress-management tools needed to navigate the condition confidently.</p>
+    
+          </div>
+        }
+        approach={
+          <div className="space-y-4">
+            
+      <p>Our medical strategy focuses first on stabilization. If the vitiligo is actively spreading, we utilize targeted topical immunomodulators, prescription corticosteroid therapies, and occasionally oral medications to quickly suppress the autoimmune attack and halt further pigment loss.</p>
+      <p>Once the condition is stabilized, our focus shifts to repigmentation. We may recommend specific, targeted light therapies (like Excimer laser or NBUVB) in combination with advanced topicals. These therapies work by stimulating dormant melanocytes deep within the hair follicles to migrate to the surface and slowly repigment the white patches.</p>
+      <p>Integral to our treatment plan is psychodermatological support. We work closely with you to manage the emotional aspects of the condition, reduce stress-induced triggers that cause spreading, and build resilience. We provide a deeply empathetic, non-judgmental environment where your mental well-being is prioritized just as highly as your skin health.</p>
+    
+          </div>
+        }
+        symptoms={["The sudden or gradual appearance of sharply defined, milky-white patches on the skin, often symmetrical?","Premature whitening or graying of the hair on your scalp, eyelashes, eyebrows, or beard?","Noticeable worsening or rapid spreading of pigment loss during times of significant emotional or physical stress?"]}
+        treatments={["Targeted topical immunomodulators and corticosteroids","Coordination for specific targeted light therapies (NBUVB)","Systemic stabilization protocols for active spreading","Dedicated psychodermatological emotional support"]}
+        faqs={[{"question":"Can the white patches of vitiligo be completely repigmented?","answer":"Repigmentation is absolutely possible, especially for vitiligo on the face and neck. However, results vary depending on how long the patches have been present and their location on the body. Early intervention is the key to the best repigmentation results."},{"question":"Why did my vitiligo spread after a stressful event?","answer":"Emotional or physical stress acts as a major trigger for autoimmune conditions. Stress hormones can exacerbate the immune system's attack on the melanocytes, causing the condition to rapidly spread. This is why stress management is a core pillar of our vitiligo treatment."}]}
       />
       <Footer />
     </>

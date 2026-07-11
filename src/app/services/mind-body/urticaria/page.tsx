@@ -4,25 +4,90 @@ import Footer from '@/components/Footer';
 import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
 
 export const metadata: Metadata = {
-  title: 'Urticaria Treatment Mumbai | SK|MD Clinic',
-  description: 'Manage recurrent hives and immune hypersensitivity in Juhu, Mumbai. Nervous system regulation and trigger identification.',
+  title: 'Urticaria & Hives Treatment Mumbai | Allergy Relief | SK|MD',
+  description: 'Expert diagnosis and treatment for Urticaria (Hives) at SK|MD Mumbai. Find relief from chronic itching, welts, and stress-induced allergic responses.',
   alternates: {
     canonical: 'https://www.skmdclinic.com/services/mind-body/urticaria',
   },
 };
 
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Urticaria & Hives Treatment Mumbai | Allergy Relief | SK|MD",
+  "description": "Expert diagnosis and treatment for Urticaria (Hives) at SK|MD Mumbai. Find relief from chronic itching, welts, and stress-induced allergic responses.",
+  "url": "https://www.skmdclinic.com/services/mind-body/urticaria",
+  "about": {
+    "@type": "MedicalCondition",
+    "name": "Urticaria"
+  },
+  "author": {
+    "@type": "Physician",
+    "name": "Dr. Shrea Kapoor"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.skmdclinic.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://www.skmdclinic.com/services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mind & Body",
+        "item": "https://www.skmdclinic.com/services/mind-body"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Urticaria",
+        "item": "https://www.skmdclinic.com/services/mind-body/urticaria"
+      }
+    ]
+  }
+};
+
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
         condition="Urticaria"
         category="Mind & Body"
         categorySlug="mind-body"
-        description="Urticaria presents as recurrent hives caused by immune hypersensitivity. Stress physiology and nervous system activation can intensify histamine responses. Treatment begins with identifying triggers and immune patterns."
-        approach="Stability is achieved through immune balance and trigger control. For patients with recurrent or stress-triggered flares, the structured Mind-Skin intervention is recommended."
-        symptoms={["Recurrent hives", "Immune hypersensitivity", "Stress-intensified histamine responses", "Nervous system activation impacting skin"]}
-        treatments={["Antihistamine and immune-stabilising therapy", "Trigger identification", "Nervous system regulation guidance", "Structured follow-up care", "Mind-Skin Programme integration"]}
+        heroTitle="Find Relief from Urticaria and Hives"
+        heroSubtitle="Effective medical management for unpredictable welts and chronic itching driven by immune and nervous system responses."
+        description={
+          <div className="space-y-4">
+            
+      <p>Urticaria, commonly known as hives, presents as sudden, intensely itchy, raised red or skin-colored welts (wheals) on the surface of the skin. They occur when specialized immune cells in the skin (mast cells) release massive amounts of histamine and other inflammatory chemicals into the bloodstream, causing blood vessels to leak fluid into the surrounding tissue.</p>
+      <p>While acute urticaria (lasting less than six weeks) is often a straightforward allergic reaction to a specific food, medication, or infection, Chronic Spontaneous Urticaria is far more complex and frustrating. It can last for months or years, with hives appearing daily with no obvious external cause. Crucially, chronic hives are incredibly sensitive to the nervous system; stress, anxiety, emotional exhaustion, and even physical factors like heat or pressure can trigger massive histamine dumps.</p>
+      <p>Living with chronic hives is unpredictable and exhausting, severely impacting sleep and daily function. At SK|MD, we work meticulously to investigate potential hidden triggers, powerfully suppress the histamine response, and provide the long-term medical and psychological stability needed to calm the skin and prevent recurrent outbreaks.</p>
+    
+          </div>
+        }
+        approach={
+          <div className="space-y-4">
+            
+      <p>Our approach to urticaria requires careful investigative dermatology. We begin with detailed history-taking and appropriate diagnostics to rule out underlying autoimmune issues, hidden chronic infections, or specific environmental and dietary allergens.</p>
+      <p>Medically, we prescribe advanced, non-drowsy antihistamine protocols. For chronic cases, standard over-the-counter doses are often insufficient; we carefully titrate prescription medications to safely suppress the mast cell response and keep the hives at bay without causing daily fatigue.</p>
+      <p>Because the nervous system plays such a massive role in chronic urticaria, we heavily incorporate psychodermatology. We provide strategies for nervous system regulation, helping you manage stress-induced histamine release. Our ultimate goal is to stabilize your immune system, providing complete symptom relief while we work to resolve the underlying triggers.</p>
+    
+          </div>
+        }
+        symptoms={["Raised, intensely itchy, red or skin-colored welts that appear suddenly, change shape, and migrate across the body?","Deep swelling (angioedema) that often accompanies the hives, particularly around the eyes, lips, or throat?","Unpredictable flare-ups that seem closely tied to high stress, extreme heat, or emotional exhaustion?"]}
+        treatments={["Comprehensive trigger investigation and diagnostics","Advanced, non-drowsy prescription antihistamine protocols","Nervous system regulation to calm stress-induced flares","Long-term medical stabilization plans"]}
+        faqs={[{"question":"Can stress really cause hives even if I'm not allergic to anything?","answer":"Yes, absolutely. Stress activates the sympathetic nervous system and triggers the release of neuropeptides that can directly cause your mast cells to degranulate and release histamine, resulting in severe hives without any external allergen present."},{"question":"Are chronic hives permanent?","answer":"No. While Chronic Spontaneous Urticaria can last for months or even years, it is highly treatable. In the vast majority of cases, the condition eventually burns itself out and resolves completely. Our goal is to keep you entirely symptom-free while the condition runs its course."}]}
       />
       <Footer />
     </>

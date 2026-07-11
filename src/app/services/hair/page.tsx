@@ -6,8 +6,8 @@ import BookingCTA from '@/components/ui/BookingCTA';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Hair Loss & Scalp Treatments Mumbai | Dr. Shrea Kapoor – SK|MD',
-  description: 'Evidence-based hair loss and scalp treatments in Juhu, Mumbai. PRP, mesotherapy, and regenerative scalp care by Dr. Shrea Kapoor, MD Dermatologist.',
+  title: 'Hair Fall & Scalp Treatments in Mumbai | Hair Loss & Dandruff | SK|MD',
+  description: 'Regain your hair\'s health with targeted hair and scalp treatments at SK|MD. Medical solutions for hair loss, thinning hair, dandruff, and damaged hair in Mumbai.',
   alternates: {
     canonical: 'https://www.skmdclinic.com/services/hair',
   },
@@ -21,24 +21,24 @@ export default function HairServicesPage() {
   ];
 
   const conditions = [
-    { title: "Hair Loss & Balding", href: "/services/hair/hair-loss", desc: "Progressive hair thinning, widened parting, and male/female pattern baldness." },
-    { title: "Dandruff & Scalp Health", href: "/services/hair/dandruff", desc: "Medical management for persistent flaking, redness, and scalp inflammation." },
-    { title: "Damaged Hair & Structural Weakening", href: "/services/hair/damaged-hair", desc: "Support for breakage, structural weakening, and deteriorating hair quality." }
+    { title: "Hair Loss & Balding", href: "/services/hair/hair-loss", desc: "Comprehensive diagnostic and regenerative therapies to halt shedding, stimulate dormant follicles, and treat male or female pattern baldness." },
+    { title: "Dandruff & Scalp Health", href: "/services/hair/dandruff", desc: "Expert medical management to eradicate persistent flaking, soothe severe itching, and balance the scalp microbiome for long-term health." },
+    { title: "Damaged Hair & Structural Weakening", href: "/services/hair/damaged-hair", desc: "Advanced peptide and restructuring treatments to repair cuticular damage, stop breakage, and restore the natural moisture-protein balance." },
+    { title: "Other Concerns We Treat", href: "/services/hair", desc: "Targeted clinical treatments for a variety of complex scalp conditions, ensuring robust hair density and overall follicle vitality." }
   ];
 
   const noticingList = [
-    "Increased hair fall while washing?",
-    "A widening hair line and scalp show?",
-    "Persistent dandruff?",
-    "Hair shedding after a stressful period?"
+    "Excessive daily hair shedding, noticeable thinning at the crown, or a widening of your hair parting?",
+    "A persistently inflamed, itchy scalp accompanied by severe dandruff or thick, greasy flakes?",
+    "Severely dry, brittle, and chemically damaged hair that snaps and breaks mid-shaft?",
+    "A receding hairline, sudden bald patches, or male/female pattern baldness (Androgenetic Alopecia)?"
   ];
 
   const approachList = [
-    "Dermatologist-led diagnosis",
-    "Trichoscopic scalp examination",
-    "Solving for stress, lifestyle and hormonal factors",
-    "Advanced Treatments: PRP, Growth Factor, Microneedling, Mesotherapy, Regenerative Therapies",
-    "Home care & long-term maintenance planning"
+    "Precision Diagnostics: Utilizing advanced trichoscopy to magnify the scalp and accurately diagnose the specific type of alopecia before any treatment begins.",
+    "Regenerative Interventions: Leveraging advanced clinical procedures like Growth Factor concentrates and microneedling to stimulate dormant follicles.",
+    "Medical Stabilization: Prescribing proven topical and oral therapies to block the hormones responsible for follicle miniaturization and stabilize active shedding.",
+    "Microbiome Balancing: Deeply purifying the scalp environment to eliminate fungal overgrowth, inflammation, and chronic dandruff, ensuring a healthy foundation for growth."
   ];
 
   return (
@@ -47,18 +47,19 @@ export default function HairServicesPage() {
       
       {/* 1. HEADLINE */}
       <PageHero 
-        title="Evidence-Based Hair Loss & Scalp Treatments"
-        subtitle="Dermatologist-Led Care in Mumbai"
+        title="Restore Your Hair’s Strength and Vitality"
+        subtitle="Clinically proven treatments for hair loss, dandruff, and scalp health—because healthy hair begins at the roots."
         breadcrumbs={breadcrumbs}
       />
 
       {/* 1.5 INTRO TEXT */}
       <section className="py-16 lg:py-24 bg-white relative border-b border-accent/10">
         <div className="container mx-auto px-6 md:px-12 lg:px-20 text-center max-w-4xl">
-          <h2 className="text-2xl md:text-3xl font-light text-foreground mb-8">“Hair is identity, presence and quiet confidence” — Dr Shrea Kapoor</h2>
+          <h2 className="text-2xl md:text-3xl font-light text-foreground mb-8">Advanced Hair Restoration. Clinical Precision. Sustainable Growth.</h2>
           <div className="space-y-6 text-foreground/80 font-light text-lg leading-relaxed">
-            <p>Hair loss is influenced by genetics, hormones, inflammation and stress.</p>
-            <p>At SK|MD, we provide evidence-based hair loss treatment and regenerative scalp care — integrating dermatology with an understanding of the stress–inflammation–hair axis.</p>
+            <p>Hair thinning and chronic scalp conditions are rarely isolated issues; they are almost always a biological reflection of internal imbalances, hormonal shifts, nutritional deficiencies, or severe psychological stress. Resolving these issues requires an expert medical diagnosis, not just cosmetic hair serums.</p>
+            <p>At SK|MD, we practice evidence-based trichology. We do not rely on generic hair vitamins or temporary cover-ups. Instead, we focus on revitalizing the cellular environment of your scalp. By addressing the precise underlying medical triggers, we can successfully force hair follicles out of their shedding phase and back into an active growth phase.</p>
+            <p>From targeted, non-surgical regenerative therapies for pattern baldness to specialized protocols for severe Seborrheic Dermatitis and structural hair damage, our holistic approach ensures long-term hair density and a deeply healthy scalp.</p>
           </div>
         </div>
       </section>
@@ -181,6 +182,52 @@ export default function HairServicesPage() {
              ))}
            </div>
          </div>
+      </section>
+
+      {/* 6. SEO CONTENT & FAQS */}
+      <section className="py-20 lg:py-32 bg-white relative border-t border-accent/10">
+        <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-4xl">
+          <div className="space-y-12">
+            {/* Detailed SEO Content */}
+            <div>
+              <h2 className="text-3xl font-light text-foreground mb-6">Evidence-Based Hair Restoration & Scalp Health in Mumbai</h2>
+              <div className="space-y-6 text-foreground/80 font-light leading-relaxed">
+                <p>
+                  Hair thinning, excessive shedding, and persistent scalp issues are rarely localized problems; they are almost always a reflection of internal imbalances, nutritional deficiencies, hormonal shifts, or high stress levels. At SK|MD, we understand the profound emotional and psychological impact of hair loss. We do not rely on generic hair vitamins or temporary cosmetic cover-ups. Instead, we focus on revitalizing the scalp environment at a cellular level and addressing the underlying medical triggers that force hair follicles into an early shedding phase.
+                </p>
+                <p>
+                  Our diagnostic process begins with a comprehensive medical evaluation. Utilizing advanced trichoscopic analysis, we deeply examine the scalp microbiome and magnify the hair follicles to accurately diagnose the specific type of alopecia—whether it is Androgenetic Alopecia (pattern baldness), Telogen Effluvium (stress-induced shedding), or inflammatory conditions like severe Seborrheic Dermatitis. This precision diagnosis forms the foundation of a truly effective, customized treatment plan.
+                </p>
+                <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">Advanced Regenerative Hair Therapies</h3>
+                <p>
+                  From targeted, evidence-based medical management using proven topical and oral therapies to state-of-the-art regenerative treatments, our holistic approach ensures sustainable hair growth. We specialize in advanced in-clinic procedures such as Growth Factor concentrates, PRP alternatives, and clinical microneedling. These procedures work by delivering potent signaling proteins and essential nutrients directly to the hair bulge, effectively waking up dormant follicles, prolonging the active growth phase, and significantly improving overall hair density and shaft thickness.
+                </p>
+                <p>
+                  Beyond hair regrowth, we place a massive emphasis on foundational scalp health. By actively balancing the scalp microbiome and reducing chronic inflammation, we eliminate issues like severe dandruff and structural hair damage, ensuring that the new hair growing from your follicles is strong, resilient, and well-protected.
+                </p>
+              </div>
+            </div>
+
+            {/* FAQs */}
+            <div>
+              <h2 className="text-3xl font-light text-foreground mb-8">Frequently Asked Questions</h2>
+              <div className="space-y-6">
+                <div className="p-6 bg-pearl rounded-lg border border-accent/10">
+                  <h3 className="text-xl font-medium text-foreground mb-3">What is the most effective treatment for hair thinning?</h3>
+                  <p className="text-foreground/80 font-light leading-relaxed">
+                    The most effective approach depends heavily on the root cause. After a thorough trichoscopic evaluation, we often use a combination of medical therapies, targeted topical serums, and advanced in-clinic procedures like microneedling or growth factor treatments to stimulate dormant follicles.
+                  </p>
+                </div>
+                <div className="p-6 bg-pearl rounded-lg border border-accent/10">
+                  <h3 className="text-xl font-medium text-foreground mb-3">Can severely damaged hair be repaired completely?</h3>
+                  <p className="text-foreground/80 font-light leading-relaxed">
+                    While severely chemically damaged hair cannot be fully "healed" back to its virgin state, we can significantly improve its texture, restore the moisture-protein balance to prevent further breakage, and stimulate the growth of healthy new hair from a nourished scalp.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <BookingCTA />

@@ -81,13 +81,34 @@ export default function Page() {
             
       <p>Our pigmentation protocols are rooted in precise diagnosis. We use advanced diagnostic tools to determine whether your pigment is epidermal (surface level), dermal (deep), or mixed, which entirely dictates the treatment plan.</p>
       <p>We build tailored, depigmenting skincare regimens utilizing powerful tyrosinase inhibitors (like Tranexamic acid, Kojic acid, and Vitamin C) to stop pigment formation at the source. In-clinic, we utilize medical-grade chemical peels to lift existing pigment safely without irritating the skin.</p>
-      <p>For deeper, more persistent pigmentation, we incorporate extremely gentle, targeted laser therapies that shatter pigment particles without inducing excess heat or rebound hyperpigmentation. Strict sun protection protocols and skin barrier support remain the foundation of all our brightening therapies.</p>
+      <p>For deeper, more persistent pigmentation and uneven texture, we incorporate advanced clinical exfoliation treatments and tailored peeling protocols that safely lift stubborn pigment, accelerate cell turnover, and restore natural glow without triggering rebound hyperpigmentation. Strict sun protection protocols and skin barrier support remain the foundation of all our brightening therapies.</p>
     
           </div>
         }
         symptoms={["Symmetrical dark patches on the cheeks, forehead, or upper lip (Melasma)?","Sun spots, freckles, or overall skin dullness that makes you look tired?","Uneven skin tone that simply doesn't respond to over-the-counter brightening serums?"]}
-        treatments={["Customized depigmenting skincare regimens","Medical-grade brightening peels","Gentle, low-heat laser therapies","Oral medications for stubborn melasma"]}
-        faqs={[{"question":"Is melasma curable?","answer":"Melasma is a chronic condition with no permanent 'cure', but it is highly manageable. With strict sun protection, the right active skincare, and gentle maintenance treatments, we can clear the patches and keep them away long-term."},{"question":"Why did my pigmentation return after a laser treatment?","answer":"If aggressive, high-heat lasers are used on conditions like melasma, the heat causes inflammation which triggers the melanocytes to produce more pigment (rebound hyperpigmentation). That is why SK|MD only uses highly specific, low-heat protocols for sensitive pigmentation."}]}
+        treatments={["Customized depigmenting skincare regimens","Medical-grade chemical peels","Advanced clinical exfoliation treatments","Oral medications for stubborn melasma"]}
+        faqs={[
+          {
+            question: "Can stubborn melasma be cured permanently?",
+            answer: "Melasma is a chronic pigmentary condition deeply linked to UV exposure and hormones. While it cannot be permanently cured, it can be successfully faded and maintained in remission through medical depigmenting regimens, targeted peels, and strict UV/visible light defense."
+          },
+          {
+            question: "Why does pigmentation worsen after aggressive treatments on Indian skin?",
+            answer: "Melanin-rich skin responds to heat, friction, or harsh lasers with Post-Inflammatory Hyperpigmentation (PIH). At SK|MD, we use gentle, progressive protocols that safely lift pigment without triggering defensive melanocyte rebound."
+          },
+          {
+            question: "What is the most effective treatment for sun spots and uneven skin tone?",
+            answer: "A multi-modal protocol combining prescription tyrosinase inhibitors (azelaic acid, tranexamic acid, kojic acid) with superficial medical peels and professional clinical exfoliation yields the safest, most uniform results."
+          },
+          {
+            question: "Does blue light from screens cause facial pigmentation?",
+            answer: "Yes. High-Energy Visible (HEV) blue light from screens and sunlight stimulates melanocytes to produce persistent hyperpigmentation in darker skin types. We recommend tinted broad-spectrum sunscreens containing iron oxides for complete protection."
+          },
+          {
+            question: "How long does it take to see results from dermatological pigmentation treatments?",
+            answer: "Superficial sun damage often begins lightening within 3 to 4 weeks. Deeper dermal pigmentation or stubborn melasma generally requires 8 to 12 weeks of consistent medical care."
+          }
+        ]}
       />
       <Footer />
     </>

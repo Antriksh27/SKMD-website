@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Appearance of fine lines and wrinkles around the eyes (crow's feet), forehead, and mouth?","Loss of facial volume, flattened cheeks, and subtle sagging in the lower face or jawline?","Dullness, uneven texture, enlarged pores, and increased skin fragility?"]}
         treatments={["Neuromodulators (Botox) for wrinkle relaxation","Hyaluronic Acid Dermal Fillers for volume and lift","Bio-remodeling agents (Profhilo) for deep hydration","Collagen induction therapies (Microneedling/Peels)"]}
-        faqs={[{"question":"When should I start anti-aging treatments?","answer":"Prevention is always better than correction. Many patients start 'prejuvenation' in their late 20s or early 30s with gentle collagen-stimulating treatments and prescription retinoids to delay the onset of deep wrinkles."},{"question":"Will Botox make my face look frozen?","answer":"Not when done correctly. Dr. Shrea Kapoor specializes in 'micro-dosing' and precise placement of neuromodulators to soften wrinkles while completely preserving your natural facial expressions."}]}
+        faqs={[
+          {
+            question: "What is 'Prejuvenation' in modern dermatology?",
+            answer: "Prejuvenation is a proactive anti-aging approach that focuses on maintaining collagen reserves, strengthening the skin barrier, and preventing cellular breakdown in your late 20s and 30s before deep wrinkles and volume loss set in."
+          },
+          {
+            question: "What is the difference between dynamic and static wrinkles?",
+            answer: "Dynamic wrinkles appear only during facial expressions (like crow's feet when smiling or forehead lines when raising brows), whereas static wrinkles remain visible even when the face is completely relaxed due to collagen depletion."
+          },
+          {
+            question: "Are anti-aging injectables (like neuromodulators and bio-remodelers) noticeable or unnatural?",
+            answer: "When administered by a skilled dermatologist, modern treatments preserve your natural facial expressions and simply relax hyperactive muscles or deeply hydrate tissue, avoiding the frozen or overfilled look."
+          },
+          {
+            question: "How does medical skin rejuvenation compare to over-the-counter anti-wrinkle creams?",
+            answer: "Over-the-counter creams only hydrate the superficial stratum corneum. Dermatological procedures (collagen induction, medical retinoids, bio-remodeling) penetrate deeply to stimulate genuine collagen and elastin synthesis in the dermis."
+          },
+          {
+            question: "At what age should I start clinical anti-aging treatments?",
+            answer: "Most individuals benefit from beginning preventative treatments—such as medical-grade antioxidants, daily SPF 50+, and periodic collagen-stimulating therapies—around age 25 to 30, when natural collagen synthesis drops by approximately 1% each year."
+          }
+        ]}
       />
       <Footer />
     </>

@@ -26,7 +26,7 @@ const About = () => {
                 className="w-full h-full relative"
               >
                 <Image 
-                  src="/Screenshot 2026-01-16 at 10_02_06 AM.avif" 
+                  src="/Screenshot 2026-09-04 100347.png" 
                   alt="Dr. Shrea Kapoor"
                   fill
                   className="object-cover transition-all duration-1000 hover:scale-110"
@@ -55,7 +55,7 @@ const About = () => {
                   A Globally Trained Dermatologist Specializing In The Mind–Skin Connection
                 </p>
                 <p className="text-sm lg:text-base font-light text-foreground/80 leading-relaxed max-w-2xl">
-                  Dr. Shrea Kapoor combines advanced dermatology with clinical psychology to treat skin concerns holistically—addressing both visible symptoms and their underlying causes. At SK|MD, her globally trained approach brings together clinical precision, aesthetics, and psychological well-being.
+                  Dr. Shrea Kapoor combines advanced dermatology with clinical psychology to treat skin concerns holistically—addressing both visible symptoms and their underlying causes. At SK|MD, her globally trained approach brings together clinical precision, aesthetics, and overall well-being.
                 </p>
                 
                 <div className="py-1 mb-6">
@@ -71,7 +71,7 @@ const About = () => {
                       <div className="space-y-2">
                         <h4 className="text-base lg:text-lg font-medium text-foreground">Academic Excellence</h4>
                         <p className="text-sm lg:text-base font-light text-foreground/80 leading-relaxed">
-                          Research contributor at John Hopkins, Presented at Harvard
+                          Researchship at Johns Hopkins, Wellman Lab Harvard- Research Presenter
                         </p>
                       </div>
                       <div className="space-y-2">

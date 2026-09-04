@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Eczema Treatment in Mumbai | Atopic Dermatitis Care | SK|MD',
   description: 'Get expert care for Eczema and Atopic Dermatitis at SK|MD. We focus on barrier repair and stress management to prevent itchy, inflamed flare-ups.',
   alternates: {
-    canonical: 'https://www.skmdclinic.com/services/mind-body/eczema',
+    canonical: 'https://www.skmdclinic.com/services/mind-skin/eczema',
   },
 };
 
@@ -16,7 +16,7 @@ const schema = {
   "@type": "MedicalWebPage",
   "name": "Eczema Treatment in Mumbai | Atopic Dermatitis Care | SK|MD",
   "description": "Get expert care for Eczema and Atopic Dermatitis at SK|MD. We focus on barrier repair and stress management to prevent itchy, inflamed flare-ups.",
-  "url": "https://www.skmdclinic.com/services/mind-body/eczema",
+  "url": "https://www.skmdclinic.com/services/mind-skin/eczema",
   "about": {
     "@type": "MedicalCondition",
     "name": "Eczema"
@@ -43,14 +43,14 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Mind & Body",
-        "item": "https://www.skmdclinic.com/services/mind-body"
+        "name": "Mind-Skin",
+        "item": "https://www.skmdclinic.com/services/mind-skin"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Eczema",
-        "item": "https://www.skmdclinic.com/services/mind-body/eczema"
+        "item": "https://www.skmdclinic.com/services/mind-skin/eczema"
       }
     ]
   }
@@ -63,8 +63,8 @@ export default function Page() {
       <Navbar1 />
       <ConditionPageLayout
         condition="Eczema"
-        category="Mind & Body"
-        categorySlug="mind-body"
+        category="Mind-Skin"
+        categorySlug="mind-skin"
         heroTitle="Comprehensive Relief for Eczema"
         heroSubtitle="Repair your skin barrier and calm chronic inflammation with our integrated approach to managing eczema."
         description={
@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Intensely itchy, red, and inflamed patches, often in the creases of elbows and knees?","Extremely dry, sensitive, or cracked skin that reacts harshly to soaps, fabrics, or weather changes?","Flare-ups that correspond directly with periods of high emotional stress or anxiety?"]}
         treatments={["Rigorous barrier-repair and ceramide hydration routines","Targeted non-steroidal anti-inflammatory topicals","Identification and management of allergens","Psychodermatological stress-trigger management"]}
-        faqs={[{"question":"Is it possible to outgrow eczema?","answer":"Many children outgrow atopic dermatitis as their immune system matures. However, for those who develop or retain it into adulthood, it typically becomes a chronic condition that requires careful, long-term management of the skin barrier and triggers."},{"question":"Why does stress make my eczema so much worse?","answer":"Stress causes your body to release cortisol and other neuropeptides. These chemicals directly increase inflammation in the skin, impair the skin barrier's ability to heal, and make your nerve endings far more sensitive to itching."}]}
+        faqs={[
+          {
+            question: "Why does psychological stress trigger severe eczema flare-ups?",
+            answer: "Stress stimulates the autonomic nervous system to release histamine, substance P, and inflammatory cytokines into the skin. These compounds trigger intense pruritus (itching) and further disrupt an already compromised skin barrier."
+          },
+          {
+            question: "Can eczema be cured, or is it a lifelong condition?",
+            answer: "While atopic eczema is a chronic genetic predisposition, modern dermatological treatments, barrier repair moisturizers, and stress regulation can keep eczema symptom-free for extended periods."
+          },
+          {
+            question: "What is the 'Itch-Scratch Cycle' in eczema, and how do you break it?",
+            answer: "Scratching relieves itch temporarily but damages the epidermis, releasing more inflammatory chemicals that worsen the itch. We break this cycle through barrier repair, prescription non-steroidal anti-inflammatories, and habit-reversal behavioral therapy."
+          },
+          {
+            question: "Are steroid creams safe for managing acute eczema flare-ups?",
+            answer: "When prescribed and monitored by a dermatologist, short courses of topical corticosteroids are safe and effective for rapidly calming severe flares. For maintenance, we transition patients to non-steroidal calcineurin inhibitors to protect skin integrity."
+          },
+          {
+            question: "How should eczema patients bathe to prevent drying out their skin?",
+            answer: "Take short, lukewarm showers using soap-free, syndet cleansers. Within 3 minutes of stepping out, apply a thick, ceramide-rich emollient onto damp skin to seal in hydration."
+          }
+        ]}
       />
       <Footer />
     </>

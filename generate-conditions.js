@@ -165,12 +165,12 @@ const pagesData = [
     treatments: ["Growth factor therapy", "Mesotherapy", "PRP", "Nutritional supplementation protocols", "Scalp health optimisation"]
   },
 
-  // MIND-BODY
+  // MIND-SKIN
   {
-    path: "mind-body/psoriasis",
+    path: "mind-skin/psoriasis",
     condition: "Psoriasis",
-    category: "Mind & Body",
-    categorySlug: "mind-body",
+    category: "Mind-Skin",
+    categorySlug: "mind-skin",
     metaTitle: "Psoriasis Treatment Mumbai | Mind-Skin Approach | SK|MD Clinic",
     metaDescription: "Expert psoriasis management in Juhu, Mumbai. Dr. Shrea Kapoor addresses stress triggers, immune dysregulation, and long-term stability using psychodermatology.",
     whatIsIt: "Psoriasis is a chronic immune-mediated inflammatory skin condition characterised by thick, scaly plaques. Stress is one of its most significant triggers and perpetuators. At SK|MD, management addresses both the inflammatory pathway and the psychological dimension.",
@@ -179,10 +179,10 @@ const pagesData = [
     treatments: ["Prescription topicals (corticosteroids, vitamin D analogues)", "Systemic therapy where needed", "Phototherapy", "Stress regulation and mind-skin practices", "Relapse prevention planning"]
   },
   {
-    path: "mind-body/eczema",
+    path: "mind-skin/eczema",
     condition: "Eczema",
-    category: "Mind & Body",
-    categorySlug: "mind-body",
+    category: "Mind-Skin",
+    categorySlug: "mind-skin",
     metaTitle: "Eczema Treatment Mumbai | Atopic Dermatitis | SK|MD Clinic",
     metaDescription: "Medical eczema treatment in Juhu, Mumbai. Dr. Shrea Kapoor treats atopic dermatitis with barrier repair, stress management, and long-term stability protocols.",
     whatIsIt: "Eczema (atopic dermatitis) is a chronic inflammatory condition causing dry, itchy, inflamed skin. Stress dramatically worsens flares by disrupting the skin barrier and increasing inflammation. The SK|MD approach addresses barrier function alongside triggers.",
@@ -191,10 +191,10 @@ const pagesData = [
     treatments: ["Prescription emollients and barrier repair", "Topical and systemic anti-inflammatories", "Trigger identification", "Psychodermatological stress management", "Long-term maintenance planning"]
   },
   {
-    path: "mind-body/vitiligo",
+    path: "mind-skin/vitiligo",
     condition: "Vitiligo",
-    category: "Mind & Body",
-    categorySlug: "mind-body",
+    category: "Mind-Skin",
+    categorySlug: "mind-skin",
     metaTitle: "Vitiligo Treatment Mumbai | Inside-Out Approach | SK|MD Clinic",
     metaDescription: "Compassionate vitiligo treatment in Juhu, Mumbai. Dr. Shrea Kapoor combines medical dermatology with psychological support for whole-person care.",
     whatIsIt: "Vitiligo causes loss of skin pigment in patches due to destruction of melanocytes. It is an autoimmune condition often exacerbated by stress. Beyond the clinical dimension, vitiligo deeply affects self-confidence and identity — the psychodermatological component of treatment is essential.",
@@ -203,22 +203,22 @@ const pagesData = [
     treatments: ["Phototherapy (NB-UVB)", "Topical immunomodulators", "Systemic treatment (in selected cases)", "Psychodermatological counselling and support"]
   },
   {
-    path: "mind-body/urticaria",
+    path: "mind-skin/urticaria",
     condition: "Urticaria",
-    category: "Mind & Body",
-    categorySlug: "mind-body",
+    category: "Mind-Skin",
+    categorySlug: "mind-skin",
     metaTitle: "Urticaria Treatment Mumbai | Chronic Hives | SK|MD Clinic",
     metaDescription: "Expert urticaria treatment in Juhu, Mumbai. Dr. Shrea Kapoor identifies stress and immune triggers behind chronic hives for lasting relief.",
     whatIsIt: "Urticaria (hives) causes intensely itchy, raised welts that can appear anywhere on the body. Chronic urticaria lasts more than 6 weeks and is frequently stress-triggered or worsened. Identifying the trigger — immune, physical, or psychological — is the first step to management.",
     symptoms: ["Raised, itchy welts that appear and fade", "Flares linked to anxiety or overwhelm", "Swelling of lips or eyes (angioedema)", "Disrupted sleep"],
-    approach: "We work to stabilise the mast cells medically while identifying the exact emotional or physical triggers. Chronic hives are a classic mind-body condition that responds well to dual management.",
+    approach: "We work to stabilise the mast cells medically while identifying the exact emotional or physical triggers. Chronic hives are a classic mind-skin condition that responds well to dual management.",
     treatments: ["Antihistamine protocols", "Immunomodulatory therapy", "Trigger identification and avoidance", "Stress management integration"]
   },
   {
-    path: "mind-body/skin-picking",
+    path: "mind-skin/skin-picking",
     condition: "Skin Picking",
-    category: "Mind & Body",
-    categorySlug: "mind-body",
+    category: "Mind-Skin",
+    categorySlug: "mind-skin",
     metaTitle: "Skin Picking (Excoriation) Treatment Mumbai | SK|MD Clinic",
     metaDescription: "Compassionate treatment for skin picking disorder in Juhu, Mumbai. Dr. Shrea Kapoor combines dermatology and psychodermatology for lasting recovery.",
     whatIsIt: "Skin picking disorder (excoriation disorder) is a body-focused repetitive behaviour causing skin damage, infection, and significant distress. It sits at the intersection of dermatology and psychiatry. The SK|MD approach addresses both the skin damage and the behavioural pattern.",
@@ -227,10 +227,10 @@ const pagesData = [
     treatments: ["Wound care and infection management", "Psychodermatological evaluation", "Habit reversal strategies", "Referral for CBT or psychological support where needed"]
   },
   {
-    path: "mind-body/menopause-skin",
+    path: "mind-skin/menopause-skin",
     condition: "Menopause & Skin",
-    category: "Mind & Body",
-    categorySlug: "mind-body",
+    category: "Mind-Skin",
+    categorySlug: "mind-skin",
     metaTitle: "Menopause Skin & Hair Treatment Mumbai | Hormonal Dermatology | SK|MD",
     metaDescription: "Expert dermatological care for menopause-related skin and hair changes in Mumbai. Dr. Shrea Kapoor addresses dullness, hair fall, and hormonal skin shifts.",
     whatIsIt: "Menopause brings significant hormonal shifts that affect the skin and hair — reduced oestrogen leads to collagen loss, dryness, dullness, and increased sensitivity. Hair fall, changes in body composition, and skin laxity are common. These changes deserve specialist dermatological attention.",

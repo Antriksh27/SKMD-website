@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Image from 'next/image';
 import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/ui/PageHero';
@@ -21,9 +22,11 @@ export default function HairServicesPage() {
   ];
 
   const conditions = [
-    { title: "Hair Loss & Balding", href: "/services/hair/hair-loss", desc: "Comprehensive diagnostic and regenerative therapies to halt shedding, stimulate dormant follicles, and treat male or female pattern baldness." },
+    { title: "Hair Fall", href: "/services/hair/hair-fall", desc: "Targeted medical and regenerative protocols to arrest acute shedding, correct underlying nutritional or hormonal deficiencies, and anchor fragile roots." },
+    { title: "Hair Loss & Balding", href: "/services/hair/hair-loss", desc: "Comprehensive diagnostic and regenerative therapies to halt progressive thinning, stimulate dormant follicles, and treat pattern baldness." },
     { title: "Dandruff & Scalp Health", href: "/services/hair/dandruff", desc: "Expert medical management to eradicate persistent flaking, soothe severe itching, and balance the scalp microbiome for long-term health." },
     { title: "Damaged Hair & Structural Weakening", href: "/services/hair/damaged-hair", desc: "Advanced peptide and restructuring treatments to repair cuticular damage, stop breakage, and restore the natural moisture-protein balance." },
+    { title: "Laser Hair Reduction", href: "/services/hair/laser-hair-reduction", desc: "US-FDA approved, painless laser technology for permanent reduction of unwanted facial and body hair safely calibrated for Indian skin." },
     { title: "Other Concerns We Treat", href: "/services/hair", desc: "Targeted clinical treatments for a variety of complex scalp conditions, ensuring robust hair density and overall follicle vitality." }
   ];
 
@@ -41,8 +44,59 @@ export default function HairServicesPage() {
     "Microbiome Balancing: Deeply purifying the scalp environment to eliminate fungal overgrowth, inflammation, and chronic dandruff, ensuring a healthy foundation for growth."
   ];
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do dermatologists diagnose the root cause of hair loss?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "At SK|MD, we perform a trichoscopic scalp assessment alongside comprehensive blood investigations (checking iron panels, vitamin D, thyroid profiles, and hormonal markers) to distinguish between temporary shedding (telogen effluvium) and progressive genetic thinning (androgenetic alopecia)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the most effective non-surgical treatments for hair thinning in Mumbai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We utilize dermatologist-guided medical therapies combined with advanced regenerative in-clinic procedures, including growth factor concentrates (GFC), platelet-rich plasma (PRP), scalp microneedling, and peptide mesotherapy to reactivate dormant hair follicles."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can severe hair loss be reversed without a hair transplant?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If hair follicles are still active and miniaturized rather than completely fibrosed, medical therapies and regenerative treatments can significantly thicken hair density, stop excessive shedding, and restore coverage without surgical intervention."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How soon can I expect new hair regrowth from trichology treatments?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hair grows in cycles. Most patients notice reduced shedding within 3 to 6 weeks, while visible regrowth, increased strand thickness, and scalp fullness typically become prominent between 3 to 6 months of consistent treatment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does stress cause sudden, widespread hair fall?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Significant emotional or physiological stress pushes large numbers of active follicles into the resting phase, triggering acute telogen effluvium 2 to 3 months after the stressful event. We provide integrated clinical care to accelerate recovery."
+        }
+      }
+    ]
+  };
+
   return (
     <main className="min-h-screen bg-background text-foreground">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <Navbar1 />
       
       {/* 1. HEADLINE */}
@@ -148,14 +202,14 @@ export default function HairServicesPage() {
               </div>
             </div>
             <div className="order-1 lg:order-2 relative aspect-square w-full rounded-full overflow-hidden bg-accent/5 shadow-2xl border border-accent/10">
-               {/* Placeholder for Video/Image */}
-               <div className="absolute inset-0 flex items-center justify-center flex-col text-accent/50 p-8 text-center bg-foreground/5">
-                 <svg className="w-16 h-16 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
-                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                 </svg>
-                 <span className="uppercase tracking-widest text-sm">[Video/Image Placeholder]</span>
-               </div>
+              <Image 
+                src="/WhatsApp Image 2026-08-04 at 15.52.17.jpeg"
+                alt="The SK|MD Approach to Hair Health"
+                fill
+                className="object-cover transition-transform duration-1000 hover:scale-105"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                priority
+              />
             </div>
           </div>
         </div>
@@ -213,15 +267,33 @@ export default function HairServicesPage() {
               <h2 className="text-3xl font-light text-foreground mb-8">Frequently Asked Questions</h2>
               <div className="space-y-6">
                 <div className="p-6 bg-pearl rounded-lg border border-accent/10">
-                  <h3 className="text-xl font-medium text-foreground mb-3">What is the most effective treatment for hair thinning?</h3>
+                  <h3 className="text-xl font-medium text-foreground mb-3">How do dermatologists diagnose the root cause of hair loss?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed">
-                    The most effective approach depends heavily on the root cause. After a thorough trichoscopic evaluation, we often use a combination of medical therapies, targeted topical serums, and advanced in-clinic procedures like microneedling or growth factor treatments to stimulate dormant follicles.
+                    At SK|MD, we perform a trichoscopic scalp assessment alongside comprehensive blood investigations (checking iron panels, vitamin D, thyroid profiles, and hormonal markers) to distinguish between temporary shedding (telogen effluvium) and progressive genetic thinning (androgenetic alopecia).
                   </p>
                 </div>
                 <div className="p-6 bg-pearl rounded-lg border border-accent/10">
-                  <h3 className="text-xl font-medium text-foreground mb-3">Can severely damaged hair be repaired completely?</h3>
+                  <h3 className="text-xl font-medium text-foreground mb-3">What are the most effective non-surgical treatments for hair thinning in Mumbai?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed">
-                    While severely chemically damaged hair cannot be fully "healed" back to its virgin state, we can significantly improve its texture, restore the moisture-protein balance to prevent further breakage, and stimulate the growth of healthy new hair from a nourished scalp.
+                    We utilize dermatologist-guided medical therapies combined with advanced regenerative in-clinic procedures, including growth factor concentrates (GFC), platelet-rich plasma (PRP), scalp microneedling, and peptide mesotherapy to reactivate dormant hair follicles.
+                  </p>
+                </div>
+                <div className="p-6 bg-pearl rounded-lg border border-accent/10">
+                  <h3 className="text-xl font-medium text-foreground mb-3">Can severe hair loss be reversed without a hair transplant?</h3>
+                  <p className="text-foreground/80 font-light leading-relaxed">
+                    If hair follicles are still active and miniaturized rather than completely fibrosed, medical therapies and regenerative treatments can significantly thicken hair density, stop excessive shedding, and restore coverage without surgical intervention.
+                  </p>
+                </div>
+                <div className="p-6 bg-pearl rounded-lg border border-accent/10">
+                  <h3 className="text-xl font-medium text-foreground mb-3">How soon can I expect new hair regrowth from trichology treatments?</h3>
+                  <p className="text-foreground/80 font-light leading-relaxed">
+                    Hair grows in cycles. Most patients notice reduced shedding within 3 to 6 weeks, while visible regrowth, increased strand thickness, and scalp fullness typically become prominent between 3 to 6 months of consistent treatment.
+                  </p>
+                </div>
+                <div className="p-6 bg-pearl rounded-lg border border-accent/10">
+                  <h3 className="text-xl font-medium text-foreground mb-3">Does stress cause sudden, widespread hair fall?</h3>
+                  <p className="text-foreground/80 font-light leading-relaxed">
+                    Yes. Significant emotional or physiological stress pushes large numbers of active follicles into the resting phase, triggering acute telogen effluvium 2 to 3 months after the stressful event. We provide integrated clinical care to accelerate recovery.
                   </p>
                 </div>
               </div>

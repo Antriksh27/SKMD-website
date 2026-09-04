@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Persistent dark shadows or brown pigmentation under and around the eyes?","Noticeable hollowing, deep grooves, or \"tear troughs\"?","Morning puffiness, under-eye bags, and tired-looking eyes despite adequate sleep?"]}
         treatments={["Periocular brightening peels","Tear trough volume restoration (Fillers)","Under-eye mesotherapy & hydration","Targeted microcirculation treatments"]}
-        faqs={[{"question":"Are under-eye fillers safe?","answer":"When performed by a highly trained medical dermatologist, under-eye fillers are very safe and effective. We use specialized, soft hyaluronic acid fillers and blunt cannulas to minimize bruising and ensure a smooth, natural-looking result."},{"question":"Do eye creams actually work for dark circles?","answer":"Eye creams can hydrate the skin and temporarily plump fine lines, but they cannot fix structural hollowing or deep genetic pigmentation. They are best used as maintenance alongside clinical treatments."}]}
+        faqs={[
+          {
+            question: "What is the primary cause of dark circles under the eyes?",
+            answer: "Dark circles have multiple causes: hyperpigmentation (melanin deposits), vascular pooling (visible blue/purple blood vessels beneath thin skin), structural tear trough hollowness casting shadows, and lifestyle factors like chronic fatigue or allergies."
+          },
+          {
+            question: "Can dark circles caused by genetics or hollow tear troughs be corrected?",
+            answer: "Yes. Hollow, shadowed dark circles respond exceptionally well to micro-droplet dermal fillers or bio-remodeling skin boosters, which restore natural volume and lift the shadow off the lower orbital rim."
+          },
+          {
+            question: "Are chemical peels safe for the delicate under-eye area?",
+            answer: "Yes. Dermatologists use specially formulated, low-concentration periocular peels (such as arginine, lactic, or mild mandelic acid) specifically designed to lighten delicate under-eye skin safely without causing irritation."
+          },
+          {
+            question: "Why don't standard eye creams completely remove severe dark circles?",
+            answer: "Commercial eye creams only provide superficial surface hydration. They cannot alter structural bone resorption, hereditary hyperpigmentation, or deep vascular congestion that lie beneath the epidermal layer."
+          },
+          {
+            question: "How many sessions of under-eye rejuvenation are typically needed?",
+            answer: "Pigment and vascular concerns typically require 3 to 4 clinical peeling or mesotherapy sessions, whereas volume correction with dermal fillers delivers immediate rejuvenation in a single appointment with results lasting 9 to 18 months."
+          }
+        ]}
       />
       <Footer />
     </>

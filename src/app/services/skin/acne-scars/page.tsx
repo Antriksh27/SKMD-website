@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Pitted or depressed scars on the cheeks, temples, or jawline?","Dark brown or red post-inflammatory hyperpigmentation (PIH/PIE) marks?","Uneven, rough skin texture left over from past breakouts?"]}
         treatments={["Microneedling (Collagen Induction Therapy)","Subcision for tethered scars","Targeted fractional resurfacing","Pigment correction for flat acne marks"]}
-        faqs={[{"question":"Can acne scars be removed completely 100%?","answer":"While we cannot erase scars 100%, advanced treatments can improve their appearance by 50% to 80%. The goal of scar revision is to significantly soften the edges, lift indentations, and blend the scars so they are far less noticeable to the naked eye."},{"question":"Is microneedling painful?","answer":"We apply a strong medical-grade numbing cream before the procedure, making microneedling highly tolerable. Most patients only feel a mild vibration or slight pressure during the treatment."}]}
+        faqs={[
+          {
+            question: "Can atrophic (pitted) acne scars be removed 100%?",
+            answer: "While no treatment can restore skin to 100% perfection, modern dermatological combinations (subcision, microneedling, and laser resurfacing) can achieve a 60% to 85% visible improvement, making scars dramatically smoother."
+          },
+          {
+            question: "What is subcision, and is it necessary for rolling acne scars?",
+            answer: "Subcision is a minor clinical procedure where a specialized micro-needle releases the fibrous bands binding scar tissue to the underlying fat layer, allowing the depressed skin to elevate and fill with new collagen."
+          },
+          {
+            question: "What is the difference between acne marks (PIH/PIE) and true acne scars?",
+            answer: "Acne marks are flat red (erythema) or brown (pigmentation) discolorations that fade over time with medical topicals and peels. True acne scars are structural depressions or raised indentations caused by collagen destruction that require physical in-clinic revision."
+          },
+          {
+            question: "How many sessions of microneedling are needed for acne scar revision?",
+            answer: "Most patients require between 3 to 6 sessions spaced 4 to 6 weeks apart to allow sufficient time for dermal neocollagenesis (new collagen synthesis) to rebuild tissue."
+          },
+          {
+            question: "Is there downtime after laser or microneedling scar treatments?",
+            answer: "Expect mild redness, swelling, and a sunburn sensation for 24 to 48 hours post-microneedling. Strict sun avoidance and hydrating barrier creams ensure quick, uncomplicated recovery."
+          }
+        ]}
       />
       <Footer />
     </>

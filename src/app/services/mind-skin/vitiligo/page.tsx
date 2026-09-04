@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Vitiligo Treatment in Mumbai | Pigmentation Restoration | SK|MD',
   description: 'Evidence-based vitiligo treatment in Mumbai. SK|MD provides advanced medical therapies to stabilize pigment loss and promote repigmentation.',
   alternates: {
-    canonical: 'https://www.skmdclinic.com/services/mind-body/vitiligo',
+    canonical: 'https://www.skmdclinic.com/services/mind-skin/vitiligo',
   },
 };
 
@@ -16,7 +16,7 @@ const schema = {
   "@type": "MedicalWebPage",
   "name": "Vitiligo Treatment in Mumbai | Pigmentation Restoration | SK|MD",
   "description": "Evidence-based vitiligo treatment in Mumbai. SK|MD provides advanced medical therapies to stabilize pigment loss and promote repigmentation.",
-  "url": "https://www.skmdclinic.com/services/mind-body/vitiligo",
+  "url": "https://www.skmdclinic.com/services/mind-skin/vitiligo",
   "about": {
     "@type": "MedicalCondition",
     "name": "Vitiligo"
@@ -43,14 +43,14 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Mind & Body",
-        "item": "https://www.skmdclinic.com/services/mind-body"
+        "name": "Mind-Skin",
+        "item": "https://www.skmdclinic.com/services/mind-skin"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Vitiligo",
-        "item": "https://www.skmdclinic.com/services/mind-body/vitiligo"
+        "item": "https://www.skmdclinic.com/services/mind-skin/vitiligo"
       }
     ]
   }
@@ -63,8 +63,8 @@ export default function Page() {
       <Navbar1 />
       <ConditionPageLayout
         condition="Vitiligo"
-        category="Mind & Body"
-        categorySlug="mind-body"
+        category="Mind-Skin"
+        categorySlug="mind-skin"
         heroTitle="Specialized Care for Vitiligo"
         heroSubtitle="Compassionate, medical-grade treatments aimed at stabilizing pigment loss and encouraging repigmentation."
         description={
@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["The sudden or gradual appearance of sharply defined, milky-white patches on the skin, often symmetrical?","Premature whitening or graying of the hair on your scalp, eyelashes, eyebrows, or beard?","Noticeable worsening or rapid spreading of pigment loss during times of significant emotional or physical stress?"]}
         treatments={["Targeted topical immunomodulators and corticosteroids","Coordination for specific targeted light therapies (NBUVB)","Systemic stabilization protocols for active spreading","Dedicated psychodermatological emotional support"]}
-        faqs={[{"question":"Can the white patches of vitiligo be completely repigmented?","answer":"Repigmentation is absolutely possible, especially for vitiligo on the face and neck. However, results vary depending on how long the patches have been present and their location on the body. Early intervention is the key to the best repigmentation results."},{"question":"Why did my vitiligo spread after a stressful event?","answer":"Emotional or physical stress acts as a major trigger for autoimmune conditions. Stress hormones can exacerbate the immune system's attack on the melanocytes, causing the condition to rapidly spread. This is why stress management is a core pillar of our vitiligo treatment."}]}
+        faqs={[
+          {
+            question: "What is vitiligo and why do white patches appear on the skin?",
+            answer: "Vitiligo is an autoimmune condition where the body's immune system mistakenly attacks its own melanocytes (pigment-producing cells), resulting in smooth, non-pigmented white macules and patches."
+          },
+          {
+            question: "Can stress cause vitiligo to spread rapidly?",
+            answer: "Yes. Significant psychological stress generates oxidative stress and inflammatory cascades that can destabilize melanocytes, triggering sudden spread or new patches in predisposed individuals."
+          },
+          {
+            question: "What are the latest dermatological treatments to restore pigment in vitiligo?",
+            answer: "Treatments include topical calcineurin inhibitors, targeted phototherapy (narrowband UVB), systemic corticosteroids for active spreading, and novel topical JAK inhibitors that suppress autoimmune attack to encourage repigmentation."
+          },
+          {
+            question: "Can white vitiligo patches regain their natural skin color?",
+            answer: "Yes. Repigmentation often begins as small freckle-like dots originating from hair follicle pigment reservoirs before gradually coalescing to cover the white patch. Early intervention yields the highest repigmentation rates."
+          },
+          {
+            question: "How does psychodermatological support help vitiligo patients?",
+            answer: "Because vitiligo is visible, it frequently causes profound psychological distress, social anxiety, and reduced self-esteem. Psychodermatology provides emotional coping mechanisms and reduces stress-induced autoimmune flare-ups."
+          }
+        ]}
       />
       <Footer />
     </>

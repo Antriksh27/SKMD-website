@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Visibly enlarged, prominent pores, especially on the nose, inner cheeks, and chin?","Excessively oily skin that looks shiny by mid-day?","Rough, uneven skin texture that causes makeup to sit poorly or sink into pores?"]}
         treatments={["Collagen-stimulating Microneedling","Sebum-regulating chemical peels","Prescription retinoid therapy","Targeted exfoliating treatments"]}
-        faqs={[{"question":"Can pores open and close like doors?","answer":"No, pores do not have muscles and cannot 'open' or 'close' with hot or cold water. However, keeping them clear of oil and tightening the surrounding collagen can make them appear drastically smaller."},{"question":"How long do pore-minimizing results last?","answer":"Results can be long-lasting if you maintain a consistent skincare routine that controls oil and stimulates collagen. Without maintenance, aging and sun exposure can eventually cause pores to widen again."}]}
+        faqs={[
+          {
+            question: "Can open pores on the face be permanently closed?",
+            answer: "Pores do not have muscles and cannot physically 'open' or 'close.' However, dermatologists can significantly shrink their visible diameter by removing compacted sebum and stimulating collagen around the pore walls to tighten their structure."
+          },
+          {
+            question: "What causes enlarged facial pores in adult skin?",
+            answer: "Enlarged pores are primarily caused by excessive sebum production, chronic UV damage, loss of skin elasticity around the follicular opening, and genetic pore size."
+          },
+          {
+            question: "What is the best clinical treatment for enlarged pores?",
+            answer: "A combination of salicylic acid chemical peels (to dissolve internal plug debris) and collagen induction microneedling (to rebuild surrounding structural walls) produces the most noticeable reduction in pore size."
+          },
+          {
+            question: "Do pore strips and home suction devices worsen open pores?",
+            answer: "Yes. Aggressive mechanical strips and DIY suction tools can break capillaries, stretch pore walls permanently, and damage the protective epidermal barrier, ultimately making pores appear larger."
+          },
+          {
+            question: "How do topical retinoids help reduce pore visibility?",
+            answer: "Prescription retinoids normalize the cell turnover process inside the pore lining, preventing keratin dead cells and oil from clumping together while simultaneously stimulating collagen synthesis to tighten the pore opening."
+          }
+        ]}
       />
       <Footer />
     </>

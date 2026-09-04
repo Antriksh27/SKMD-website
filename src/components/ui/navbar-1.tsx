@@ -20,7 +20,7 @@ const Navbar1 = () => {
       subItems: [
         { name: "Skin", href: "/services/skin" },
         { name: "Hair", href: "/services/hair" },
-        { name: "Mind & Body", href: "/services/mind-body" }
+        { name: "Mind-Skin", href: "/services/mind-skin" }
       ]
     },
     { name: "Results", href: "/results" },

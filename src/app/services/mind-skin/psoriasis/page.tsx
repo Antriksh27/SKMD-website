@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Psoriasis Treatment in Mumbai | Medical Management | SK|MD',
   description: 'Compassionate, evidence-based psoriasis treatment in Mumbai. SK|MD offers holistic management to reduce plaques and systemic inflammation.',
   alternates: {
-    canonical: 'https://www.skmdclinic.com/services/mind-body/psoriasis',
+    canonical: 'https://www.skmdclinic.com/services/mind-skin/psoriasis',
   },
 };
 
@@ -16,7 +16,7 @@ const schema = {
   "@type": "MedicalWebPage",
   "name": "Psoriasis Treatment in Mumbai | Medical Management | SK|MD",
   "description": "Compassionate, evidence-based psoriasis treatment in Mumbai. SK|MD offers holistic management to reduce plaques and systemic inflammation.",
-  "url": "https://www.skmdclinic.com/services/mind-body/psoriasis",
+  "url": "https://www.skmdclinic.com/services/mind-skin/psoriasis",
   "about": {
     "@type": "MedicalCondition",
     "name": "Psoriasis"
@@ -43,14 +43,14 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Mind & Body",
-        "item": "https://www.skmdclinic.com/services/mind-body"
+        "name": "Mind-Skin",
+        "item": "https://www.skmdclinic.com/services/mind-skin"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Psoriasis",
-        "item": "https://www.skmdclinic.com/services/mind-body/psoriasis"
+        "item": "https://www.skmdclinic.com/services/mind-skin/psoriasis"
       }
     ]
   }
@@ -63,8 +63,8 @@ export default function Page() {
       <Navbar1 />
       <ConditionPageLayout
         condition="Psoriasis"
-        category="Mind & Body"
-        categorySlug="mind-body"
+        category="Mind-Skin"
+        categorySlug="mind-skin"
         heroTitle="Advanced Management for Psoriasis"
         heroSubtitle="Clear plaques and calm systemic inflammation with a holistic, dermatologist-led treatment plan."
         description={
@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Raised, inflamed red patches of skin covered with thick, silvery scales (commonly on knees, elbows, or scalp)?","Extremely dry, cracked skin that may bleed or itch intensely?","Changes in your nails, including pitting, thickening, or separation from the nail bed?"]}
         treatments={["Advanced prescription topical therapies","Systemic oral medications for severe cases","Coordination for targeted biologic therapies","Psychodermatological stress and lifestyle management"]}
-        faqs={[{"question":"Is psoriasis contagious?","answer":"No, psoriasis is absolutely not contagious. It is an autoimmune condition driven by genetics and the immune system. You cannot catch it from or pass it to another person through physical contact."},{"question":"Can diet affect my psoriasis?","answer":"Yes, because psoriasis is a systemic inflammatory disease, diets high in inflammatory foods (like refined sugars, heavy alcohol, and processed foods) can exacerbate flare-ups. Maintaining a healthy, anti-inflammatory lifestyle can significantly aid in managing the condition."}]}
+        faqs={[
+          {
+            question: "Is psoriasis contagious, and what causes the thick, scaly plaques?",
+            answer: "Psoriasis is an autoimmune, non-contagious condition. T-cells mistakenly accelerate skin cell production, causing skin cells to mature in just 3 to 5 days instead of the normal 28-day cycle, creating thick, silvery-scaled plaques."
+          },
+          {
+            question: "How does mental stress trigger or worsen psoriasis lesions?",
+            answer: "Stress triggers high levels of cortisol and pro-inflammatory interleukins (IL-17, IL-23) that activate hyperactive immune cells, causing new plaques to emerge or existing lesions to expand."
+          },
+          {
+            question: "What are the most advanced medical treatments for moderate-to-severe psoriasis?",
+            answer: "Treatment ranges from topical vitamin D analogues and retinoids to targeted phototherapy, oral immunomodulators, and cutting-edge biologic therapies that selectively inhibit specific inflammatory pathways with high clearance rates."
+          },
+          {
+            question: "Can dietary changes help control psoriasis flares?",
+            answer: "While diet alone does not cure psoriasis, an anti-inflammatory diet rich in omega-3 fatty acids, leafy greens, and antioxidants—paired with reducing alcohol and refined sugars—can significantly decrease systemic inflammation."
+          },
+          {
+            question: "Can psoriasis affect joints as well as the skin?",
+            answer: "Yes. Up to 30% of individuals with psoriasis can develop psoriatic arthritis, causing joint stiffness, pain, and swelling (often in the fingers and lower back). Early diagnosis prevents irreversible joint damage."
+          }
+        ]}
       />
       <Footer />
     </>

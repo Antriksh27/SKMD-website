@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Noticeable skin laxity, softening of the jawline, or early jowling?","Loose, thin, or crepey skin on the neck, décolletage, or lower face?","A desire for facial contouring and lifting without the risks or downtime of invasive surgery?"]}
         treatments={["Energy-based deep dermal heating (RF)","Collagen synthesis stimulation protocols","Structural support with dermal fillers","Specialized firming and lifting skincare"]}
-        faqs={[{"question":"How long does non-surgical skin tightening last?","answer":"Because these treatments stimulate your own natural collagen production, results are long-lasting, typically enduring for 1 to 2 years. Maintenance sessions can help prolong the firming effects indefinitely."},{"question":"Is there any downtime after the procedure?","answer":"Most energy-based skin tightening treatments involve zero to minimal downtime. You may experience slight redness or warmth immediately after, but you can return to your normal activities right away."}]}
+        faqs={[
+          {
+            question: "Can sagging skin around the jawline and neck be tightened without surgery?",
+            answer: "Yes. Non-surgical energy devices, ultrasound-assisted skin tightening, and bio-stimulating injectables stimulate deep dermal remodeling and fibrous contraction, significantly lifting mild to moderate skin laxity."
+          },
+          {
+            question: "How does collagen stimulation lead to firmer skin?",
+            answer: "Clinical tightening treatments deliver controlled thermal or mechanical energy to the deep dermis, triggering a wound-healing cascade that contracts existing collagen fibers and generates dense new elastin networks over several months."
+          },
+          {
+            question: "How many skin tightening sessions are typically required?",
+            answer: "Depending on the technology used and your baseline skin laxity, protocols generally range from 1 to 3 targeted sessions, with maintenance treatments recommended annually to preserve firmness."
+          },
+          {
+            question: "How soon can I see results from non-surgical skin tightening?",
+            answer: "While an initial contraction provides subtle firmness immediately, true structural tightening develops progressively over 2 to 6 months as your body manufactures new structural proteins."
+          },
+          {
+            question: "Is non-surgical skin tightening safe for all skin tones?",
+            answer: "Yes. Because non-surgical modalities target deep dermal and subdermal layers without disrupting the melanin-producing epidermis, they carry minimal risk of hyperpigmentation on Indian skin."
+          }
+        ]}
       />
       <Footer />
     </>

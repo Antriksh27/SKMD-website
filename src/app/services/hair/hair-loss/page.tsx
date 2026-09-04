@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Progressive thinning or widening of the hair parting, especially at the crown?","A receding hairline or noticeable male/female pattern baldness?","Sudden clumps of hair falling out during washing, brushing, or found on pillows?"]}
         treatments={["Advanced regenerative growth factor treatments","Clinical microneedling and mesotherapy","Targeted topical and oral prescription therapies","Nutritional support and medical management"]}
-        faqs={[{"question":"When should I consult a doctor for hair loss?","answer":"It is normal to lose 50-100 hairs a day. However, if you notice a sudden increase in shedding, widening of your parting, or visible scalp showing through your hair, you should consult a dermatologist immediately. Early intervention is key to saving hair follicles."},{"question":"Is PRP or Growth Factor therapy effective for hair regrowth?","answer":"Yes, regenerative therapies are highly effective for stimulating hair growth, particularly for Androgenetic Alopecia and Telogen Effluvium. They work by increasing blood supply to the follicle and delivering high concentrations of growth factors that trigger the hair's active growth phase."}]}
+        faqs={[
+          {
+            question: "What is the difference between hair fall and hair loss (alopecia)?",
+            answer: "Hair fall is temporary shedding of intact hair strands across the entire scalp, whereas hair loss (such as androgenetic alopecia) involves progressive follicle miniaturization, resulting in gradual widening of the part line or a receding hairline."
+          },
+          {
+            question: "Can genetic male and female pattern baldness be prevented?",
+            answer: "Yes. While genetics cannot be altered, early medical intervention using DHT-blocking therapies, topical peptides, and cellular treatments can arrest miniaturization, preserve native hair, and maintain scalp density for decades."
+          },
+          {
+            question: "What is trichoscopy and why is it important for hair loss diagnosis?",
+            answer: "Trichoscopy is a non-invasive, digital dermatoscopic examination of the scalp. It magnifies follicles up to 100x to evaluate hair shaft thickness variation, follicular unit density, and scalp inflammation that are invisible to the naked eye."
+          },
+          {
+            question: "How does Platelet-Rich Plasma (PRP) / GFC help reverse hair thinning?",
+            answer: "PRP and GFC release key bioactive proteins (VEGF, PDGF, EGF) that increase micro-vascularization around dormant follicles, reversing hair miniaturization and converting thin, vellus hairs into thick, pigmented terminal hairs."
+          },
+          {
+            question: "How long must I continue medical hair loss treatments?",
+            answer: "Because androgenetic alopecia is a progressive genetic condition, ongoing maintenance with dermatologist-prescribed topical or oral regimens is necessary to preserve hair density and prevent future miniaturization."
+          }
+        ]}
       />
       <Footer />
     </>

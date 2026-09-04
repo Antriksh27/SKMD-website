@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { Star } from 'lucide-react';
 
 const testimonials = [
   {
@@ -81,6 +82,12 @@ const Testimonials = () => {
               </span>
 
               <div className="relative z-10">
+                {/* 5 Small Stars */}
+                <div className="flex items-center gap-1 mb-4" aria-label="5 out of 5 stars">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
+                  ))}
+                </div>
                 <p className="font-serif italic text-xl md:text-2xl leading-relaxed text-foreground font-light line-clamp-6">
                   &ldquo;{item.quote}&rdquo;
                 </p>

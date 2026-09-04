@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Urticaria & Hives Treatment Mumbai | Allergy Relief | SK|MD',
   description: 'Expert diagnosis and treatment for Urticaria (Hives) at SK|MD Mumbai. Find relief from chronic itching, welts, and stress-induced allergic responses.',
   alternates: {
-    canonical: 'https://www.skmdclinic.com/services/mind-body/urticaria',
+    canonical: 'https://www.skmdclinic.com/services/mind-skin/urticaria',
   },
 };
 
@@ -16,7 +16,7 @@ const schema = {
   "@type": "MedicalWebPage",
   "name": "Urticaria & Hives Treatment Mumbai | Allergy Relief | SK|MD",
   "description": "Expert diagnosis and treatment for Urticaria (Hives) at SK|MD Mumbai. Find relief from chronic itching, welts, and stress-induced allergic responses.",
-  "url": "https://www.skmdclinic.com/services/mind-body/urticaria",
+  "url": "https://www.skmdclinic.com/services/mind-skin/urticaria",
   "about": {
     "@type": "MedicalCondition",
     "name": "Urticaria"
@@ -43,14 +43,14 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Mind & Body",
-        "item": "https://www.skmdclinic.com/services/mind-body"
+        "name": "Mind-Skin",
+        "item": "https://www.skmdclinic.com/services/mind-skin"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Urticaria",
-        "item": "https://www.skmdclinic.com/services/mind-body/urticaria"
+        "item": "https://www.skmdclinic.com/services/mind-skin/urticaria"
       }
     ]
   }
@@ -63,8 +63,8 @@ export default function Page() {
       <Navbar1 />
       <ConditionPageLayout
         condition="Urticaria"
-        category="Mind & Body"
-        categorySlug="mind-body"
+        category="Mind-Skin"
+        categorySlug="mind-skin"
         heroTitle="Find Relief from Urticaria and Hives"
         heroSubtitle="Effective medical management for unpredictable welts and chronic itching driven by immune and nervous system responses."
         description={
@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Raised, intensely itchy, red or skin-colored welts that appear suddenly, change shape, and migrate across the body?","Deep swelling (angioedema) that often accompanies the hives, particularly around the eyes, lips, or throat?","Unpredictable flare-ups that seem closely tied to high stress, extreme heat, or emotional exhaustion?"]}
         treatments={["Comprehensive trigger investigation and diagnostics","Advanced, non-drowsy prescription antihistamine protocols","Nervous system regulation to calm stress-induced flares","Long-term medical stabilization plans"]}
-        faqs={[{"question":"Can stress really cause hives even if I'm not allergic to anything?","answer":"Yes, absolutely. Stress activates the sympathetic nervous system and triggers the release of neuropeptides that can directly cause your mast cells to degranulate and release histamine, resulting in severe hives without any external allergen present."},{"question":"Are chronic hives permanent?","answer":"No. While Chronic Spontaneous Urticaria can last for months or even years, it is highly treatable. In the vast majority of cases, the condition eventually burns itself out and resolves completely. Our goal is to keep you entirely symptom-free while the condition runs its course."}]}
+        faqs={[
+          {
+            question: "What causes chronic spontaneous urticaria (hives) that last for weeks?",
+            answer: "Chronic spontaneous urticaria is often autoimmune, where auto-antibodies activate mast cells to degranulate and flood the skin with histamine, producing itchy wheals without an obvious external allergic trigger."
+          },
+          {
+            question: "Can emotional stress cause sudden hives and skin burning?",
+            answer: "Yes. Acute emotional stress or anxiety triggers neuropeptides like Substance P and corticotropin-releasing hormone (CRH), which directly stimulate mast cells to release histamine and produce sudden, widespread wheals."
+          },
+          {
+            question: "What is the difference between an acute allergic reaction and chronic urticaria?",
+            answer: "Acute urticaria typically stems from an identifiable external allergen (food, insect sting, medication) and resolves within days. Chronic urticaria produces recurring welts lasting more than 6 weeks and is rarely caused by food allergies."
+          },
+          {
+            question: "How do dermatologists treat stubborn chronic hives?",
+            answer: "We use a stepped medical protocol beginning with high-dose non-sedating H1-antihistamines, progressing to biologic therapies (like omalizumab) or immunomodulators when first-line therapies prove insufficient."
+          },
+          {
+            question: "Are allergy skin prick tests helpful for chronic hives?",
+            answer: "For hives lasting longer than 6 weeks, extensive food allergy testing is rarely useful and often leads to unnecessary dietary restrictions. Chronic urticaria is driven internally by the immune and nervous systems rather than food allergies."
+          }
+        ]}
       />
       <Footer />
     </>

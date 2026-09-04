@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Persistent white or yellowish, greasy flakes visible on the scalp, hair roots, or shoulders?","Intense, uncontrollable itching, redness, or a feeling of a \"tight\", inflamed scalp?","Chronic flare-ups that significantly worsen during stressful periods or winter months?"]}
         treatments={["Prescription anti-fungal scalp treatments","Targeted anti-inflammatory solutions","Microbiome balancing and barrier repair","Clinical scalp exfoliation and hygiene guidance"]}
-        faqs={[{"question":"Does oiling my hair help cure dandruff?","answer":"No, applying oil to a dandruff-prone scalp usually makes it much worse. The yeast that causes dandruff feeds on the lipids in oil, leading to increased scaling and inflammation. We strongly advise against scalp oiling during active flare-ups."},{"question":"Can severe dandruff cause hair loss?","answer":"Yes. While dandruff itself doesn't cause hair loss, the intense itching and scratching damages the hair follicles. Furthermore, the high levels of inflammation associated with seborrheic dermatitis can prematurely push hair into the shedding phase."}]}
+        faqs={[
+          {
+            question: "What is the real difference between dry scalp and chronic dandruff?",
+            answer: "Dry scalp is caused by lack of moisture, producing tiny white flakes that dust off easily. Dandruff (Seborrheic Dermatitis) is an inflammatory response to excess scalp oil and an overgrowth of Malassezia yeast, producing greasy, yellowish flakes accompanied by redness and intense itching."
+          },
+          {
+            question: "Can chronic, untreated dandruff cause severe hair fall?",
+            answer: "Yes. Severe dandruff causes follicular inflammation and persistent scratching, which mechanically damages hair roots and triggers temporary telogen effluvium. Clearing scalp inflammation quickly restores a healthy hair growth environment."
+          },
+          {
+            question: "Why do drugstore anti-dandruff shampoos stop working after a few weeks?",
+            answer: "Drugstore shampoos often rely on low-potency active ingredients that yeast can develop tolerance to, or they strip the scalp barrier, leading to reactive sebum rebound. Dermatologists prescribe rotating antifungal and keratolytic formulations to prevent resistance."
+          },
+          {
+            question: "Does applying hair oil cure chronic dandruff?",
+            answer: "No. Malassezia yeast feeds on saturated fatty acids in oils like coconut or mustard oil. Oiling an inflamed, flaky scalp worsens yeast proliferation and intensifies scalp itching and inflammation."
+          },
+          {
+            question: "How do dermatologists treat stubborn scalp flaking and redness?",
+            answer: "We prescribe targeted medical solutions combining prescription ketoconazole, ciclopirox olamine, mild topical anti-inflammatory lotions, and in-clinic exfoliating scalp peels to reset the scalp microbiome."
+          }
+        ]}
       />
       <Footer />
     </>

@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Extremely dry, coarse, straw-like, or \"gummy\" hair texture when wet?","Noticeable hair breakage mid-shaft, resulting in uneven lengths and split ends?","A complete lack of natural shine, elasticity, and manageability?"]}
         treatments={["Medical-grade bond restructuring complexes","Advanced peptide repair treatments","Scalp optimization and micro-nourishment","Prescription restorative home-care"]}
-        faqs={[{"question":"Can split ends be repaired?","answer":"Once a hair strand splits, it cannot be permanently fused back together. The only cure for existing split ends is a trim. However, our medical treatments strengthen the hair shaft to prevent new split ends and severe breakage from forming."},{"question":"How is clinical hair repair different from a salon spa treatment?","answer":"Salon treatments generally use silicones and heavy oils to temporarily coat the hair, washing out after a few shampoos. Our clinical treatments use biomimetic peptides and amino acids to permanently repair the broken molecular bonds inside the hair shaft."}]}
+        faqs={[
+          {
+            question: "Can chemically processed or heat-damaged hair be completely repaired?",
+            answer: "Once hair keratin bonds are severely fractured by chemical bleaching or heat styling, the shaft cannot fully regenerate. However, specialized dermatological bond-building formulations, lipid restoration, and scalp therapies can dramatically strengthen hair to stop breakage."
+          },
+          {
+            question: "What causes severe hair frizz and mid-shaft breakage?",
+            answer: "Frizz occurs when the outer cuticle lifts due to moisture loss or chemical damage, allowing atmospheric humidity into the shaft and swelling it unevenly. When the cortex loses structural elasticity, strands snap mid-shaft."
+          },
+          {
+            question: "What is the difference between salon keratin treatments and clinical hair repair?",
+            answer: "Many salon smoothing treatments use high heat and hidden formaldehyde derivatives that temporarily coat hair but degrade internal protein bonds long-term. Clinical hair treatments restore lipid-protein equilibrium and repair the scalp foundation without harsh chemicals."
+          },
+          {
+            question: "How can I prevent split ends from traveling up the hair shaft?",
+            answer: "Regular microscopic trims to eliminate split ends, combined with protective leave-in lipid serums, wide-tooth detangling, silk pillowcases, and avoiding wet brushing, prevent split ends from migrating upward."
+          },
+          {
+            question: "Can poor scalp health cause newly grown hair to be dry and brittle?",
+            answer: "Yes. An inflamed or nutrient-starved scalp produces weakened, structurally porous hair fibers as they emerge from the follicle. Nourishing the scalp through proper circulation and micronutrients ensures newly grown hair is resilient."
+          }
+        ]}
       />
       <Footer />
     </>

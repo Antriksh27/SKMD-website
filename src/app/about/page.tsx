@@ -16,27 +16,33 @@ export default function AboutPage() {
 
   const credentials = [
     { title: "Harvard Mind-Body Institute", desc: "Training in Stress Management & Resiliency" },
+    { title: "Johns Hopkins University", desc: "Researchship" },
+    { title: "Wellman Lab Harvard", desc: "Research Presenter" },
     { title: "ESDaP Diploma", desc: "Level 1 Diploma in Psychodermatology — European Society" },
     { title: "Cosmetic Laser Dermatology, San Diego", desc: "Advanced laser observership" },
     { title: "Policlinico Umberto Hospital, Rome", desc: "Aesthetic dermatology observership" },
-    { title: "Wellman Laboratory, Harvard", desc: "Research contributor" },
     { title: "Psychodermatology Association of India", desc: "Active member" }
   ];
 
   const presentations = [
     "Paper presentation — APMNA, San Diego (2024)",
-    "Presentation — Wellman Laboratory, Harvard (2024)",
+    "Wellman Lab Harvard- Research Presenter (2024)",
     "Paper presentation — 5CC, Portugal (2024)",
     "Lectures — World Psychodermatology Day (2023)",
     "Poster — World Congress of Dermatology WCD (2023 & 2019, scholarship awardee)"
   ];
 
   const timeline = [
+    { year: "2026", title: "Diploma Clinical Hypnotherapy", subtitle: "Clinical Hypnotherapy & Mind-Body Integration" },
+    { year: "2026", title: "Harvard SMART Certification", subtitle: "Benson-Henry Institute at Harvard" },
+    { year: "2025", title: "Harvard Mind Body Program", subtitle: "Stress Management and Resiliency Training" },
+    { year: "2024", title: "Aesthetic Laser Training, USA & Korea", subtitle: "Advanced Energy-Based Devices & Clinical Lasers" },
+    { year: "2023", title: "ESDaP Level 1 Diploma", subtitle: "European Society for Dermatology and Psychiatry" },
     { year: "2020", title: "MD, Dermatology", subtitle: "DY Patil University, Pune" },
     { year: "2020", title: "MA, Clinical Psychology", subtitle: "IGNOU" },
     { year: "2016", title: "MBBS", subtitle: "MGM University, Navi Mumbai" },
     { year: "2014", title: "BSL LLB", subtitle: "Government Law College, Mumbai" },
-    { year: "2013", title: "Research Project", subtitle: "Johns Hopkins University" }
+    { year: "2013", title: "Researchship", subtitle: "Johns Hopkins University" }
   ];
 
   const physicianSchema = {
@@ -53,6 +59,7 @@ export default function AboutPage() {
     "alumniOf": [
       { "@type": "EducationalOrganization", "name": "DY Patil University" },
       { "@type": "EducationalOrganization", "name": "Harvard Mind-Body Institute" },
+      { "@type": "EducationalOrganization", "name": "Johns Hopkins University" },
       { "@type": "EducationalOrganization", "name": "IGNOU" },
       { "@type": "EducationalOrganization", "name": "MGM University" }
     ],
@@ -77,14 +84,20 @@ export default function AboutPage() {
       <section className="py-20 lg:py-32 bg-pearl relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.4] mix-blend-soft-light pointer-events-none z-0" style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/natural-paper.png")' }} />
         <div className="container mx-auto px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
-          <div className="relative aspect-[3/4] w-full rounded-t-full overflow-hidden bg-accent/5 border border-accent/10 shadow-2xl">
-            <Image 
-              src="/Screenshot 2026-01-16 at 10_02_06 AM.avif"
-              alt="Dr. Shrea Kapoor"
-              fill
-              className="object-cover transition-transform duration-1000 hover:scale-110"
-              style={{ objectPosition: 'center 25%' }}
-            />
+          <div className="flex flex-col items-center text-center space-y-6 w-full">
+            <div className="relative aspect-[3/4] w-full max-w-[420px] lg:max-w-[460px] rounded-t-full overflow-hidden bg-accent/5 border border-accent/10 shadow-2xl">
+              <Image 
+                src="/Screenshot 2026-09-04 100347.png"
+                alt="Dr. Shrea Kapoor"
+                fill
+                className="object-cover transition-transform duration-1000 hover:scale-105"
+                style={{ objectPosition: 'center 25%' }}
+                priority
+              />
+            </div>
+            <p className="font-serif italic text-lg md:text-xl text-foreground/80 leading-relaxed max-w-md">
+              &ldquo;I want you to have the healthiest skin you’ve ever had — and that starts with understanding what’s happening within.&rdquo;
+            </p>
           </div>
           <div className="space-y-8">
 

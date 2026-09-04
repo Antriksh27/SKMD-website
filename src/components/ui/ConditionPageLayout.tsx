@@ -4,14 +4,15 @@ import React from 'react';
 
 interface ConditionPageLayoutProps {
   condition: string;
-  category: 'Skin' | 'Hair' | 'Mind & Body';
-  categorySlug: 'skin' | 'hair' | 'mind-body';
+  category: 'Skin' | 'Hair' | 'Mind-Skin';
+  categorySlug: 'skin' | 'hair' | 'mind-skin';
   description: React.ReactNode;
   symptoms: string[];
   approach: React.ReactNode;
   treatments: string[];
   heroTitle?: string;
   heroSubtitle?: string;
+  sectionTitle?: string;
   faqs?: { question: string, answer: string }[];
 }
 
@@ -25,6 +26,7 @@ export default function ConditionPageLayout({
   treatments,
   heroTitle,
   heroSubtitle,
+  sectionTitle,
   faqs,
 }: ConditionPageLayoutProps) {
   const breadcrumbs = [
@@ -38,7 +40,7 @@ export default function ConditionPageLayout({
     <main className="min-h-screen bg-background text-foreground">
       <PageHero 
         title={heroTitle || `${condition} Treatment`}
-        subtitle={heroSubtitle || "A root-cause, clinical approach to lasting skin health."}
+        subtitle={heroSubtitle || "A personalized, clinical approach to lasting skin health."}
         breadcrumbs={breadcrumbs}
       />
       
@@ -49,7 +51,7 @@ export default function ConditionPageLayout({
           <div className="lg:col-span-8 space-y-20">
             {/* What is it */}
             <section className="space-y-6">
-              <h2 className="text-3xl font-light text-foreground">What is {condition}?</h2>
+              <h2 className="text-3xl font-light text-foreground">{sectionTitle || `What is ${condition}?`}</h2>
               <div className="text-foreground/70 leading-relaxed space-y-4 font-light">
                 {description}
               </div>
@@ -102,7 +104,7 @@ export default function ConditionPageLayout({
                   <span className="text-accent">•</span> Dermatologist-led diagnosis
                 </li>
                 <li className="flex gap-3">
-                  <span className="text-accent">•</span> Root-cause resolution focus
+                  <span className="text-accent">•</span> Comprehensive clinical evaluation
                 </li>
                 <li className="flex gap-3">
                   <span className="text-accent">•</span> No unnecessary treatments
@@ -116,19 +118,38 @@ export default function ConditionPageLayout({
       
       {/* FAQs Section */}
       {faqs && faqs.length > 0 && (
-        <section className="py-20 lg:py-32 bg-white relative border-t border-accent/10">
-          <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-4xl">
-            <h2 className="text-3xl font-light text-foreground mb-8">Frequently Asked Questions</h2>
-            <div className="space-y-6">
-              {faqs.map((faq, idx) => (
-                <div key={idx} className="p-6 bg-pearl rounded-lg border border-accent/10">
-                  <h3 className="text-xl font-medium text-foreground mb-3">{faq.question}</h3>
-                  <p className="text-foreground/80 font-light leading-relaxed">{faq.answer}</p>
-                </div>
-              ))}
+        <>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": faqs.map((faq) => ({
+                  "@type": "Question",
+                  "name": faq.question,
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": faq.answer,
+                  },
+                })),
+              }),
+            }}
+          />
+          <section className="py-20 lg:py-32 bg-white relative border-t border-accent/10">
+            <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-4xl">
+              <h2 className="text-3xl font-light text-foreground mb-8">Frequently Asked Questions</h2>
+              <div className="space-y-6">
+                {faqs.map((faq, idx) => (
+                  <div key={idx} className="p-6 bg-pearl rounded-lg border border-accent/10">
+                    <h3 className="text-xl font-medium text-foreground mb-3">{faq.question}</h3>
+                    <p className="text-foreground/80 font-light leading-relaxed">{faq.answer}</p>
+                  </div>
+                ))}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </>
       )}
 
       <BookingCTA />

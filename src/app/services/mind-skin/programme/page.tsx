@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'The Mind-Skin Programme | Psychodermatology Mumbai | SK|MD',
   description: 'A structured 8-week psychodermatology intervention at SK|MD for chronic, stress-exacerbated skin conditions. Heal the connection between mind and skin.',
   alternates: {
-    canonical: 'https://www.skmdclinic.com/services/mind-body/programme',
+    canonical: 'https://www.skmdclinic.com/services/mind-skin/programme',
   },
 };
 
@@ -16,7 +16,7 @@ const schema = {
   "@type": "MedicalWebPage",
   "name": "The Mind-Skin Programme | Psychodermatology Mumbai | SK|MD",
   "description": "A structured 8-week psychodermatology intervention at SK|MD for chronic, stress-exacerbated skin conditions. Heal the connection between mind and skin.",
-  "url": "https://www.skmdclinic.com/services/mind-body/programme",
+  "url": "https://www.skmdclinic.com/services/mind-skin/programme",
   "about": {
     "@type": "MedicalCondition",
     "name": "The Mind-Skin Programme"
@@ -43,14 +43,14 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Mind & Body",
-        "item": "https://www.skmdclinic.com/services/mind-body"
+        "name": "Mind-Skin",
+        "item": "https://www.skmdclinic.com/services/mind-skin"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "The Mind-Skin Programme",
-        "item": "https://www.skmdclinic.com/services/mind-body/programme"
+        "item": "https://www.skmdclinic.com/services/mind-skin/programme"
       }
     ]
   }
@@ -63,8 +63,8 @@ export default function Page() {
       <Navbar1 />
       <ConditionPageLayout
         condition="The Mind-Skin Programme"
-        category="Mind & Body"
-        categorySlug="mind-body"
+        category="Mind-Skin"
+        categorySlug="mind-skin"
         heroTitle="The SK|MD Mind-Skin Programme"
         heroSubtitle="An 8-week structured intervention designed for chronic, inflammatory, and stress-exacerbated skin conditions."
         description={
@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["A chronic skin condition (acne, eczema, psoriasis) that flares up exclusively during stressful life events?","Feeling trapped in an endless, exhausting cycle of treating symptoms without finding long-term relief?","Your skin condition is causing significant anxiety, impacting your confidence, mood, and daily social life?"]}
         treatments={["Intensive, root-cause medical dermatology","Targeted nervous system regulation techniques","Comprehensive hormonal and lifestyle assessment","Habit-reversal and emotional resilience building"]}
-        faqs={[{"question":"Who is the ideal candidate for the Mind-Skin Programme?","answer":"This programme is designed for individuals who have struggled with chronic, stubborn skin conditions for years, who notice clear links between their stress levels and their flare-ups, and who are ready to commit to a holistic, root-cause approach rather than relying solely on quick-fix creams."},{"question":"Is this a replacement for traditional medical dermatology?","answer":"Not at all. The programme integrates the highest standard of evidence-based medical dermatology (prescriptions, clinical treatments) WITH psychological and lifestyle interventions. It is a dual-pronged approach, making the medical treatments significantly more effective."}]}
+        faqs={[
+          {
+            question: "Who is the ideal candidate for the 8-Week Mind-Skin Programme?",
+            answer: "Patients with chronic, recurrent skin conditions (acne, eczema, psoriasis, hives, or skin picking) that worsen during stress, or those who feel frustrated by endless cycles of short-term topical treatments, benefit most from this programme."
+          },
+          {
+            question: "How is the Mind-Skin Programme structured over 8 weeks?",
+            answer: "Week 1–2 focuses on thorough clinical assessment, baseline bloodwork, and medical stabilization. Weeks 3–5 introduce autonomic nervous system regulation and trigger identification. Weeks 6–8 focus on habit reversal, barrier strengthening, and long-term relapse prevention."
+          },
+          {
+            question: "Does the programme require stopping my current medical prescriptions?",
+            answer: "No. The programme enhances, rather than replaces, medical therapy. We optimize your medical prescriptions while simultaneously addressing psychological triggers, creating faster and longer-lasting remission."
+          },
+          {
+            question: "Can the Mind-Skin Programme be completed through online tele-consultations?",
+            answer: "Yes. The educational, behavioral, and psychodermatological consultations can be conducted virtually, with in-clinic medical procedures scheduled for local Mumbai patients as needed."
+          },
+          {
+            question: "What outcomes can I expect after completing the 8-week intervention?",
+            answer: "Participants experience a significant reduction in flare-up frequency and severity, improved skin barrier repair, decreased skin-related anxiety, and concrete lifelong tools to manage stress-induced dermatological symptoms."
+          }
+        ]}
       />
       <Footer />
     </>

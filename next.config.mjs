@@ -12,6 +12,20 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: '/services/mind-body',
+        destination: '/services/mind-skin',
+        permanent: true,
+      },
+      {
+        source: '/services/mind-body/:slug*',
+        destination: '/services/mind-skin/:slug*',
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

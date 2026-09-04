@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Menopause Skin Care Mumbai | Hormonal Skin Changes | SK|MD',
   description: 'Navigate the skin changes of menopause with SK|MD. Expert dermatological care for extreme dryness, adult acne, and loss of elasticity in Mumbai.',
   alternates: {
-    canonical: 'https://www.skmdclinic.com/services/mind-body/menopause-skin',
+    canonical: 'https://www.skmdclinic.com/services/mind-skin/menopause-skin',
   },
 };
 
@@ -16,7 +16,7 @@ const schema = {
   "@type": "MedicalWebPage",
   "name": "Menopause Skin Care Mumbai | Hormonal Skin Changes | SK|MD",
   "description": "Navigate the skin changes of menopause with SK|MD. Expert dermatological care for extreme dryness, adult acne, and loss of elasticity in Mumbai.",
-  "url": "https://www.skmdclinic.com/services/mind-body/menopause-skin",
+  "url": "https://www.skmdclinic.com/services/mind-skin/menopause-skin",
   "about": {
     "@type": "MedicalCondition",
     "name": "Menopause Skin"
@@ -43,14 +43,14 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Mind & Body",
-        "item": "https://www.skmdclinic.com/services/mind-body"
+        "name": "Mind-Skin",
+        "item": "https://www.skmdclinic.com/services/mind-skin"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Menopause Skin",
-        "item": "https://www.skmdclinic.com/services/mind-body/menopause-skin"
+        "item": "https://www.skmdclinic.com/services/mind-skin/menopause-skin"
       }
     ]
   }
@@ -63,8 +63,8 @@ export default function Page() {
       <Navbar1 />
       <ConditionPageLayout
         condition="Menopause Skin"
-        category="Mind & Body"
-        categorySlug="mind-body"
+        category="Mind-Skin"
+        categorySlug="mind-skin"
         heroTitle="Skincare for the Menopausal Transition"
         heroSubtitle="Expert management for hormonal skin changes, including severe dryness, sudden breakouts, and accelerated collagen loss."
         description={
@@ -87,7 +87,28 @@ export default function Page() {
         }
         symptoms={["Sudden, severe skin dryness, flakiness, and a constant feeling of tightness?","Uncharacteristic, deep hormonal acne cysts appearing along the jawline or chin?","Noticeable thinning of the skin, increased laxity, and accelerated formation of wrinkles?"]}
         treatments={["Deep hydration and barrier fortification regimens","Collagen-stimulating clinical treatments (Bio-remodeling)","Targeted, non-drying hormonal acne care","Advanced anti-aging and firmness protocols"]}
-        faqs={[{"question":"Can skincare alone replace the collagen lost during menopause?","answer":"While excellent skincare (like prescription retinoids and peptides) is essential for maintaining skin quality, topicals alone cannot replace the massive volume of structural collagen lost due to estrogen depletion. In-clinic collagen-stimulating treatments are necessary for significant firming and lifting."},{"question":"Why am I getting acne now when I never had it as a teenager?","answer":"During menopause, the drop in estrogen shifts the hormonal balance, making androgens (male hormones) relatively more dominant. These androgens stimulate your oil glands, leading to inflammation and deep, hormonal cystic acne, even if your skin has been clear your whole life."}]}
+        faqs={[
+          {
+            question: "How does estrogen decline during menopause affect the skin?",
+            answer: "Estrogen loss reduces dermal collagen by roughly 30% within the first five years of menopause, causing rapid loss of skin elasticity, barrier dryness, thinning, impaired wound healing, and sudden facial flushing."
+          },
+          {
+            question: "Why do some women experience adult acne breakouts during perimenopause?",
+            answer: "As estrogen and progesterone drop, the ratio of circulating androgens (male hormones) becomes relatively higher. This stimulates oil glands to produce thicker sebum, leading to painful hormonal jawline breakouts during perimenopause."
+          },
+          {
+            question: "What is the best clinical skincare routine for menopausal skin?",
+            answer: "A targeted routine includes multi-weight hyaluronic acid, barrier-replenishing ceramides, gentle peptides, prescription-strength retinoids (as tolerated), and high-potency daily antioxidants like Vitamin C."
+          },
+          {
+            question: "Can non-surgical aesthetic treatments restore lost facial volume during menopause?",
+            answer: "Yes. Bio-remodeling skin boosters and hyaluronic acid dermal fillers replace lost subdermal support, restoring natural hydration, cheekbone contour, and youthful firmness without surgery."
+          },
+          {
+            question: "Does psychological stress during menopause worsen hot flashes and skin inflammation?",
+            answer: "Yes. Menopausal hormonal shifts sensitize the hypothalamic temperature-regulating center. Stress elevates adrenaline and cortisol, triggering sudden vasomotor flushing, increased skin redness, and flare-ups of conditions like rosacea."
+          }
+        ]}
       />
       <Footer />
     </>

@@ -128,7 +128,7 @@ export default function ContactPage() {
                       <option value="" disabled>Select an option</option>
                       <option value="Skin">Skin</option>
                       <option value="Hair">Hair</option>
-                      <option value="Mind & Body">Mind & Body</option>
+                      <option value="Mind-Skin">Mind-Skin</option>
                       <option value="General">General Enquiry</option>
                     </select>
                   </div>

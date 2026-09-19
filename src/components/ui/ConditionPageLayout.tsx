@@ -1,6 +1,7 @@
 import PageHero from './PageHero';
 import BookingCTA from './BookingCTA';
 import React from 'react';
+import { InstagramVideoSection, VideoSectionProps } from './InstagramEmbed';
 
 interface ConditionPageLayoutProps {
   condition: string;
@@ -14,6 +15,7 @@ interface ConditionPageLayoutProps {
   heroSubtitle?: string;
   sectionTitle?: string;
   faqs?: { question: string, answer: string }[];
+  videoSection?: VideoSectionProps;
 }
 
 export default function ConditionPageLayout({
@@ -28,6 +30,7 @@ export default function ConditionPageLayout({
   heroSubtitle,
   sectionTitle,
   faqs,
+  videoSection,
 }: ConditionPageLayoutProps) {
   const breadcrumbs = [
     { label: 'Home', href: '/' },
@@ -116,6 +119,9 @@ export default function ConditionPageLayout({
         </div>
       </div>
       
+      {/* Video Guides & Clinical Insights */}
+      {videoSection && <InstagramVideoSection {...videoSection} />}
+
       {/* FAQs Section */}
       {faqs && faqs.length > 0 && (
         <>

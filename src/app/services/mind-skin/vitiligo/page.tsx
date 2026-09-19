@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Because vitiligo is visible, it frequently causes profound psychological distress, social anxiety, and reduced self-esteem. Psychodermatology provides emotional coping mechanisms and reduces stress-induced autoimmune flare-ups."
           }
         ]}
+        videoSection={{
+          title: "Vitiligo: Awareness & Medical Truths",
+          subtitle: "Explore educational insights by Dr. Shrea Kapoor on understanding white patches and repigmentation.",
+          videos: [
+            {
+              url: "https://www.instagram.com/p/Cq5uiLTPaNj/",
+              title: "What Are the White Patches? Understanding Vitiligo",
+              caption: "How vitiligo happens, debunking myths about contagion, and the evidence-based science of restoring pigment."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

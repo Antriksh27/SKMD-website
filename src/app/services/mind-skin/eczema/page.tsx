@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Take short, lukewarm showers using soap-free, syndet cleansers. Within 3 minutes of stepping out, apply a thick, ceramide-rich emollient onto damp skin to seal in hydration."
           }
         ]}
+        videoSection={{
+          title: "Eczema & Barrier Care Guide",
+          subtitle: "Watch Dr. Shrea Kapoor share dermatologist-approved tips to manage dry, itchy, eczema-prone skin.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/Cy091uSpzRl/",
+              title: "Dermatologist-Approved Tips for Eczema & Dryness",
+              caption: "Maintaining your skin barrier with simple at-home daily practices helps break the exhausting itch-scratch loop."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

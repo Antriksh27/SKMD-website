@@ -109,6 +109,22 @@ export default function Page() {
             answer: "Yes. When performed by a qualified dermatologist using barrier-safe beta-hydroxy acids (like Salicylic or Mandelic acid), medical peels gently unclog pores, reduce inflammation, and prevent post-acne dark marks without burning Indian skin."
           }
         ]}
+        videoSection={{
+          title: "Acne Insights & Video Guides",
+          subtitle: "Watch Dr. Shrea Kapoor explain the science behind acne biology, hormones, and stress triggers.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/DPbajPZDBCi/",
+              title: "Science Over Stigma: Understanding Acne Biology",
+              caption: "Acne doesn't mean you're unhealthy or dirty—it means your skin biology needs targeted medical support."
+            },
+            {
+              url: "https://www.instagram.com/p/CkshhF9vEJb/",
+              title: "Stress & Breakouts: The Mind-Skin Link",
+              caption: "When the mind is stressed, cortisol spikes and triggers sebum production. How to break the breakout cycle."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Superficial sun damage often begins lightening within 3 to 4 weeks. Deeper dermal pigmentation or stubborn melasma generally requires 8 to 12 weeks of consistent medical care."
           }
         ]}
+        videoSection={{
+          title: "Chemical Peels & Pigmentation Insights",
+          subtitle: "Watch Dr. Shrea Kapoor explain how clinical chemical peels safely lift pigmentation, melasma, and uneven texture.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/DbnPkApMcNO/",
+              title: "What Really Happens During a Chemical Peel?",
+              caption: "Chemical peels are more than just 'peeling'—learn how they treat acne scars, pigmentation, melasma, and dullness without rebound irritation."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Yes. Once active picking is stabilized, we use medical barrier repair serums, gentle chemical peels, and microneedling to fade dark hyperpigmentation and smooth textural scars caused by past picking."
           }
         ]}
+        videoSection={{
+          title: "Psychodermatology: Breaking the Skin Picking Cycle",
+          subtitle: "Watch Dr. Shrea Kapoor explain the brain-skin connection behind dermatillomania and healthier coping habits.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/DOgM74aDAJf/",
+              title: "Do You Pick Your Skin When Stressed? Healthy Swaps",
+              caption: "Skin picking is often the brain's coping mechanism for emotional overload. Learn healthy swaps and mindful skin protection."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

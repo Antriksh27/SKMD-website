@@ -128,6 +128,27 @@ export default function HairFallPage() {
             answer: "GFC isolates concentrated regenerative growth factors from your own blood platelets and delivers them directly into the scalp dermis, prolonging the anagen (active growth) phase and signaling resting follicles to re-enter growth."
           }
         ]}
+        videoSection={{
+          title: "Hair Fall: Root Causes & Deficiencies",
+          subtitle: "Watch Dr. Shrea Kapoor break down internal blood tests, deficiencies, and the truth about hair gummies.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/CsoaO4ypSrU/",
+              title: "Why Scalp Serums Might Not Work Alone",
+              caption: "Hair roots are 7mm beneath the skin. Ferritin, B12, and thyroid imbalances are key drivers of hairfall in Indian women."
+            },
+            {
+              url: "https://www.instagram.com/reel/ClRQIQULd6v/",
+              title: "Getting Under Your Scalp: Internal Deficiencies",
+              caption: "Could internal dysregulations be causing your hair shedding? Essential blood tests to check before starting treatments."
+            },
+            {
+              url: "https://www.instagram.com/reel/CsWWK1tIRgj/",
+              title: "The Truth About Hair Vitamin Gummies",
+              caption: "Added sugars, low dosages, and gut absorption issues—why vitamin gummies are rarely what they claim to be."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

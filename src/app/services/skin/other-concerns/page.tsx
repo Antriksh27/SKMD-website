@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
 import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
+import { InstagramEmbed } from '@/components/ui/InstagramEmbed';
 
 export const metadata: Metadata = {
   title: 'Other Skin Concerns & Lesion Removal Mumbai | SK|MD Clinic',
@@ -76,7 +77,7 @@ export default function OtherConcernsPage() {
 
             <div className="space-y-6">
               {/* Corns */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
                 <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Corns
@@ -84,6 +85,13 @@ export default function OtherConcernsPage() {
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Corns are localized, hardened areas of hyperkeratotic skin that typically develop on the tops, sides, or plantar surfaces of the feet due to continuous friction, uneven weight distribution, or tight footwear. Unlike general calluses, a corn features a distinct, cone-shaped central core that presses inward into deeper dermis and nerve endings, often causing sharp, focal pain during walking. At SK|MD, we perform gentle, sterile clinical enucleation to safely core out the painful center without damaging healthy surrounding tissue, alongside targeted keratolytic therapies and personalized biomechanical advice to prevent recurrence.
                 </p>
+                <div className="pt-2 max-w-sm">
+                  <InstagramEmbed
+                    url="https://www.instagram.com/reel/C4yHuLSxUD0/"
+                    title="Why Corns Form & Footwear Advice"
+                    caption="Corns develop from repeated friction and pressure. Dr. Shrea explains footwear changes and clinical removal."
+                  />
+                </div>
               </div>
 
               {/* Warts */}
@@ -98,14 +106,57 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Skin Tags */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
                 <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
-                  Skin Tags
+                  Skin Tags &amp; Warts Removal
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Skin tags (acrochordons) are soft, benign flesh-colored or slightly pigmented outgrowths that project from surrounding skin on a narrow stalk. Commonly located in high-friction skin folds such as the neck, underarms, beneath the breasts, and eyelids, they are harmless but frequently catch on clothing or jewelry, resulting in painful snagging, inflammation, or cosmetic frustration. Using precision micro-radiofrequency ablation under localized numbing cream, we gently vaporize skin tags in seconds without bleeding, stitches, or noticeable scarring.
                 </p>
+                <div className="pt-2 max-w-sm">
+                  <InstagramEmbed
+                    url="https://www.instagram.com/reel/CsByRVII7Za/"
+                    title="Skin Lesions & Care FAQs"
+                    caption="Clinical evaluation and radiofrequency ablation for safe, scar-free clearance of benign skin growths."
+                  />
+                </div>
+              </div>
+
+              {/* Keratosis Pilaris (Strawberry Skin) */}
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  Keratosis Pilaris (&apos;Strawberry Skin&apos;)
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  Keratosis Pilaris (KP), commonly referred to as &apos;strawberry skin&apos; or chicken skin, is a harmless follicular condition where excess keratin accumulates within hair follicles, forming tiny, rough, sandpapery bumps predominantly on the upper arms, thighs, and buttocks. Scrubbing with harsh physical loofahs causes micro-tears, hyperpigmentation, and worsens roughness. At SK|MD, we design gentle keratolytic regimens (combining AHA/BHA lotions and concentrated urea humectants) paired with in-clinic chemical peeling and laser hair reduction to smooth follicles and keep skin clear.
+                </p>
+                <div className="pt-2 max-w-sm">
+                  <InstagramEmbed
+                    url="https://www.instagram.com/reel/CtZVMqgofqU/"
+                    title="Strawberry Skin (Keratosis Pilaris) Product Guide"
+                    caption="Non-sponsored lotion recommendations and in-clinic treatments like chemical peels and laser hair removal for lasting relief."
+                  />
+                </div>
+              </div>
+
+              {/* Genital & Intimate Skin Pigmentation */}
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  Genital &amp; Intimate Skin Pigmentation
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  Hyperpigmentation in the genital, groin, and inner thigh area is a natural physiological occurrence influenced by hormonal variations, friction from movement and clothing, and genetically higher baseline melanocyte density in flexural folds. Commercial bleaching creams often contain harsh steroids or bleaches that cause chemical burns and rebound darkening. At SK|MD, Dr. Shrea Kapoor provides safe, evidence-based dermatological management using non-irritating tyrosinase inhibitors, barrier protection, and gentle in-clinic peels suited for delicate intimate skin.
+                </p>
+                <div className="pt-2 max-w-sm">
+                  <InstagramEmbed
+                    url="https://www.instagram.com/reel/CsByRVII7Za/"
+                    title="FAQ About Genital Skin & Pigmentation"
+                    caption="Why intimate skin is naturally darker, how friction plays a role, and safe dermatological advice with Dr. Shrea."
+                  />
+                </div>
               </div>
 
               {/* Milia */}
@@ -123,7 +174,7 @@ export default function OtherConcernsPage() {
               <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
                 <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
-                  Sun Spots & Freckles
+                  Sun Spots &amp; Freckles
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Sun spots (solar lentigines) and freckles (ephelides) are flat, localized hyperpigmented spots that arise from cumulative ultraviolet (UV) radiation exposure interacting with individual genetic melanin tendencies. While freckles often fluctuate with seasonal sunlight, solar lentigines are permanent, defined dark patches that gradually accumulate on sun-exposed zones like the face, shoulders, and hands, contributing to premature skin aging. We offer customized medical-grade chemical peels, prescriptive tyrosinase-inhibiting regimens, and targeted exfoliation treatments to safely fade excess melanin and restore a bright, luminous, and uniform complexion.

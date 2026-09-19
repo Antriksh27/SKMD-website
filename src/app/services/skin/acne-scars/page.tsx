@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Expect mild redness, swelling, and a sunburn sensation for 24 to 48 hours post-microneedling. Strict sun avoidance and hydrating barrier creams ensure quick, uncomplicated recovery."
           }
         ]}
+        videoSection={{
+          title: "Acne Scars: Science & Clinical Revision",
+          subtitle: "Watch Dr. Shrea Kapoor explain how acne marks and textural scars are evaluated and revised.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/DCa9BSHPC4G/",
+              title: "Getting Under Your Skin: The Science of Acne Scar Revision",
+              caption: "Understanding how acne marks differ from structural scars and how dermatological treatments restore smooth skin."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

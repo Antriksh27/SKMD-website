@@ -109,6 +109,22 @@ export default function Page() {
             answer: "We prescribe targeted medical solutions combining prescription ketoconazole, ciclopirox olamine, mild topical anti-inflammatory lotions, and in-clinic exfoliating scalp peels to reset the scalp microbiome."
           }
         ]}
+        videoSection={{
+          title: "Dandruff & Scalp Health Guide",
+          subtitle: "Watch Dr. Shrea Kapoor explain the truth about scalp flakes and active anti-dandruff ingredients.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/CqYFqs7Orfg/",
+              title: "Not All Flakes Are Dandruff!",
+              caption: "If flaking persists despite anti-dandruff shampoo, consult a dermatologist—conditions like psoriasis or eczema present similarly."
+            },
+            {
+              url: "https://www.instagram.com/reel/CqsvYUtJbjA/",
+              title: "What to Look for on Your Shampoo Label",
+              caption: "Ketoconazole, coal tar, or salicylic acid? Learn which active ingredients actually eradicate chronic flaking."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

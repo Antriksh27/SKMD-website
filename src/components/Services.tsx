@@ -33,7 +33,7 @@ const servicesData = [
     title: 'Mind, Body | & Skin Integration',
     category: 'MIND-SKIN',
     description: 'Harvard-inspired stress management and psychodermatological therapies addressing the crucial connection between your mind, body and skin.',
-    image: '/pexels-goksutaymaz-33242625.jpg',
+    image: '/WhatsApp Image 2026-08-04 at 16.00.28.jpeg',
     subServices: [
       { title: 'Psychodermatology', desc: 'Evaluation and resolution of mind-skin triggers' },
       { title: 'Stress & Skin Management', desc: 'Tools and techniques that build mind-skin resilience' },

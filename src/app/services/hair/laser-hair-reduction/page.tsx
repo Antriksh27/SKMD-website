@@ -128,6 +128,22 @@ export default function LaserHairReductionPage() {
             answer: "Yes. Laser hair reduction is the most effective clinical treatment for ingrown hairs and folliculitis, permanently destroying the problematic follicle and eliminating bumps and post-shaving discoloration."
           }
         ]}
+        videoSection={{
+          title: "Laser Hair Reduction: Medical FAQs & Truths",
+          subtitle: "Watch Dr. Shrea Kapoor bust myths, explain safe laser settings, and guide teenage & adult patients.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/CxDoHTUo66P/",
+              title: "When Can You Start Laser Hair Reduction?",
+              caption: "Laser hair reduction can be started 2-3 years after periods stabilize. It targets only follicles without affecting surrounding skin."
+            },
+            {
+              url: "https://www.instagram.com/p/Cs71SSIy1Mt/",
+              title: "Laser Hair Reduction Myths vs Science",
+              caption: "Busting common misconceptions about laser hair removal and why science offers the most efficient, skin-safe solution."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

@@ -26,6 +26,7 @@ export default function HairServicesPage() {
     { title: "Hair Loss & Balding", href: "/services/hair/hair-loss", desc: "Comprehensive diagnostic and regenerative therapies to halt progressive thinning, stimulate dormant follicles, and treat pattern baldness." },
     { title: "Dandruff & Scalp Health", href: "/services/hair/dandruff", desc: "Expert medical management to eradicate persistent flaking, soothe severe itching, and balance the scalp microbiome for long-term health." },
     { title: "Damaged Hair & Structural Weakening", href: "/services/hair/damaged-hair", desc: "Advanced peptide and restructuring treatments to repair cuticular damage, stop breakage, and restore the natural moisture-protein balance." },
+    { title: "Premature Hair Greying", href: "/services/hair/hair-greying", desc: "Evidence-based clinical management and micronutrient repletion to slow down follicular greying and support pigment health." },
     { title: "Laser Hair Reduction", href: "/services/hair/laser-hair-reduction", desc: "US-FDA approved, painless laser technology for permanent reduction of unwanted facial and body hair safely calibrated for Indian skin." },
     { title: "Other Concerns We Treat", href: "/services/hair", desc: "Targeted clinical treatments for a variety of complex scalp conditions, ensuring robust hair density and overall follicle vitality." }
   ];

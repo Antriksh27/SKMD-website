@@ -27,6 +27,8 @@ export default function SkinServicesPage() {
     { title: "Dull Skin & Pigmentation", href: "/services/skin/pigmentation", desc: "Targeted depigmenting regimens, medical-grade chemical peels, and clinical exfoliation treatments specifically designed to safely fade melasma, sun spots, and stubborn dark patches." },
     { title: "Dark Circles", href: "/services/skin/dark-circles", desc: "Specialized periocular treatments utilizing gentle peels, mesotherapy, and strategic volume restoration to diminish shadows and structural under-eye hollowing." },
     { title: "Open Pores", href: "/services/skin/open-pores", desc: "Collagen-stimulating procedures and sebum-regulating chemical peels designed to tighten enlarged pores, control oil, and refine overall facial texture." },
+    { title: "Chemical Peels", href: "/services/skin/chemical-peels", desc: "Medical-grade superficial and medium peeling protocols calibrated for Indian skin to lift dark spots, clear acne, and restore glow." },
+    { title: "Keratosis Pilaris ('Strawberry Skin')", href: "/services/skin/keratosis-pilaris", desc: "Gentle chemical exfoliation and laser smoothing protocols to eliminate rough, bumpy arm and leg texture." },
     { title: "Skin Tightening & Aging", href: "/services/skin/skin-tightening", desc: "Non-surgical energy-based devices and bio-remodeling treatments that actively rebuild lost collagen." },
     { title: "Other Concerns We Treat", href: "/services/skin/other-concerns", desc: "Comprehensive, evidence-based dermatological solutions for corns, warts, skin tags, milia, sun spots, moles, keloids, and molluscum." }
   ];

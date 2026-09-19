@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Pigment and vascular concerns typically require 3 to 4 clinical peeling or mesotherapy sessions, whereas volume correction with dermal fillers delivers immediate rejuvenation in a single appointment with results lasting 9 to 18 months."
           }
         ]}
+        videoSection={{
+          title: "Under-Eye Care & Dark Circles Guide",
+          subtitle: "Watch Dr. Shrea Kapoor explain the anatomy of under-eye dark circles and essential care.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/CtCKuouJlmt/",
+              title: "Do Dark Circles Bother You? 5 Crucial Factors",
+              caption: "The under-eye skin is very thin and sensitive. Discover 5 essential things to take care of beyond just applying creams."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

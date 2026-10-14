@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import PageHero from '@/components/ui/PageHero';
 import BookingCTA from '@/components/ui/BookingCTA';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Dermatology Services Mumbai | Skin, Hair & Psychodermatology | SK|MD Clinic',
@@ -24,19 +25,22 @@ export default function ServicesPage() {
       title: "Skin",
       href: "/services/skin",
       desc: "Expert management of acne, pigmentation, dark circles, open pores, skin ageing, and more — delivering lasting clinical results.",
-      label: "CLIENT TO REPLACE — Skin category background image"
+      image: "/pexels-denys-12115041.jpg",
+      objectPosition: "center center"
     },
     {
       title: "Hair",
       href: "/services/hair",
       desc: "Dermatologist-led hair loss diagnosis, trichoscopic scalp assessment, and advanced regenerative treatments including PRP and mesotherapy.",
-      label: "CLIENT TO REPLACE — Hair category background image"
+      image: "/hair-growth-restoration.png",
+      objectPosition: "25% center"
     },
     {
       title: "Mind-Skin",
       href: "/services/mind-skin",
       desc: "Psychodermatological care for stress-triggered and emotionally driven skin conditions — the SK|MD Inside-Out approach.",
-      label: "CLIENT TO REPLACE — Mind-Skin background image"
+      image: "/mind-skin-consultation.png",
+      objectPosition: "center center"
     }
   ];
 
@@ -94,17 +98,28 @@ export default function ServicesPage() {
         <div className="container mx-auto px-6 md:px-12 lg:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {categories.map((cat, idx) => (
-              <Link key={idx} href={cat.href} className="group relative aspect-[3/4.5] overflow-hidden rounded-t-full flex flex-col justify-end p-10 bg-foreground/5 shadow-2xl shadow-foreground/5 border border-accent/10">
-                <div className="absolute inset-0 bg-accent/5" />
-                <div className="absolute inset-0 flex items-center justify-center p-4 text-center text-foreground/20 text-[10px] font-bold uppercase tracking-widest z-0 border-2 border-dashed border-accent/10 m-6 rounded-t-full">
-                  {cat.label}
-                </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent z-10" />
+              <Link 
+                key={idx} 
+                href={cat.href} 
+                className="group relative aspect-[3/4.2] overflow-hidden rounded-t-full flex flex-col justify-end p-8 lg:p-10 bg-foreground/5 shadow-2xl shadow-foreground/5 border border-accent/10"
+              >
+                {/* Background Image matching homepage */}
+                <Image
+                  src={cat.image}
+                  alt={cat.title}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-1000 ease-[0.22, 1, 0.36, 1]"
+                  style={{ objectPosition: cat.objectPosition || 'center center' }}
+                />
+
+                {/* Gradient Overlays for readable text & luxury aesthetic */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/60 to-transparent z-10" />
+                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-700 z-10" />
                 
-                <div className="relative z-20 space-y-6 translate-y-6 group-hover:translate-y-0 transition-transform duration-700 ease-[0.22, 1, 0.36, 1]">
+                <div className="relative z-20 space-y-5 translate-y-4 group-hover:translate-y-0 transition-transform duration-700 ease-[0.22, 1, 0.36, 1]">
                   <div className="w-10 h-[1px] bg-accent" />
-                  <h3 className="text-4xl font-light text-foreground">{cat.title}</h3>
-                  <p className="text-foreground/70 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 font-light">
+                  <h3 className="text-3xl lg:text-4xl font-light text-foreground">{cat.title}</h3>
+                  <p className="text-foreground/80 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 font-light">
                     {cat.desc}
                   </p>
                   <div className="pt-2 flex items-center gap-3 text-accent text-[11px] font-bold uppercase tracking-[0.25em]">

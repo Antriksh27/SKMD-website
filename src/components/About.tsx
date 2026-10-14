@@ -15,7 +15,7 @@ const About = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 relative h-[40vh] lg:h-[55vh] max-h-[550px] w-full"
+            className="lg:col-span-5 relative aspect-[4/5] w-full max-w-md mx-auto lg:max-w-none min-h-[460px] lg:min-h-[560px]"
           >
             <div className="relative w-full h-full overflow-hidden rounded-2xl shadow-2xl shadow-foreground/10 border border-accent/5">
               <motion.div
@@ -26,11 +26,12 @@ const About = () => {
                 className="w-full h-full relative"
               >
                 <Image 
-                  src="/Screenshot 2026-09-04 100347.png" 
+                  src="/dr-shrea-kapoor.png" 
                   alt="Dr. Shrea Kapoor"
                   fill
-                  className="object-cover transition-all duration-1000 hover:scale-110"
-                  style={{ objectPosition: 'center 25%' }}
+                  priority
+                  className="object-cover transition-all duration-1000 hover:scale-105"
+                  style={{ objectPosition: 'center center' }}
                 />
               </motion.div>
             </div>

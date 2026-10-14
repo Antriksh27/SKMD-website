@@ -1,76 +1,17 @@
 'use client';
 
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+import React from 'react';
+import Image from 'next/image';
 import { 
-  Brain, 
-  Flame, 
-  AlertCircle, 
-  HeartCrack, 
-  Repeat, 
   ShieldCheck, 
   Sparkles, 
-  ArrowDown, 
-  CheckCircle2,
-  Stethoscope,
-  Activity
+  CheckCircle2, 
+  Stethoscope, 
+  Brain, 
+  Activity 
 } from 'lucide-react';
 
-interface Step {
-  id: number;
-  label: string;
-  badge: string;
-  description: string;
-  icon: React.ElementType;
-  triggers: string[];
-}
-
-const steps: Step[] = [
-  {
-    id: 1,
-    label: 'Stress (Mind Trigger)',
-    badge: 'Stage 01',
-    description: 'Work demands, emotional turmoil, sleep disruption, or life pressure stimulate the central nervous system, activating the hypothalamic-pituitary-adrenal (HPA) axis.',
-    icon: Brain,
-    triggers: ['Work / Life Pressure', 'Poor Sleep Quality', 'Anxiety & Cognitive Overload']
-  },
-  {
-    id: 2,
-    label: 'Inflammation & Hormonal Changes',
-    badge: 'Stage 02',
-    description: 'Surging cortisol, substance P, and inflammatory neuro-peptides dilate vessels, weaken the epidermal barrier, and overstimulate sebaceous and immune pathways.',
-    icon: Flame,
-    triggers: ['Cortisol & Histamine Surge', 'Immune Dysregulation', 'Barrier Integrity Decline']
-  },
-  {
-    id: 3,
-    label: 'Skin Flare',
-    badge: 'Stage 03',
-    description: 'Underlying genetic or biological susceptibilities emerge as visible eruptions: inflammatory acne, psoriasis plaques, severe eczema, or sudden hair fall.',
-    icon: AlertCircle,
-    triggers: ['Acne & Rosacea Flares', 'Psoriasis / Eczema Plaques', 'Telogen Effluvium (Hair Fall)']
-  },
-  {
-    id: 4,
-    label: 'Lower Confidence & Distress',
-    badge: 'Stage 04',
-    description: 'Visible physical lesions and discomfort create psychological distress, self-consciousness in social interactions, and feelings of frustration or helplessness.',
-    icon: HeartCrack,
-    triggers: ['Social Self-Consciousness', 'Compulsive Checking / Picking', 'Loss of Everyday Ease']
-  },
-  {
-    id: 5,
-    label: 'More Stress (Mind)',
-    badge: 'Stage 05',
-    description: 'The anxiety surrounding unpredictable flares and prolonged skin discomfort amplifies mental stress, looping directly back into systemic inflammation and chronic skin flares.',
-    icon: Repeat,
-    triggers: ['Fear of Flare-Ups', 'Heightened Neuro-Sensitivity', 'The Self-Perpetuating Loop']
-  }
-];
-
 export function MindSkinAxisDiagram() {
-  const [activeStep, setActiveStep] = useState<number>(1);
-
   return (
     <div className="w-full bg-pearl/60 border border-accent/20 rounded-2xl md:rounded-3xl p-6 sm:p-10 lg:p-14 relative overflow-hidden shadow-xl shadow-foreground/[0.02]">
       {/* Background Decorative Gradient */}
@@ -78,7 +19,7 @@ export function MindSkinAxisDiagram() {
       <div className="absolute bottom-0 left-0 w-80 h-80 bg-accent/5 rounded-full blur-3xl pointer-events-none -ml-20 -mb-20" />
 
       {/* Header */}
-      <div className="max-w-3xl mx-auto text-center mb-12 lg:mb-16 relative z-10">
+      <div className="max-w-3xl mx-auto text-center mb-8 lg:mb-12 relative z-10">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-foreground text-xs uppercase tracking-[0.25em] font-medium mb-4">
           <Activity className="w-3.5 h-3.5 text-accent" />
           Our Integrative Approach
@@ -91,99 +32,23 @@ export function MindSkinAxisDiagram() {
         </p>
       </div>
 
-      {/* Desktop & Tablet Cycle Layout */}
-      <div className="relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-4 lg:gap-3 relative items-stretch">
-          {steps.map((step, idx) => {
-            const Icon = step.icon;
-            const isSelected = activeStep === step.id;
-
-            return (
-              <React.Fragment key={step.id}>
-                {/* Step Card */}
-                <motion.div
-                  whileHover={{ y: -4 }}
-                  onClick={() => setActiveStep(step.id)}
-                  className={`cursor-pointer rounded-2xl p-5 sm:p-6 transition-all duration-300 flex flex-col justify-between relative border ${
-                    isSelected
-                      ? 'bg-white border-accent shadow-lg shadow-accent/10 ring-1 ring-accent'
-                      : 'bg-white/80 hover:bg-white border-accent/15 hover:border-accent/40'
-                  }`}
-                >
-                  {/* Top indicator */}
-                  <div>
-                    <div className="flex items-center justify-between mb-4">
-                      <span className={`text-[10px] uppercase font-bold tracking-widest px-2 py-0.5 rounded-full ${
-                        isSelected ? 'bg-accent text-white' : 'bg-accent/10 text-foreground/70'
-                      }`}>
-                        {step.badge}
-                      </span>
-                      <div className={`w-8 h-8 rounded-full flex items-center justify-center ${
-                        isSelected ? 'bg-accent/20 text-accent' : 'bg-pearl text-foreground/60'
-                      }`}>
-                        <Icon className="w-4 h-4" />
-                      </div>
-                    </div>
-
-                    <h4 className="text-base font-medium text-foreground tracking-tight mb-2">
-                      {step.label}
-                    </h4>
-
-                    <p className="text-xs text-foreground/70 leading-relaxed font-light">
-                      {step.description}
-                    </p>
-                  </div>
-
-                  {/* Triggers */}
-                  <div className="mt-4 pt-3 border-t border-accent/10">
-                    <span className="text-[9px] uppercase tracking-wider text-accent font-bold block mb-1.5">
-                      Key Factors
-                    </span>
-                    <ul className="space-y-1">
-                      {step.triggers.map((t, i) => (
-                        <li key={i} className="text-[11px] text-foreground/75 font-light flex items-center gap-1.5">
-                          <span className="w-1 h-1 rounded-full bg-accent shrink-0" />
-                          {t}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Step selection indicator glow */}
-                  {isSelected && (
-                    <motion.div 
-                      layoutId="activeBorder"
-                      className="absolute inset-0 border-2 border-accent rounded-2xl pointer-events-none"
-                    />
-                  )}
-                </motion.div>
-
-                {/* Arrow Connector for Mobile / Tablet Flow */}
-                {idx < steps.length - 1 && (
-                  <div className="lg:hidden flex justify-center items-center py-1 text-accent/60">
-                    <ArrowDown className="w-4 h-4 animate-bounce" />
-                  </div>
-                )}
-              </React.Fragment>
-            );
-          })}
+      {/* Mind-Skin Connection Infographic Image */}
+      <div className="max-w-3xl mx-auto mb-10 relative z-10">
+        <div className="bg-[#faf9f4] border border-accent/25 rounded-2xl md:rounded-3xl p-4 sm:p-8 md:p-10 shadow-2xl shadow-foreground/[0.03] flex justify-center items-center">
+          <Image
+            src="/mind-skin-connection.png"
+            alt="The Mind–Skin Connection - How the mind and skin affect each other"
+            width={685}
+            height={646}
+            className="w-full max-w-2xl h-auto object-contain rounded-xl"
+            priority
+          />
         </div>
+      </div>
 
-        {/* Cyclic Feedback Arrow (Desktop Illustration) */}
-        <div className="hidden lg:block mt-6 relative">
-          <div className="relative border-t-2 border-dashed border-accent/40 pt-4 flex items-center justify-between px-8 text-xs text-foreground/70">
-            <div className="flex items-center gap-2 text-accent font-medium uppercase tracking-wider text-[11px]">
-              <Repeat className="w-4 h-4" />
-              <span>Perpetual Loop: More Stress (Stage 05) triggers fresh inflammation & recurrent Skin Flares</span>
-            </div>
-            <span className="text-foreground/50 text-[10px] uppercase tracking-widest">
-              Mind ⇄ Skin Bidirectional Pathway
-            </span>
-          </div>
-        </div>
-
-        {/* SKMD Intervention Callout - Always Shown */}
-        <div className="mt-10 bg-white border-2 border-accent/40 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-xl relative overflow-hidden">
+      {/* SKMD Intervention Callout */}
+      <div className="max-w-4xl mx-auto relative z-10">
+        <div className="bg-white border-2 border-accent/40 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-xl relative overflow-hidden">
           <div className="absolute top-0 right-0 bg-accent text-white px-4 py-1 rounded-bl-xl text-[10px] font-bold uppercase tracking-widest flex items-center gap-1">
             <Sparkles className="w-3 h-3" />
             SKMD Intervention

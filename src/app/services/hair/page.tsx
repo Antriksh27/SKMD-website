@@ -124,14 +124,15 @@ export default function HairServicesPage() {
         <div className="absolute inset-0 opacity-[0.02] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '30px 30px' }} />
         <div className="container mx-auto px-6 md:px-12 lg:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="relative aspect-[4/5] w-full rounded-tr-[100px] rounded-bl-[100px] rounded-tl-xl rounded-br-xl overflow-hidden bg-accent/5 shadow-2xl border border-accent/10">
-              {/* Placeholder for Generic aspirational image */}
-              <div className="absolute inset-0 flex items-center justify-center flex-col text-accent/50 p-8 text-center bg-foreground/5">
-                <svg className="w-16 h-16 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-                <span className="uppercase tracking-widest text-sm">[Aspirational Image Placeholder]</span>
-              </div>
+            <div className="relative aspect-[4/5] w-full rounded-tr-[100px] rounded-bl-[100px] rounded-tl-xl rounded-br-xl overflow-hidden bg-accent/5 shadow-2xl border border-accent/10 group">
+              <Image
+                src="/scalp-treatment-clinic.png"
+                alt="Scalp Treatment at SKMD Clinic - Dr. Shrea Kapoor"
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-1000 ease-[0.22, 1, 0.36, 1]"
+                style={{ objectPosition: "center 20%" }}
+                priority
+              />
             </div>
             <div className="bg-white p-12 lg:p-16 rounded-tl-[80px] rounded-br-[80px] rounded-tr-xl rounded-bl-xl shadow-2xl shadow-foreground/[0.03] border border-accent/10">
               <h2 className="text-3xl lg:text-4xl font-light mb-8">Are you noticing…</h2>

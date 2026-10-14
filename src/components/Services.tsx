@@ -21,7 +21,8 @@ const servicesData = [
     title: 'Hair | Growth and Restoration',
     category: 'HAIR',
     description: 'Targeted and evidence-based clinical treatments to address hair loss, optimize scalp health, and promote cellular hair restoration.',
-    image: '/pexels-hson-13899821.jpg',
+    image: '/hair-growth-restoration.png',
+    objectPosition: '25% center',
     subServices: [
       { title: 'PRP & GFC Therapy', desc: 'Platelet-rich plasma & growth factor concentrates to boost hair growth.' },
       { title: 'Hair Fall Interventions', desc: 'Evidence based clinical treatments to stop hair fall.' },
@@ -33,7 +34,10 @@ const servicesData = [
     title: 'Mind, Body | & Skin Integration',
     category: 'MIND-SKIN',
     description: 'Harvard-inspired stress management and psychodermatological therapies addressing the crucial connection between your mind, body and skin.',
-    image: '/WhatsApp Image 2026-08-04 at 16.00.28.jpeg',
+    image: '/mind-skin-consultation.png',
+    objectPosition: 'center center',
+    noGrayscale: true,
+    darkBadge: true,
     subServices: [
       { title: 'Psychodermatology', desc: 'Evaluation and resolution of mind-skin triggers' },
       { title: 'Stress & Skin Management', desc: 'Tools and techniques that build mind-skin resilience' },
@@ -107,8 +111,13 @@ const PortfolioItem = ({ service, index, isReversed = false }: { service: any, i
               style={{ y: yImage, scale, opacity }}
               className="aspect-[4/5] relative overflow-hidden rounded-t-[10rem] md:rounded-t-full border border-accent/10 shadow-2xl"
             >
-              <img src={service.image} className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-1000" alt={service.title} />
-              <div className="absolute top-12 right-12 text-right text-white z-20">
+              <img 
+                src={service.image} 
+                className={`w-full h-full object-cover ${service.noGrayscale ? '' : 'grayscale-[0.3] hover:grayscale-0'} transition-all duration-1000`} 
+                style={{ objectPosition: service.objectPosition || 'center' }}
+                alt={service.title} 
+              />
+              <div className={`absolute top-12 right-12 text-right ${service.darkBadge ? 'text-foreground' : 'text-white'} z-20`}>
                 <span className="text-[12px] uppercase tracking-[0.4em] font-medium opacity-80">0{index + 1}</span>
               </div>
               <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl -z-10" />
@@ -129,8 +138,13 @@ const PortfolioItem = ({ service, index, isReversed = false }: { service: any, i
               style={{ y: yImage, scale, opacity }}
               className="aspect-[4/5] relative overflow-hidden rounded-t-[10rem] md:rounded-t-full border border-accent/10 shadow-2xl"
             >
-              <img src={service.image} className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-1000" alt={service.title} />
-              <div className="absolute top-12 left-12 text-white z-20">
+              <img 
+                src={service.image} 
+                className={`w-full h-full object-cover ${service.noGrayscale ? '' : 'grayscale-[0.3] hover:grayscale-0'} transition-all duration-1000`} 
+                style={{ objectPosition: service.objectPosition || 'center' }}
+                alt={service.title} 
+              />
+              <div className={`absolute top-12 left-12 ${service.darkBadge ? 'text-foreground' : 'text-white'} z-20`}>
                 <span className="text-[12px] uppercase tracking-[0.4em] font-medium opacity-80">0{index + 1}</span>
               </div>
               <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl -z-10" />

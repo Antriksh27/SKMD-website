@@ -87,11 +87,11 @@ export default function AboutPage() {
           <div className="flex flex-col items-center text-center space-y-6 w-full">
             <div className="relative aspect-[3/4] w-full max-w-[420px] lg:max-w-[460px] rounded-t-full overflow-hidden bg-accent/5 border border-accent/10 shadow-2xl">
               <Image 
-                src="/Screenshot 2026-09-04 100347.png"
-                alt="Dr. Shrea Kapoor"
+                src="/dr-shrea-office.jpg"
+                alt="Dr. Shrea Kapoor in clinic"
                 fill
                 className="object-cover transition-transform duration-1000 hover:scale-105"
-                style={{ objectPosition: 'center 25%' }}
+                style={{ objectPosition: 'center center' }}
                 priority
               />
             </div>
@@ -113,72 +113,98 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-24 lg:py-40 bg-background relative overflow-hidden">
+      <section className="py-20 lg:py-28 bg-background relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.3] mix-blend-soft-light pointer-events-none z-0" style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/natural-paper.png")' }} />
         <div className="container mx-auto px-6 md:px-12 lg:px-20 relative">
-          <div className="max-w-4xl mx-auto">
-            <div className="space-y-4 mb-20 text-center">
-
-                <h2 className="text-4xl md:text-5xl font-light text-foreground">Qualifications & Evolution</h2>
+          <div className="max-w-5xl mx-auto">
+            <div className="space-y-3 mb-14 text-center">
+              <h2 className="text-4xl md:text-5xl font-light text-foreground">Qualifications & Evolution</h2>
+              <p className="text-foreground/70 font-light text-sm md:text-base max-w-xl mx-auto">
+                A timeline of advanced clinical degrees, specialized diplomas, and international research fellowships.
+              </p>
             </div>
             
-            <div className="relative">
-              {/* Dynamic Progress Line - Higher Visibility */}
-              <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-accent/20 via-accent/50 to-accent/20 md:-translate-x-1/2" />
-              
-              <div className="space-y-12 lg:space-y-16 relative">
-                {timeline.map((item, idx) => (
-                  <motion.div 
-                    key={idx} 
-                    initial={{ opacity: 0, y: 50 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, margin: "-100px" }}
-                    transition={{ duration: 1, delay: idx * 0.1, ease: [0.22, 1, 0.36, 1] }}
-                    className={`relative flex flex-col md:flex-row items-start md:items-center justify-between gap-8 md:gap-0 ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
-                  >
-                    {/* Stylized Milestone Node */}
-                    <div className="absolute left-4 md:left-1/2 w-6 h-6 md:-translate-x-1/2 z-20 flex items-center justify-center">
-                        <div className="w-2.5 h-2.5 rounded-full bg-accent shadow-[0_0_15px_rgba(143,169,133,0.6)]" />
-                    </div>
+            {/* Compact Single-Track Vertical Timeline */}
+            <div className="relative pl-6 sm:pl-8 border-l-2 border-accent/25 ml-4 sm:ml-8 space-y-6 lg:space-y-7">
+              {timeline.map((item, idx) => (
+                <motion.div 
+                  key={idx} 
+                  initial={{ opacity: 0, x: -15 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, margin: "-40px" }}
+                  transition={{ duration: 0.5, delay: idx * 0.04, ease: [0.22, 1, 0.36, 1] }}
+                  className="group relative flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-6 cursor-default"
+                >
+                  {/* Subtle Node on the left line */}
+                  <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-background border-2 border-accent/40 group-hover:border-accent group-hover:bg-accent transition-all duration-300 flex items-center justify-center">
+                    <div className="w-1.5 h-1.5 rounded-full bg-accent opacity-0 group-hover:opacity-100 group-hover:bg-background transition-all duration-300" />
+                  </div>
 
-                    {/* Content Card - Editorial Pebble Shape */}
-                    <div className={`w-full md:w-[45%] pl-16 md:pl-0 ${idx % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                      <motion.div 
-                        initial={{ scale: 0.95, filter: 'blur(4px)', opacity: 0.5 }}
-                        whileInView={{ scale: 1, filter: 'blur(0px)', opacity: 1 }}
-                        viewport={{ once: false, margin: "-20%" }}
-                        transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-                        whileHover={{ y: -5, scale: 1.02 }}
-                        className="group relative p-10 bg-white border border-accent/10 rounded-tr-[60px] rounded-bl-[60px] rounded-tl-lg rounded-br-lg shadow-2xl shadow-foreground/[0.03] hover:shadow-accent/10 transition-all duration-700 cursor-default overflow-hidden"
-                      >
-                        {/* Internal decorative glow */}
-                        <div className="absolute -top-10 -right-10 w-32 h-32 bg-accent/5 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-                        
-                        <div className={`flex items-baseline gap-4 mb-6 ${idx % 2 === 0 ? 'md:justify-end' : 'md:justify-start'}`}>
-                           <span className="font-serif text-5xl italic text-accent transition-all duration-700 leading-none">{item.year}</span>
-                        </div>
-                        
-                        <h3 className="text-2xl font-light text-foreground mb-4 leading-tight uppercase tracking-tight group-hover:text-accent transition-colors duration-500">
-                          {item.title}
-                        </h3>
-                        
-                        <p className="text-foreground text-base font-light leading-relaxed mb-8 max-w-sm ml-auto mr-0 group-odd:mr-auto group-odd:ml-0">
-                          {item.subtitle}
-                        </p>
-                        
-                        {/* Architectural Line Detail */}
-                        <div className={`flex ${idx % 2 === 0 ? 'md:justify-end' : 'md:justify-start'}`}>
-                           <div className="w-16 h-[1px] bg-accent/30 group-hover:w-24 group-hover:bg-accent transition-all duration-700 origin-right" />
-                        </div>
-                      </motion.div>
-                    </div>
+                  {/* Year Tag */}
+                  <div className="shrink-0 w-20">
+                    <span className="font-serif italic text-xl sm:text-2xl text-accent/90 group-hover:text-accent font-normal leading-none transition-colors duration-300">
+                      {item.year}
+                    </span>
+                  </div>
 
-                    {/* Desktop spacer */}
-                    <div className="hidden md:block w-[45%]" />
-                  </motion.div>
-                ))}
-              </div>
+                  {/* Title & Subtitle */}
+                  <div className="flex-1 min-w-0">
+                    <h3 className="text-base sm:text-lg font-medium text-foreground group-hover:text-accent transition-colors duration-300 leading-snug">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm font-light text-foreground/70 leading-relaxed mt-0.5">
+                      {item.subtitle}
+                    </p>
+                  </div>
+                </motion.div>
+              ))}
             </div>
+
+            {/* Video Feature */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-20 lg:mt-28 pt-14 border-t border-accent/15"
+            >
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+                
+                {/* Content Column */}
+                <div className="lg:col-span-7 space-y-6">
+                  <div className="w-12 h-[1px] bg-accent/40" />
+                  
+                  <h3 className="text-3xl md:text-4xl font-light text-foreground leading-tight">
+                    Stage Presentations <br />
+                    <span className="font-serif italic text-accent font-normal">& Discussion Panels</span>
+                  </h3>
+                  
+                  <p className="text-foreground/80 font-light leading-relaxed text-base md:text-lg">
+                    Regularly presenting on stage at scientific symposiums and contributing to expert discussion panels—sharing clinical insights, discussing challenging cases, and collaborating with peers across the dermatology community.
+                  </p>
+                </div>
+
+                {/* Video Column (9:16 Portrait Reel) */}
+                <div className="lg:col-span-5 flex justify-center">
+                  <div className="relative w-full max-w-[320px] sm:max-w-[360px] aspect-[9/16] rounded-3xl overflow-hidden shadow-2xl shadow-foreground/10 border border-accent/15 bg-black">
+                    <video
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      preload="metadata"
+                      poster="/video-poster.jpg"
+                      className="w-full h-full object-cover"
+                    >
+                      <source src="/video-optimized.mp4" type="video/mp4" />
+                      <source src="/video.mp4" type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                </div>
+
+              </div>
+            </motion.div>
           </div>
         </div>
       </section>

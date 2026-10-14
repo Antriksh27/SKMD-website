@@ -5,7 +5,6 @@ import About from '@/components/About';
 import { Philosophy } from '@/components/Philosophy';
 import Services from '@/components/Services';
 import { Stats } from '@/components/Stats';
-import Results from '@/components/Results';
 import Testimonials from '@/components/Testimonials';
 import CTA from '@/components/CTA';
 import Footer from '@/components/Footer';
@@ -20,7 +19,6 @@ export default function Home() {
       <Philosophy />
       <Services />
       <Stats />
-      <Results />
       <Testimonials />
       <CTA />
       <Footer />

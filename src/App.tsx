@@ -5,7 +5,6 @@ import { Philosophy } from './components/Philosophy';
 import Services from './components/Services';
 import { Stats } from './components/Stats';
 import Testimonials from './components/Testimonials';
-import Results from './components/Results';
 import { Contact } from './components/Contact';
 import Footer from './components/Footer';
 
@@ -19,7 +18,6 @@ function App() {
         <Philosophy />
         <Services />
         <Stats />
-        <Results />
         <Testimonials />
         <Contact />
       </main>

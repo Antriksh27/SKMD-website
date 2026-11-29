@@ -24,7 +24,7 @@ export default function ServicesPage() {
     {
       title: "Skin",
       href: "/services/skin",
-      desc: "Expert management of acne, pigmentation, dark circles, open pores, skin ageing, and more — delivering lasting clinical results.",
+      desc: "Expert management of acne, pigmentation, dark circles, open pores, skin ageing, and more, delivering lasting clinical results.",
       image: "/pexels-denys-12115041.jpg",
       objectPosition: "center center"
     },
@@ -38,7 +38,7 @@ export default function ServicesPage() {
     {
       title: "Mind-Skin",
       href: "/services/mind-skin",
-      desc: "Psychodermatological care for stress-triggered and emotionally driven skin conditions — the SK|MD Inside-Out approach.",
+      desc: "Psychodermatological care for stress-triggered and emotionally driven skin conditions through the SK|MD Inside-Out approach.",
       image: "/mind-skin-consultation.png",
       objectPosition: "center center"
     }
@@ -55,7 +55,7 @@ export default function ServicesPage() {
     },
     {
       question: "Can I consult Dr. Shrea Kapoor for combined skin, hair, and stress concerns?",
-      answer: "Yes. Through our integrative \"Inside-Out\" approach, we evaluate how internal factors—such as chronic stress, nutritional deficits, and hormonal imbalances—impact your skin and scalp health simultaneously, providing holistic treatment under one roof."
+      answer: "Yes. Through our integrative \"Inside-Out\" approach, we evaluate how internal factors (such as chronic stress, nutritional deficits, and hormonal imbalances) impact your skin and scalp health simultaneously, providing holistic treatment under one roof."
     },
     {
       question: "Are dermatology treatments at SK|MD safe for Indian skin tones?",

@@ -89,7 +89,7 @@ export default function HairGreyingPage() {
               We prescribe targeted antioxidant therapies and specialized peptide serums designed to protect follicular melanocytes against free-radical damage and hydrogen peroxide accumulation in the hair follicle.
             </p>
             <p>
-              We complement medical therapies with personalized lifestyle counseling—focusing on stress mitigation, nutritional repletion, and barrier-safe scalp care.
+              We complement medical therapies with personalized lifestyle counseling, focusing on stress mitigation, nutritional repletion, and barrier-safe scalp care.
             </p>
           </div>
         }

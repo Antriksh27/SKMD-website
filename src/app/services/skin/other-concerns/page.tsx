@@ -101,7 +101,7 @@ export default function OtherConcernsPage() {
                   Warts
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
-                  Warts are contagious, benign epidermal growths triggered by localized strains of the Human Papillomavirus (HPV). They frequently appear on the hands, periungual areas around nails, feet (plantar warts), and face as rough, grainy, or flesh-toned raised bumps that can multiply rapidly if scratched or picked. Attempting to burn or cut them off with over-the-counter remedies frequently causes severe scarring and viral spreading. We utilize precision clinical modalities—including advanced Radiofrequency (RF) ablation, targeted cryotherapy, and medical cauterization—to eradicate the viral lesion at its root with minimal downtime and optimal cosmetic healing.
+                  Warts are contagious, benign epidermal growths triggered by localized strains of the Human Papillomavirus (HPV). They frequently appear on the hands, periungual areas around nails, feet (plantar warts), and face as rough, grainy, or flesh-toned raised bumps that can multiply rapidly if scratched or picked. Attempting to burn or cut them off with over-the-counter remedies frequently causes severe scarring and viral spreading. We utilize precision clinical modalities (including advanced Radiofrequency (RF) ablation, targeted cryotherapy, and medical cauterization) to eradicate the viral lesion at its root with minimal downtime and optimal cosmetic healing.
                 </p>
               </div>
 
@@ -199,7 +199,7 @@ export default function OtherConcernsPage() {
                   Keloids
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
-                  Keloids are thick, raised, fibroproliferative scars that extend significantly beyond the boundaries of an original skin injury—such as ear piercings, surgical incisions, acne lesions, or minor trauma. Driven by an exaggerated wound-healing response, the body continuously produces excessive dense collagen bundles, resulting in firm, rubbery, often itchy or tender nodules. Because surgical cutting alone often causes keloids to grow back larger, our clinical approach combines targeted intralesional micro-injections, cryotherapy, and silicone-based barrier compression therapy to systematically flatten the scar tissue, relieve chronic irritation, and prevent recurrence.
+                  Keloids are thick, raised, fibroproliferative scars that extend significantly beyond the boundaries of an original skin injury, such as ear piercings, surgical incisions, acne lesions, or minor trauma. Driven by an exaggerated wound-healing response, the body continuously produces excessive dense collagen bundles, resulting in firm, rubbery, often itchy or tender nodules. Because surgical cutting alone often causes keloids to grow back larger, our clinical approach combines targeted intralesional micro-injections, cryotherapy, and silicone-based barrier compression therapy to systematically flatten the scar tissue, relieve chronic irritation, and prevent recurrence.
                 </p>
               </div>
 
@@ -210,7 +210,7 @@ export default function OtherConcernsPage() {
                   Molluscum Contagiosum
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
-                  Molluscum Contagiosum is a viral skin condition caused by a poxvirus, presenting as small, firm, dome-shaped papules with a characteristic dimpled or umbilicated center containing an active viral curd. Due to its contagious nature, lesions easily spread across adjacent skin areas through friction or scratching (autoinoculation), and can transmit to family members via skin contact or shared towels. At SK|MD, we provide gentle, sterile in-clinic clearance—utilizing precision topical chemical cautery, targeted cryotherapy, or delicate micro-curettage under topical numbing cream—ensuring complete viral eradication without unnecessary discomfort.
+                  Molluscum Contagiosum is a viral skin condition caused by a poxvirus, presenting as small, firm, dome-shaped papules with a characteristic dimpled or umbilicated center containing an active viral curd. Due to its contagious nature, lesions easily spread across adjacent skin areas through friction or scratching (autoinoculation), and can transmit to family members via skin contact or shared towels. At SK|MD, we provide gentle, sterile in-clinic clearance, utilizing precision topical chemical cautery, targeted cryotherapy, or delicate micro-curettage under topical numbing cream to ensure complete viral eradication without unnecessary discomfort.
                 </p>
               </div>
             </div>
@@ -219,7 +219,7 @@ export default function OtherConcernsPage() {
         approach={
           <div className="space-y-4">
             <p>Our clinical approach to common skin lesions and growths is rooted in diagnostic accuracy and tissue-sparing precision. Every treatment begins with a thorough dermatoscopic examination to verify the lesion's benign pathology before recommending removal.</p>
-            <p>We select the least invasive, cosmetically superior modality suited to each specific lesion—leveraging advanced Radiofrequency (RF) ablation, cryotherapy, sterile micro-deroofing, or intralesional medical therapies. These tools enable pinpoint vaporization or extraction while protecting surrounding healthy skin.</p>
+            <p>We select the least invasive, cosmetically superior modality suited to each specific lesion, leveraging advanced Radiofrequency (RF) ablation, cryotherapy, sterile micro-deroofing, or intralesional medical therapies. These tools enable pinpoint vaporization or extraction while protecting surrounding healthy skin.</p>
             <p>To ensure optimal aesthetic outcomes, all procedures are performed under local numbing with structured, easy-to-follow post-procedure wound care protocols for seamless, scar-free healing.</p>
           </div>
         }
@@ -232,12 +232,15 @@ export default function OtherConcernsPage() {
           "Clustered, dimpled bumps (molluscum) that are spreading or irritating your skin?"
         ]}
         treatments={[
-          "Advanced Radiofrequency (RF) Ablation",
-          "Sterile Micro-Deroofing & Extraction",
-          "Targeted Cryotherapy (Liquid Nitrogen)",
-          "Intralesional Scar Therapy",
-          "Precision Chemical Cauterization",
-          "Dermatoscopic Lesion Evaluation"
+          "Corn & callosity removal",
+          "Wart removal (RF or cautery)",
+          "Skin tag removal",
+          "Milia removal",
+          "Mole removal by laser",
+          "Keloid treatment",
+          "Molluscum removal",
+          "Sun spot and freckle treatment",
+          "Bikini, underarm pigmentation care"
         ]}
         faqs={[
           {

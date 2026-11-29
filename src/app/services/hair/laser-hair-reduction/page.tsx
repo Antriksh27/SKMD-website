@@ -70,7 +70,7 @@ export default function LaserHairReductionPage() {
         description={
           <div className="space-y-4">
             <p>
-              Traditional hair removal methods—including waxing, threading, and shaving—are not only repetitive and painful, but frequently cause painful ingrown hairs, post-inflammatory hyperpigmentation, razor bumps, and chronic folliculitis. Laser Hair Reduction provides a scientifically proven, permanent solution to unwanted facial and body hair.
+              Traditional hair removal methods (including waxing, threading, and shaving) are not only repetitive and painful, but frequently cause painful ingrown hairs, post-inflammatory hyperpigmentation, razor bumps, and chronic folliculitis. Laser Hair Reduction provides a scientifically proven, permanent solution to unwanted facial and body hair.
             </p>
             <p>
               The procedure operates on the medical principle of selective photothermolysis: concentrated pulses of laser light are precisely absorbed by the melanin in the hair follicle. This light energy converts into thermal energy, safely destroying the follicle's germinative stem cells and root bulb without compromising or heating surrounding epidermal tissue.
@@ -101,9 +101,9 @@ export default function LaserHairReductionPage() {
         ]}
         treatments={[
           "Full Body Laser Hair Reduction",
-          "Facial & Precision Area Hair Reduction",
+          "Facial Hair Reduction",
           "PCOS-Related Hormonal Hair Management",
-          "Underarm & Bikini Line Smoothing",
+          "Underarm & Bikini Line Laser Hair Reduction",
           "Back, Chest & Beard Shaping for Men"
         ]}
         faqs={[
@@ -133,14 +133,9 @@ export default function LaserHairReductionPage() {
           subtitle: "Watch Dr. Shrea Kapoor bust myths, explain safe laser settings, and guide teenage & adult patients.",
           videos: [
             {
-              url: "https://www.instagram.com/reel/CxDoHTUo66P/",
-              title: "When Can You Start Laser Hair Reduction?",
-              caption: "Laser hair reduction can be started 2-3 years after periods stabilize. It targets only follicles without affecting surrounding skin."
-            },
-            {
-              url: "https://www.instagram.com/p/Cs71SSIy1Mt/",
-              title: "Laser Hair Reduction Myths vs Science",
-              caption: "Busting common misconceptions about laser hair removal and why science offers the most efficient, skin-safe solution."
+              url: "https://www.instagram.com/reel/DdoQUNFMZVe/",
+              title: "Laser Hair Reduction: Clinical Insights",
+              caption: "Understanding safe, dermatologist-supervised laser hair reduction settings for lasting results."
             }
           ]
         }}

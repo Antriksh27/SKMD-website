@@ -1,12 +1,12 @@
 'use client';
 
-import { Metadata } from 'next';
 import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
-import PageHero from '@/components/ui/PageHero';
+import BreadcrumbBar from '@/components/ui/BreadcrumbBar';
 import BookingCTA from '@/components/ui/BookingCTA';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
+import { ArrowUpRight, MapPin } from 'lucide-react';
 
 export default function AboutPage() {
   const breadcrumbs = [
@@ -18,18 +18,18 @@ export default function AboutPage() {
     { title: "Harvard Mind-Body Institute", desc: "Training in Stress Management & Resiliency" },
     { title: "Johns Hopkins University", desc: "Researchship" },
     { title: "Wellman Lab Harvard", desc: "Research Presenter" },
-    { title: "ESDaP Diploma", desc: "Level 1 Diploma in Psychodermatology — European Society" },
+    { title: "ESDaP Diploma", desc: "Level 1 Diploma in Psychodermatology, European Society" },
     { title: "Cosmetic Laser Dermatology, San Diego", desc: "Advanced laser observership" },
     { title: "Policlinico Umberto Hospital, Rome", desc: "Aesthetic dermatology observership" },
     { title: "Psychodermatology Association of India", desc: "Active member" }
   ];
 
   const presentations = [
-    "Paper presentation — APMNA, San Diego (2024)",
-    "Wellman Lab Harvard- Research Presenter (2024)",
-    "Paper presentation — 5CC, Portugal (2024)",
-    "Lectures — World Psychodermatology Day (2023)",
-    "Poster — World Congress of Dermatology WCD (2023 & 2019, scholarship awardee)"
+    "Paper presentation, APMNA, San Diego (2024)",
+    "Wellman Lab Harvard - Research Presenter (2024)",
+    "Paper presentation, 5CC, Portugal (2024)",
+    "Lectures, World Psychodermatology Day (2023)",
+    "Poster, World Congress of Dermatology WCD (2023 & 2019, scholarship awardee)"
   ];
 
   const timeline = [
@@ -75,13 +75,146 @@ export default function AboutPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianSchema) }} />
       <Navbar1 />
       
-      <PageHero 
-        title="Dr. Shrea Kapoor"
-        subtitle="MD · MA Clinical Psychology · LLB"
-        breadcrumbs={breadcrumbs}
-      />
+      {/* Compact Editorial Profile Header */}
+      <section className="pt-28 pb-10 lg:pt-32 lg:pb-12 bg-pearl relative overflow-hidden border-b border-accent/15">
+        <div
+          className="absolute inset-0 z-0 opacity-15 grayscale"
+          style={{
+            backgroundImage: 'url("/hero-bg.png")',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+          }}
+        />
+        <div className="absolute inset-0 bg-accent opacity-10 z-0" />
+        <div className="absolute inset-0 bg-gradient-to-t from-pearl/90 via-pearl/30 to-transparent z-0" />
 
-      <section className="py-20 lg:py-32 bg-pearl relative overflow-hidden">
+        <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
+          <BreadcrumbBar items={breadcrumbs} className="mb-6" />
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:col-span-7 space-y-4"
+            >
+              <div className="flex flex-wrap items-center gap-3 text-[10px] md:text-[11px] font-bold uppercase tracking-[0.24em] text-accent">
+                <span className="w-7 h-[1px] bg-accent/60" />
+                <span>Founder &amp; Consultant Dermatologist</span>
+                <span className="text-foreground/25 hidden sm:inline">•</span>
+                <span className="inline-flex items-center gap-1.5 text-foreground/65">
+                  <MapPin className="w-3 h-3 text-accent" />
+                  Juhu, Mumbai
+                </span>
+              </div>
+
+              <h1 className="text-4xl md:text-5xl lg:text-6xl text-foreground font-light leading-[1.05] uppercase tracking-tight">
+                Dr. Shrea Kapoor
+              </h1>
+
+              <p className="text-foreground/75 text-xs md:text-sm font-medium uppercase tracking-[0.18em]">
+                MD (Dermatology) &nbsp;·&nbsp; MA Clinical Psychology &nbsp;·&nbsp; LLB
+              </p>
+
+              <p className="font-serif italic text-lg md:text-xl text-foreground/75 leading-relaxed max-w-xl pt-1">
+                Integrating medical dermatology, clinical psychology, and evidence-based aesthetic science.
+              </p>
+
+              <div className="pt-3 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-accent/15 max-w-lg">
+                {[
+                  { label: 'Philosophy', href: '#philosophy' },
+                  { label: 'Timeline', href: '#timeline' },
+                  { label: 'Credentials', href: '#credentials' },
+                  { label: 'Presentations', href: '#presentations' },
+                ].map((nav) => (
+                  <a
+                    key={nav.href}
+                    href={nav.href}
+                    className="group relative py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-foreground/60 hover:text-accent transition-colors duration-300"
+                  >
+                    {nav.label}
+                    <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-accent group-hover:w-full transition-all duration-300" />
+                  </a>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:col-span-5"
+            >
+              <div className="relative bg-background/85 backdrop-blur-md border border-accent/20 rounded-tr-[48px] rounded-bl-[48px] rounded-tl-xl rounded-br-xl p-6 md:p-7 shadow-[0_20px_50px_rgba(49,49,48,0.06)]">
+                <div className="flex items-center justify-between gap-4 mb-5">
+                  <div className="flex items-center gap-2.5">
+                    <span className="w-5 h-[1px] bg-accent" />
+                    <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-foreground/60">
+                      Clinical Pedigree
+                    </span>
+                  </div>
+                  <span className="font-serif italic text-sm text-accent">
+                    Mind–Skin Specialist
+                  </span>
+                </div>
+
+                <ul className="space-y-3.5 mb-6">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent text-xs mt-1 shrink-0">✦</span>
+                    <div>
+                      <p className="text-sm font-medium text-foreground leading-snug">
+                        Harvard Mind-Body Institute
+                      </p>
+                      <p className="text-xs font-light text-foreground/65">
+                        SMART Certification &amp; Stress Resiliency
+                      </p>
+                    </div>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent text-xs mt-1 shrink-0">✦</span>
+                    <div>
+                      <p className="text-sm font-medium text-foreground leading-snug">
+                        Johns Hopkins University
+                      </p>
+                      <p className="text-xs font-light text-foreground/65">
+                        Clinical Dermatology Researchship
+                      </p>
+                    </div>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent text-xs mt-1 shrink-0">✦</span>
+                    <div>
+                      <p className="text-sm font-medium text-foreground leading-snug">
+                        ESDaP Europe
+                      </p>
+                      <p className="text-xs font-light text-foreground/65">
+                        Diploma in Psychodermatology
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+
+                <div className="pt-4 border-t border-accent/15 flex items-center justify-between gap-4">
+                  <span className="text-[11px] font-light text-foreground/60">
+                    In-Clinic · Juhu, Mumbai
+                  </span>
+                  <a
+                    href="https://web.docterz.in/#/clinics/5263/book_online_appointment"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-accent text-background text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-accent/90 transition-all duration-300 shadow-md shadow-accent/15"
+                  >
+                    Book Visit
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section id="philosophy" className="scroll-mt-24 py-16 lg:py-24 bg-offwhite relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.4] mix-blend-soft-light pointer-events-none z-0" style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/natural-paper.png")' }} />
         <div className="container mx-auto px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           <div className="flex flex-col items-center text-center space-y-6 w-full">
@@ -96,24 +229,24 @@ export default function AboutPage() {
               />
             </div>
             <p className="font-serif italic text-lg md:text-xl text-foreground/80 leading-relaxed max-w-md">
-              &ldquo;I want you to have the healthiest skin you’ve ever had — and that starts with understanding what’s happening within.&rdquo;
+              &ldquo;I want you to have the healthiest skin you’ve ever had, and that starts with understanding what’s happening within.&rdquo;
             </p>
           </div>
           <div className="space-y-8">
 
             <h2 className="text-4xl md:text-5xl font-light text-foreground">Skin Health From the Inside Out</h2>
             <div className="space-y-6 text-foreground/90 leading-relaxed font-light">
-              <p>I came to medicine knowing one thing: that the people who show up when someone is unwell — really show up — are remembered for decades. That kind of care seemed worth building a life around.</p>
-              <p>Dermatology chose me as much as I chose it — because the skin, it turns out, is the least superficial organ in the body. It is the first thing that signals internal disease. It reflects hormonal shifts, nutritional deficiencies, autoimmune activity, and psychological stress before most other systems do. Every condition I treat — whether it's acne, psoriasis, pigmentation, or hair loss — is a conversation the body is having with itself, made visible. Learning to read that conversation properly, and then respond to what's actually being said, is what drew me deeper into this field — and eventually into psychodermatology, where the conversation becomes explicit.</p>
-              <p>The case that stayed with me was a young girl with psoriasis who had been asked to leave her school. We treated the skin. We worked with the school. She went back. She called me every year for six or seven years after that — just to say hello and thank me. That call taught me more about what dermatology can be than any training did.</p>
-              <p>I pursued my MA in Clinical Psychology, trained with ESDaP in psychodermatology, and completed the SMART programme at the Benson-Henry Institute at Harvard because I kept seeing the same thing in practice: the mind-skin connection doesn't announce itself dramatically. It works in small boluses — a flare up before an exam, hair fall that began three months after a loss, eczema that clears on holiday and returns on Monday. The pattern is always there. Most consultations just aren't long enough to find it.</p>
+              <p>I came to medicine knowing one thing: that the people who show up when someone is unwell, really show up, are remembered for decades. That kind of care seemed worth building a life around.</p>
+              <p>Dermatology chose me as much as I chose it, because the skin, it turns out, is the least superficial organ in the body. It is the first thing that signals internal disease. It reflects hormonal shifts, nutritional deficiencies, autoimmune activity, and psychological stress before most other systems do. Every condition I treat (whether it's acne, psoriasis, pigmentation, or hair loss) is a conversation the body is having with itself, made visible. Learning to read that conversation properly, and then respond to what's actually being said, is what drew me deeper into this field, and eventually into psychodermatology, where the conversation becomes explicit.</p>
+              <p>The case that stayed with me was a young girl with psoriasis who had been asked to leave her school. We treated the skin. We worked with the school. She went back. She called me every year for six or seven years after that, just to say hello and thank me. That call taught me more about what dermatology can be than any training did.</p>
+              <p>I pursued my MA in Clinical Psychology, trained with ESDaP in psychodermatology, and completed the SMART programme at the Benson-Henry Institute at Harvard because I kept seeing the same thing in practice: the mind-skin connection doesn't announce itself dramatically. It works in small boluses: a flare up before an exam, hair fall that began three months after a loss, eczema that clears on holiday and returns on Monday. The pattern is always there. Most consultations just aren't long enough to find it.</p>
               <p>I want my patients to feel their best in their own skin- healthy, clear and one that ages well. That's the practice I wanted to build in Mumbai.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20 lg:py-28 bg-background relative overflow-hidden">
+      <section id="timeline" className="scroll-mt-24 py-20 lg:py-28 bg-background relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.3] mix-blend-soft-light pointer-events-none z-0" style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/natural-paper.png")' }} />
         <div className="container mx-auto px-6 md:px-12 lg:px-20 relative">
           <div className="max-w-5xl mx-auto">
@@ -180,7 +313,7 @@ export default function AboutPage() {
                   </h3>
                   
                   <p className="text-foreground/80 font-light leading-relaxed text-base md:text-lg">
-                    Regularly presenting on stage at scientific symposiums and contributing to expert discussion panels—sharing clinical insights, discussing challenging cases, and collaborating with peers across the dermatology community.
+                    Regularly presenting on stage at scientific symposiums and contributing to expert discussion panels, sharing clinical insights, discussing challenging cases, and collaborating with peers across the dermatology community.
                   </p>
                 </div>
 
@@ -209,7 +342,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-20 lg:py-32 bg-pearl relative overflow-hidden">
+      <section id="credentials" className="scroll-mt-24 py-20 lg:py-32 bg-pearl relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.4] mix-blend-soft-light pointer-events-none z-0" style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/natural-paper.png")' }} />
         <div className="container mx-auto px-6 md:px-12 lg:px-20">
           <h2 className="text-3xl md:text-4xl font-light text-center mb-16">Global Training & Credentials</h2>
@@ -230,7 +363,7 @@ export default function AboutPage() {
       </section>
 
       {/* Scientific Presentations */}
-      <section className="py-20 lg:py-32 bg-foreground text-background">
+      <section id="presentations" className="scroll-mt-24 py-20 lg:py-32 bg-foreground text-background">
         <div className="container mx-auto px-6 md:px-12 lg:px-20">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-light mb-12">Scientific Contributions</h2>
@@ -253,7 +386,7 @@ export default function AboutPage() {
           <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl font-light italic leading-tight max-w-4xl mx-auto">
             "Not every patient comes with a complex condition. Some come wanting great skin. That goal deserves the same clinical rigour."
           </h2>
-          <p className="mt-8 font-sans text-[11px] uppercase tracking-[0.3em] font-bold">— Dr. Shrea Kapoor</p>
+          <p className="mt-8 font-sans text-[11px] uppercase tracking-[0.3em] font-bold">Dr. Shrea Kapoor</p>
         </div>
       </section>
 

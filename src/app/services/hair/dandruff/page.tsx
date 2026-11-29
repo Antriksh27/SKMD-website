@@ -72,7 +72,7 @@ export default function Page() {
             
       <p>Persistent dandruff is rarely just a cosmetic annoyance caused by "dry skin"; it is a complex, inflammatory condition of the scalp. The most common cause of chronic, severe dandruff is Seborrheic Dermatitis. This condition occurs when a naturally occurring yeast on the scalp, called <em>Malassezia</em>, overgrows and feeds on the excess sebum (oil) produced by your hair follicles.</p>
       <p>This triggers a rapid inflammatory response, causing the skin cells on your scalp to shed aggressively in the form of white or yellowish, greasy flakes. It is frequently accompanied by intense, frustrating itching, scalp redness, and a feeling of tightness. Flare-ups are notoriously triggered by stress, hormonal changes, seasonal weather shifts, and poor scalp hygiene.</p>
-      <p>Over-the-counter anti-dandruff shampoos may offer temporary, superficial relief, but they rarely address the deep root cause or the accompanying inflammation. At SK|MD, we diagnose the precise type of flaking—differentiating it from conditions like scalp psoriasis or contact dermatitis—and prescribe targeted medical therapies to restore a healthy, balanced scalp microbiome.</p>
+      <p>Over-the-counter anti-dandruff shampoos may offer temporary, superficial relief, but they rarely address the deep root cause or the accompanying inflammation. At SK|MD, we diagnose the precise type of flaking, differentiating it from conditions like scalp psoriasis or contact dermatitis, and prescribe targeted medical therapies to restore a healthy, balanced scalp microbiome.</p>
     
           </div>
         }
@@ -116,7 +116,7 @@ export default function Page() {
             {
               url: "https://www.instagram.com/reel/CqYFqs7Orfg/",
               title: "Not All Flakes Are Dandruff!",
-              caption: "If flaking persists despite anti-dandruff shampoo, consult a dermatologist—conditions like psoriasis or eczema present similarly."
+              caption: "If flaking persists despite anti-dandruff shampoo, consult a dermatologist; conditions like psoriasis or eczema present similarly."
             },
             {
               url: "https://www.instagram.com/reel/CqsvYUtJbjA/",

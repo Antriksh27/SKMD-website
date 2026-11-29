@@ -3,6 +3,7 @@ import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/ui/PageHero';
 import MindSkinAxisDiagram from '@/components/MindSkinAxisDiagram';
+import { InstagramVideoSection } from '@/components/ui/InstagramEmbed';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -75,7 +76,7 @@ export default function MindSkinServicesPage() {
   ];
 
   const noticingList = [
-    "Sudden, severe skin flare-ups—like hives, acne, or eczema—that directly correlate with periods of high psychological stress or anxiety?",
+    "Sudden, severe skin flare-ups (like hives, acne, or eczema) that directly correlate with periods of high psychological stress or anxiety?",
     "Chronic, widespread patches of psoriasis or vitiligo that fail to respond to standard dermatological creams alone?",
     "Overwhelming, compulsive urges to pick, scratch, or squeeze your skin (Excoriation Disorder), leading to permanent scarring and deep shame?",
     "Feeling trapped in an exhausting 'itch-scratch' cycle that severely disrupts your sleep and lowers your overall quality of life?"
@@ -166,14 +167,14 @@ export default function MindSkinServicesPage() {
                 For many people, factors such as <strong className="font-normal text-foreground">stress, sleep, emotions, hormonal changes and lifestyle</strong> can influence the way certain skin conditions behave. Likewise, living with a chronic skin condition can have a significant impact on confidence, relationships and emotional wellbeing.
               </p>
               <p>
-                At SKMD Clinic, we recognise that healthy skin is often about more than treating the surface. Alongside medical dermatology, we take time to understand the broader picture—because every person's story is different.
+                At SKMD Clinic, we recognise that healthy skin is often about more than treating the surface. Alongside medical dermatology, we take time to understand the broader picture, because every person's story is different.
               </p>
               <div className="p-6 md:p-8 bg-pearl/60 border-l-4 border-accent rounded-r-2xl my-6">
                 <p className="text-lg md:text-xl text-foreground font-light italic">
                   &ldquo;Whether stress is contributing to your skin, or your skin condition is affecting your quality of life, our approach is to care for both.&rdquo;
                 </p>
                 <span className="block mt-2 text-xs uppercase tracking-widest text-accent font-semibold">
-                  — The SKMD Philosophy
+                  The SKMD Philosophy
                 </span>
               </div>
             </div>
@@ -212,16 +213,13 @@ export default function MindSkinServicesPage() {
                 className="group p-8 bg-white border border-accent/15 rounded-tr-[40px] rounded-bl-[40px] rounded-tl-xl rounded-br-xl shadow-lg shadow-foreground/[0.02] hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/5 transition-all duration-500 flex flex-col justify-between h-full"
               >
                 <div>
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="text-[10px] uppercase tracking-widest text-foreground/40 font-mono">
-                      #{String(idx + 1).padStart(2, '0')}
-                    </span>
-                    {item.badge && (
-                      <span className="text-[9px] uppercase tracking-wider font-semibold px-2 py-0.5 rounded-full bg-accent/10 text-accent">
+                  {item.badge && (
+                    <div className="mb-3">
+                      <span className="inline-block text-[9px] uppercase tracking-wider font-semibold px-2.5 py-1 rounded-full bg-accent/10 text-accent">
                         {item.badge}
                       </span>
-                    )}
-                  </div>
+                    </div>
+                  )}
                   <h3 className="text-xl font-light text-foreground mb-3 group-hover:text-accent transition-colors tracking-tight">
                     {item.title}
                   </h3>
@@ -399,6 +397,18 @@ export default function MindSkinServicesPage() {
           </div>
         </div>
       </section>
+
+      <InstagramVideoSection
+        title="The Mind–Skin Connection: Clinical Insights"
+        subtitle="Watch Dr. Shrea Kapoor explain how stress, emotional well-being, and skin health interact."
+        videos={[
+          {
+            url: "https://www.instagram.com/reel/DcYvQ_gMdhD/",
+            title: "Understanding the Mind–Skin Axis",
+            caption: "Exploring how psychological stress and skin biology influence each other, and how integrative care supports lasting recovery."
+          }
+        ]}
+      />
 
       <Footer />
     </main>

@@ -10,7 +10,7 @@ const testimonials = [
     role: "Google Review"
   },
   {
-    quote: "Dr. Shrea Kapoor is an outstanding dermatologist known for her kindness and humility. Her gentle approach and genuine compassion make a world of difference — sometimes it's enough to start the healing process on its own. She takes the time to explain every aspect of treatment with care. I wholeheartedly recommend her — you won't be disappointed!",
+    quote: "Dr. Shrea Kapoor is an outstanding dermatologist known for her kindness and humility. Her gentle approach and genuine compassion make a world of difference; sometimes it's enough to start the healing process on its own. She takes the time to explain every aspect of treatment with care. I wholeheartedly recommend her; you won't be disappointed!",
     author: "Krishna Radhakrishnan",
     role: "Google Review"
   },
@@ -30,7 +30,7 @@ const testimonials = [
     role: "Google Review"
   },
   {
-    quote: "I highly recommend visiting Dr. Kapoor for any dermatology needs — she is highly attentive, skilled and prioritizes patient, long-term solutions rather than quick fixes.",
+    quote: "I highly recommend visiting Dr. Kapoor for any dermatology needs. She is highly attentive, skilled and prioritizes patient, long-term solutions rather than quick fixes.",
     author: "Aman Mehta",
     role: "Google Review"
   },

@@ -64,7 +64,7 @@ export default function SkinServicesPage() {
         "name": "How long does it take to see visible results from dermatological skin treatments?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "While medical exfoliation and soothing facials offer immediate radiance, deep structural improvements—such as cystic acne resolution, melasma fading, and collagen remodeling—typically take 4 to 8 weeks in alignment with the natural epidermal renewal cycle."
+          "text": "While medical exfoliation and soothing facials offer immediate radiance, deep structural improvements (such as cystic acne resolution, melasma fading, and collagen remodeling) typically take 4 to 8 weeks in alignment with the natural epidermal renewal cycle."
         }
       },
       {
@@ -105,7 +105,7 @@ export default function SkinServicesPage() {
       {/* 1. HEADLINE */}
       <PageHero 
         title="Clear, Healthy Skin Starts Here"
-        subtitle="Personalized, science-backed treatments for acne, pigmentation, dark circles, and aging—designed for real, lasting results."
+        subtitle="Personalized, science-backed treatments for acne, pigmentation, dark circles, and aging, designed for real, lasting results."
         breadcrumbs={breadcrumbs}
       />
 
@@ -181,7 +181,7 @@ export default function SkinServicesPage() {
                 <h2 className="font-serif text-3xl md:text-4xl italic text-accent leading-tight">
                   "Your skin is a mirror to your internal health."
                 </h2>
-                <p className="uppercase tracking-[0.2em] text-sm font-bold">— Dr Shrea Kapoor</p>
+                <p className="uppercase tracking-[0.2em] text-sm font-bold">Dr Shrea Kapoor</p>
               </div>
               
               <ul className="space-y-6">
@@ -247,7 +247,7 @@ export default function SkinServicesPage() {
               <h2 className="text-3xl font-light text-foreground mb-6">Advanced Clinical Dermatology & Aesthetic Skin Care in Mumbai</h2>
               <div className="space-y-6 text-foreground/80 font-light leading-relaxed">
                 <p>
-                  Living in a bustling, humid city like Mumbai exposes your skin to a unique set of challenges—from intense UV radiation and extreme pollution to lifestyle-induced stress. These environmental aggressors constantly compromise the skin's protective lipid barrier, leading to a cascade of inflammatory issues. Over-the-counter products often provide only temporary, superficial relief. However, addressing persistent, complex issues like cystic acne, deep dermal pigmentation, and early signs of structural aging requires a much deeper clinical approach.
+                  Living in a bustling, humid city like Mumbai exposes your skin to a unique set of challenges, from intense UV radiation and extreme pollution to lifestyle-induced stress. These environmental aggressors constantly compromise the skin's protective lipid barrier, leading to a cascade of inflammatory issues. Over-the-counter products often provide only temporary, superficial relief. However, addressing persistent, complex issues like cystic acne, deep dermal pigmentation, and early signs of structural aging requires a much deeper clinical approach.
                 </p>
                 <p>
                   At SK|MD, we bridge the gap between traditional medical dermatology and advanced aesthetic science. Led by Dr. Shrea Kapoor, our practice is fundamentally built on the belief that healthy skin starts from within. We don't just treat the visible symptoms; we rigorously investigate the underlying physiological triggers. Whether your concerns are driven by hormonal imbalances, genetic predispositions, dietary intolerances, or chronic psychological stress, our diagnostic process ensures that no stone is left unturned.
@@ -257,7 +257,7 @@ export default function SkinServicesPage() {
                   Our treatment protocols are entirely customized, utilizing a synergistic blend of prescription medical therapies and state-of-the-art in-clinic procedures. We specialize in non-surgical interventions that prioritize skin health and natural results. For acne and textural concerns, we employ advanced chemical peels, targeted extractions, and collagen-stimulating microneedling. For pigmentation and melasma, we utilize medical-grade chemical peels, gentle clinical exfoliation treatments, and targeted depigmenting regimens that safely lift excess melanin without triggering rebound inflammation.
                 </p>
                 <p>
-                  Furthermore, our anti-aging philosophy focuses on proactive "prejuvenation." By strategically utilizing neuromodulators, bio-remodeling agents, and dermal fillers, we focus on rebuilding the skin's structural integrity—replenishing lost collagen and elastin—so you can age gracefully, maintaining a firm, vibrant, and incredibly natural appearance through every decade of life.
+                  Furthermore, our anti-aging philosophy focuses on proactive "prejuvenation." By strategically utilizing neuromodulators, bio-remodeling agents, and dermal fillers, we focus on rebuilding the skin's structural integrity, replenishing lost collagen and elastin, so you can age gracefully, maintaining a firm, vibrant, and incredibly natural appearance through every decade of life.
                 </p>
               </div>
             </div>
@@ -275,7 +275,7 @@ export default function SkinServicesPage() {
                 <div className="p-6 bg-pearl rounded-lg border border-accent/10">
                   <h3 className="text-xl font-medium text-foreground mb-3">How long does it take to see visible results from dermatological skin treatments?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed">
-                    While medical exfoliation and soothing facials offer immediate radiance, deep structural improvements—such as cystic acne resolution, melasma fading, and collagen remodeling—typically take 4 to 8 weeks in alignment with the natural epidermal renewal cycle.
+                    While medical exfoliation and soothing facials offer immediate radiance, deep structural improvements (such as cystic acne resolution, melasma fading, and collagen remodeling) typically take 4 to 8 weeks in alignment with the natural epidermal renewal cycle.
                   </p>
                 </div>
                 <div className="p-6 bg-pearl rounded-lg border border-accent/10">

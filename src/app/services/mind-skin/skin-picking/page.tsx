@@ -70,7 +70,7 @@ export default function Page() {
         description={
           <div className="space-y-4">
             
-      <p>Skin picking disorder, clinically known as Excoriation Disorder or Dermatillomania, is a complex psychodermatological condition. It involves the repetitive, compulsive urge to pick, scratch, or squeeze at the skin—often targeting minor blemishes, scabs, or even healthy skin. This behavior inevitably leads to open lesions, severe tissue damage, recurring infections, and permanent, disfiguring scarring.</p>
+      <p>Skin picking disorder, clinically known as Excoriation Disorder or Dermatillomania, is a complex psychodermatological condition. It involves the repetitive, compulsive urge to pick, scratch, or squeeze at the skin, often targeting minor blemishes, scabs, or even healthy skin. This behavior inevitably leads to open lesions, severe tissue damage, recurring infections, and permanent, disfiguring scarring.</p>
       <p>It is crucial to understand that skin picking is not simply a "bad habit" or a lack of willpower. It is a deeply ingrained, body-focused repetitive behavior (BFRB) closely related to Obsessive-Compulsive Disorder (OCD). It is highly linked to underlying anxiety, chronic stress, perfectionism, or even boredom. Many patients describe feeling a rising tension that is only temporarily relieved by the act of picking, followed immediately by overwhelming guilt and shame.</p>
       <p>At SK|MD, we recognize the immense psychological burden this condition carries. We provide a specialized, highly empathetic psychodermatology approach. We do not judge or shame. Instead, we offer a safe haven to heal the physical wounds while equipping you with the behavioral tools necessary to manage the underlying urges.</p>
     

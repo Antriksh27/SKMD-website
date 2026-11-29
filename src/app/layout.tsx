@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     url: 'https://www.skmdclinic.com/',
     title: 'SK|MD Clinic – Mindful Dermatology | Dr. Shrea Kapoor',
     description:
-      'Where dermatology meets the mind. Expert skin care rooted in science, psychology, and compassion — by Dr. Shrea Kapoor, Mumbai.',
+      'Where dermatology meets the mind. Expert skin care rooted in science, psychology, and compassion, by Dr. Shrea Kapoor, Mumbai.',
     images: [
       {
         url: 'https://www.skmdclinic.com/og-image.jpg',

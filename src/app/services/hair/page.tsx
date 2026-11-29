@@ -103,7 +103,7 @@ export default function HairServicesPage() {
       {/* 1. HEADLINE */}
       <PageHero 
         title="Restore Your Hair’s Strength and Vitality"
-        subtitle="Clinically proven treatments for hair loss, dandruff, and scalp health—because healthy hair begins at the roots."
+        subtitle="Clinically proven treatments for hair loss, dandruff, and scalp health, because healthy hair begins at the roots."
         breadcrumbs={breadcrumbs}
       />
 
@@ -182,7 +182,7 @@ export default function HairServicesPage() {
               <div className="space-y-6">
                 <h2 className="text-3xl lg:text-4xl font-light">The SK|MD Approach</h2>
                 <p className="text-foreground/80 font-light text-lg">
-                  Effective treatment requires early diagnosis and structured medical intervention. We treat the scalp scientifically — and the individual thoughtfully.
+                  Effective treatment requires early diagnosis and structured medical intervention. We treat the scalp scientifically, and the individual thoughtfully.
                 </p>
               </div>
               
@@ -252,7 +252,7 @@ export default function HairServicesPage() {
                   Hair thinning, excessive shedding, and persistent scalp issues are rarely localized problems; they are almost always a reflection of internal imbalances, nutritional deficiencies, hormonal shifts, or high stress levels. At SK|MD, we understand the profound emotional and psychological impact of hair loss. We do not rely on generic hair vitamins or temporary cosmetic cover-ups. Instead, we focus on revitalizing the scalp environment at a cellular level and addressing the underlying medical triggers that force hair follicles into an early shedding phase.
                 </p>
                 <p>
-                  Our diagnostic process begins with a comprehensive medical evaluation. Utilizing advanced trichoscopic analysis, we deeply examine the scalp microbiome and magnify the hair follicles to accurately diagnose the specific type of alopecia—whether it is Androgenetic Alopecia (pattern baldness), Telogen Effluvium (stress-induced shedding), or inflammatory conditions like severe Seborrheic Dermatitis. This precision diagnosis forms the foundation of a truly effective, customized treatment plan.
+                  Our diagnostic process begins with a comprehensive medical evaluation. Utilizing advanced trichoscopic analysis, we deeply examine the scalp microbiome and magnify the hair follicles to accurately diagnose the specific type of alopecia, whether it is Androgenetic Alopecia (pattern baldness), Telogen Effluvium (stress-induced shedding), or inflammatory conditions like severe Seborrheic Dermatitis. This precision diagnosis forms the foundation of a truly effective, customized treatment plan.
                 </p>
                 <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">Advanced Regenerative Hair Therapies</h3>
                 <p>

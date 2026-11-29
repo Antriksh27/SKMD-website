@@ -73,7 +73,7 @@ export default function HairFallPage() {
               Hair fall is one of the most alarming and emotionally challenging concerns an individual can experience. While shedding between 50 to 100 strands a day is part of the normal physiological hair renewal cycle, sudden clumps in the shower drain, on pillows, or in your brush signal an underlying biological disruption.
             </p>
             <p>
-              Acute hair fall—frequently diagnosed as Telogen Effluvium—occurs when a physical, hormonal, or emotional stressor forces a large percentage of growing (anagen) follicles into a premature shedding (telogen) phase. Common triggers include high stress, recent viral illness, postpartum hormonal shifts, rapid weight changes, or systemic nutritional deficiencies such as low ferritin (iron), vitamin D3, or vitamin B12.
+              Acute hair fall, frequently diagnosed as Telogen Effluvium, occurs when a physical, hormonal, or emotional stressor forces a large percentage of growing (anagen) follicles into a premature shedding (telogen) phase. Common triggers include high stress, recent viral illness, postpartum hormonal shifts, rapid weight changes, or systemic nutritional deficiencies such as low ferritin (iron), vitamin D3, or vitamin B12.
             </p>
             <p>
               At SK|MD, we move beyond generic store-bought hair oils and commercial supplements. Dr. Shrea Kapoor combines meticulous medical diagnostics with targeted clinical interventions to accurately pinpoint the cellular drivers of your hair fall, anchor vulnerable roots, and reactivate healthy hair growth cycles.
@@ -89,7 +89,7 @@ export default function HairFallPage() {
               Once underlying triggers are identified, we establish a personalized stabilization protocol utilizing evidence-based topical treatments, peptide formulations, and targeted medical supplementation to rapidly arrest active shedding.
             </p>
             <p>
-              For accelerated root strengthening and follicle recovery, we combine in-clinic regenerative therapies—such as growth factor concentrates and specialized micro-infusions—to nourish the dermal papilla, improve microcirculation, and safely guide dormant follicles back into active anagen growth.
+              For accelerated root strengthening and follicle recovery, we combine in-clinic regenerative therapies (such as growth factor concentrates and specialized micro-infusions) to nourish the dermal papilla, improve microcirculation, and safely guide dormant follicles back into active anagen growth.
             </p>
           </div>
         }
@@ -145,7 +145,7 @@ export default function HairFallPage() {
             {
               url: "https://www.instagram.com/reel/CsWWK1tIRgj/",
               title: "The Truth About Hair Vitamin Gummies",
-              caption: "Added sugars, low dosages, and gut absorption issues—why vitamin gummies are rarely what they claim to be."
+              caption: "Added sugars, low dosages, and gut absorption issues: why vitamin gummies are rarely what they claim to be."
             }
           ]
         }}

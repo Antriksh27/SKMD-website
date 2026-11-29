@@ -70,9 +70,9 @@ export default function Page() {
         description={
           <div className="space-y-4">
             
-      <p>Psoriasis is a chronic, deeply complex autoimmune disease. In a healthy immune system, skin cells turn over and shed every 28 to 30 days. In a patient with psoriasis, a hyperactive immune response mistakenly attacks healthy skin cells, forcing them to multiply at an abnormally rapid rate—turning over in just 3 to 4 days.</p>
+      <p>Psoriasis is a chronic, deeply complex autoimmune disease. In a healthy immune system, skin cells turn over and shed every 28 to 30 days. In a patient with psoriasis, a hyperactive immune response mistakenly attacks healthy skin cells, forcing them to multiply at an abnormally rapid rate, turning over in just 3 to 4 days.</p>
       <p>Because these excess cells cannot shed fast enough, they pile up on the surface of the skin, resulting in thick, raised, intensely red plaques covered in silvery-white scales. These plaques are often painful, prone to cracking and bleeding, and can be severely itchy. Crucially, psoriasis is a systemic condition; the inflammation is not just on the skin, but circulating throughout the entire body, occasionally affecting the joints (psoriatic arthritis).</p>
-      <p>At SK|MD, we understand the immense physical discomfort and heavy emotional toll psoriasis takes. The visible nature of the plaques often leads to social stigma and profound stress—which, in turn, acts as a primary trigger for further flare-ups. We utilize a highly compassionate, evidence-based approach to clear your skin and improve your overall quality of life.</p>
+      <p>At SK|MD, we understand the immense physical discomfort and heavy emotional toll psoriasis takes. The visible nature of the plaques often leads to social stigma and profound stress, which, in turn, acts as a primary trigger for further flare-ups. We utilize a highly compassionate, evidence-based approach to clear your skin and improve your overall quality of life.</p>
     
           </div>
         }
@@ -102,7 +102,7 @@ export default function Page() {
           },
           {
             question: "Can dietary changes help control psoriasis flares?",
-            answer: "While diet alone does not cure psoriasis, an anti-inflammatory diet rich in omega-3 fatty acids, leafy greens, and antioxidants—paired with reducing alcohol and refined sugars—can significantly decrease systemic inflammation."
+            answer: "While diet alone does not cure psoriasis, an anti-inflammatory diet rich in omega-3 fatty acids, leafy greens, and antioxidants, paired with reducing alcohol and refined sugars, can significantly decrease systemic inflammation."
           },
           {
             question: "Can psoriasis affect joints as well as the skin?",

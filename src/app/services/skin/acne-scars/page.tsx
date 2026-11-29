@@ -67,10 +67,11 @@ export default function Page() {
         categorySlug="skin"
         heroTitle="Advanced Acne Scar Revision"
         heroSubtitle="Smooth uneven texture and visibly reduce acne marks with our science-backed scar reduction therapies."
+        sectionTitle="What are Acne Scars?"
         description={
           <div className="space-y-4">
             
-      <p>Acne breakouts eventually fade, but the structural damage they leave behind—known as acne scarring—can be a lasting reminder. Scarring occurs when severe inflammation destroys the skin's underlying collagen and tissue. The body attempts to repair this by forming new collagen, but if the healing process is disrupted, it results in either indented (atrophic) scars or raised (hypertrophic) scars.</p>
+      <p>Acne breakouts eventually fade, but the structural damage they leave behind, known as acne scarring, can be a lasting reminder. Scarring occurs when severe inflammation destroys the skin's underlying collagen and tissue. The body attempts to repair this by forming new collagen, but if the healing process is disrupted, it results in either indented (atrophic) scars or raised (hypertrophic) scars.</p>
       <p>Indented scars are further classified into ice pick (deep and narrow), boxcar (broad with sharp edges), and rolling scars (creating a wavy texture). Because these scars involve deep structural changes in the dermis, topical creams and serums are entirely ineffective at smoothing them out. They require specialized, deep-reaching clinical treatments to physically break up scar tissue and stimulate fresh collagen remodeling.</p>
       <p>At SK|MD, we utilize a highly strategic combination of clinical modalities to repair damaged tissue from the inside out, revealing a smoother, more refined, and even complexion.</p>
     
@@ -86,7 +87,13 @@ export default function Page() {
           </div>
         }
         symptoms={["Pitted or depressed scars on the cheeks, temples, or jawline?","Dark brown or red post-inflammatory hyperpigmentation (PIH/PIE) marks?","Uneven, rough skin texture left over from past breakouts?"]}
-        treatments={["Microneedling (Collagen Induction Therapy)","Subcision for tethered scars","Targeted fractional resurfacing","Pigment correction for flat acne marks"]}
+        treatments={[
+          "Microneedling for acne scars (Dermapen 4)",
+          "CO2 laser for acne scars",
+          "1540 laser for rough texture",
+          "PRP with microneedling for scars",
+          "Subcision for deep scars"
+        ]}
         faqs={[
           {
             question: "Can atrophic (pitted) acne scars be removed 100%?",
@@ -114,7 +121,7 @@ export default function Page() {
           subtitle: "Watch Dr. Shrea Kapoor explain how acne marks and textural scars are evaluated and revised.",
           videos: [
             {
-              url: "https://www.instagram.com/reel/DCa9BSHPC4G/",
+              url: "https://www.instagram.com/reel/DcgdlKfp4M3/",
               title: "Getting Under Your Skin: The Science of Acne Scar Revision",
               caption: "Understanding how acne marks differ from structural scars and how dermatological treatments restore smooth skin."
             }

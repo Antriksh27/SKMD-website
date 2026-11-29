@@ -7,7 +7,7 @@ interface BreadcrumbBarProps {
 
 const BreadcrumbBar = ({ items, className = '' }: BreadcrumbBarProps) => {
   return (
-    <nav className={`flex text-[10px] tracking-[0.2em] uppercase font-bold text-background/50 ${className}`}>
+    <nav className={`flex text-[10px] tracking-[0.2em] uppercase font-bold text-foreground/60 ${className}`}>
       <ol className="flex items-center space-x-2">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
@@ -23,7 +23,7 @@ const BreadcrumbBar = ({ items, className = '' }: BreadcrumbBarProps) => {
               )}
               
               {!isLast && (
-                <span className="mx-2 text-background/30">/</span>
+                <span className="mx-2 text-foreground/30">/</span>
               )}
             </li>
           );

@@ -81,12 +81,19 @@ export default function Page() {
             
       <p>Our anti-aging approach is deeply rooted in structural anatomy. We begin with a comprehensive facial assessment to understand exactly where volume loss and structural changes are occurring. Based on this, we design a holistic, multi-layered treatment plan.</p>
       <p>To address dynamic wrinkles and smooth the skin's surface, we utilize precise applications of neuromodulators (like Botox). To address volume loss and structural sagging, we use strategic placement of advanced dermal fillers to lift and contour the mid-face and jawline.</p>
-      <p>Most importantly, we focus heavily on skin quality. We incorporate bio-remodeling agents (like Profhilo) and deep collagen-rebuilding treatments to improve hydration, elasticity, and firmness from within. Throughout all procedures, our primary emphasis is on natural results—enhancing your unique features without over-correction.</p>
+      <p>Most importantly, we focus heavily on skin quality. We incorporate bio-remodeling agents (like Profhilo) and deep collagen-rebuilding treatments to improve hydration, elasticity, and firmness from within. Throughout all procedures, our primary emphasis is on natural results, enhancing your unique features without over-correction.</p>
     
           </div>
         }
         symptoms={["Appearance of fine lines and wrinkles around the eyes (crow's feet), forehead, and mouth?","Loss of facial volume, flattened cheeks, and subtle sagging in the lower face or jawline?","Dullness, uneven texture, enlarged pores, and increased skin fragility?"]}
-        treatments={["Neuromodulators (Botox) for wrinkle relaxation","Hyaluronic Acid Dermal Fillers for volume and lift","Bio-remodeling agents (Profhilo) for deep hydration","Collagen induction therapies (Microneedling/Peels)"]}
+        treatments={[
+          "HIFU for double chin, sharp jawline, face slimming",
+          "RF collagen stimulation and skin firming",
+          "Botox for fine lines and wrinkles",
+          "Dermal fillers for lifting",
+          "Skin boosters and PDRN injections for smooth glowing skin",
+          "Microneedling for skin tightening"
+        ]}
         faqs={[
           {
             question: "What is 'Prejuvenation' in modern dermatology?",
@@ -106,7 +113,7 @@ export default function Page() {
           },
           {
             question: "At what age should I start clinical anti-aging treatments?",
-            answer: "Most individuals benefit from beginning preventative treatments—such as medical-grade antioxidants, daily SPF 50+, and periodic collagen-stimulating therapies—around age 25 to 30, when natural collagen synthesis drops by approximately 1% each year."
+            answer: "Most individuals benefit from beginning preventative treatments (such as medical-grade antioxidants, daily SPF 50+, and periodic collagen-stimulating therapies) around age 25 to 30, when natural collagen synthesis drops by approximately 1% each year."
           }
         ]}
       />

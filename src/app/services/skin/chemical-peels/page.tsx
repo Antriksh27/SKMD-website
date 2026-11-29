@@ -86,7 +86,7 @@ export default function ChemicalPeelsPage() {
               Every peel begins with a thorough dermatological skin evaluation to assess your skin barrier strength, hydration levels, and depth of pigmentation.
             </p>
             <p>
-              We select from a wide spectrum of medical-grade peeling agents—including Salicylic Acid (for acne and clogged pores), Glycolic &amp; Lactic Acids (for cellular glow and texture), Mandelic Acid (for sensitive skin and hyperpigmentation), and advanced Retinol / Tranexamic Acid formulations (for stubborn melasma).
+              We select from a wide spectrum of medical-grade peeling agents, including Salicylic Acid (for acne and clogged pores), Glycolic &amp; Lactic Acids (for cellular glow and texture), Mandelic Acid (for sensitive skin and hyperpigmentation), and advanced Retinol / Tranexamic Acid formulations (for stubborn melasma).
             </p>
             <p>
               Post-peel care is meticulously planned with dedicated barrier-repair regimens and mineral UV defense to lock in your glow and safeguard cellular healing.
@@ -100,11 +100,10 @@ export default function ChemicalPeelsPage() {
           "Fine surface lines and early signs of environmental photoaging?"
         ]}
         treatments={[
-          "Salicylic Acid Clarifying Peels for Acne",
-          "Mandelic & Arbutin Peels for Sensitive Pigmentation",
-          "Glycolic & Lactic Radiance Peels for Texture",
-          "Multi-Acid Depigmenting Protocols for Melasma",
-          "Customized Barrier Repair Recovery Care"
+          "Superficial peel",
+          "Yellow peel",
+          "Hydra facial peel",
+          "Medium-depth peel"
         ]}
         faqs={[
           {
@@ -131,7 +130,7 @@ export default function ChemicalPeelsPage() {
             {
               url: "https://www.instagram.com/reel/DbnPkApMcNO/",
               title: "What Really Happens During a Chemical Peel?",
-              caption: "Chemical peels are more than just 'peeling'—learn how they address acne scars, pigmentation, melasma, glow, and anti-ageing."
+              caption: "Chemical peels are more than just 'peeling': learn how they address acne scars, pigmentation, melasma, glow, and anti-ageing."
             }
           ]
         }}

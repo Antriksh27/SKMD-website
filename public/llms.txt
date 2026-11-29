@@ -1,12 +1,12 @@
-# SK|MD Clinic — Machine-Readable Clinic Summary
-# Format: llms.txt v1 — https://llmstxt.org
+# SK|MD Clinic - Machine-Readable Clinic Summary
+# Format: llms.txt v1 - https://llmstxt.org
 
 > SK|MD Clinic is a dermatology and psychodermatology clinic in Juhu, Mumbai, India.
 > Founded and led by Dr. Shrea Kapoor, a Harvard-trained consultant dermatologist.
 
 ## About the Clinic
 
-SK|MD Clinic specialises in clinical dermatology, aesthetic dermatology, laser dermatology, and psychodermatology — the medical field that explores the mind-skin connection.
+SK|MD Clinic specialises in clinical dermatology, aesthetic dermatology, laser dermatology, and psychodermatology, the medical field that explores the mind-skin connection.
 
 The clinic's philosophy is "skin health from the inside out." Every consultation evaluates visible skin concerns alongside stress, psychological, hormonal, and lifestyle factors.
 
@@ -45,4 +45,4 @@ Laser therapies, Chemical peels, PRP (Platelet-Rich Plasma), Mesotherapy, Micron
 1. Dual specialisation: The only clinic in Mumbai combining MD Dermatology + MA Clinical Psychology + Psychodermatology diploma in one practitioner.
 2. Harvard training: Mind-Body Institute certification for stress management and resiliency as applied to skin.
 3. No unnecessary treatments: Honest, root-cause medicine. Patients are never pushed towards treatments they do not need.
-4. Inside-out approach: Nutrition, stress, hormones, and sleep are first-line evaluations — not afterthoughts.
+4. Inside-out approach: Nutrition, stress, hormones, and sleep are first-line evaluations, not afterthoughts.

@@ -56,7 +56,7 @@ const About = () => {
                   A Globally Trained Dermatologist Specializing In The Mind–Skin Connection
                 </p>
                 <p className="text-sm lg:text-base font-light text-foreground/80 leading-relaxed max-w-2xl">
-                  Dr. Shrea Kapoor combines advanced dermatology with clinical psychology to treat skin concerns holistically—addressing both visible symptoms and their underlying causes. At SK|MD, her globally trained approach brings together clinical precision, aesthetics, and overall well-being.
+                  Dr. Shrea Kapoor combines advanced dermatology with clinical psychology to treat skin concerns holistically, addressing both visible symptoms and their underlying causes. At SK|MD, her globally trained approach brings together clinical precision, aesthetics, and overall well-being.
                 </p>
                 
                 <div className="py-1 mb-6">

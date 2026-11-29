@@ -36,10 +36,10 @@ export function MindSkinAxisDiagram() {
       <div className="max-w-3xl mx-auto mb-10 relative z-10">
         <div className="bg-[#faf9f4] border border-accent/25 rounded-2xl md:rounded-3xl p-4 sm:p-8 md:p-10 shadow-2xl shadow-foreground/[0.03] flex justify-center items-center">
           <Image
-            src="/mind-skin-connection.png"
+            src="/Mind–Skin Connection Infographic.png"
             alt="The Mind–Skin Connection - How the mind and skin affect each other"
-            width={685}
-            height={646}
+            width={1292}
+            height={1217}
             className="w-full max-w-2xl h-auto object-contain rounded-xl"
             priority
           />
@@ -64,7 +64,7 @@ export function MindSkinAxisDiagram() {
                   At SKMD Clinic, our aim is to help break this cycle.
                 </h4>
                 <p className="text-xs sm:text-sm text-foreground/70 font-light">
-                  We treat both ends of the axis concurrently—halting physical skin distress while calming nervous system activation.
+                  We treat both ends of the axis concurrently, halting physical skin distress while calming nervous system activation.
                 </p>
               </div>
             </div>

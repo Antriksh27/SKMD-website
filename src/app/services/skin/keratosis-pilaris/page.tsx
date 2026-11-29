@@ -70,7 +70,7 @@ export default function KeratosisPilarisPage() {
         description={
           <div className="space-y-4">
             <p>
-              Keratosis Pilaris (KP)—often colloquially called &apos;strawberry skin&apos; or &apos;chicken skin&apos;—is a very common, benign genetic condition where excess keratin builds up around the openings of hair follicles. This manifests as tiny, hard, sandpapery bumps across the outer upper arms, thighs, cheeks, and buttocks.
+              Keratosis Pilaris (KP), often colloquially called &apos;strawberry skin&apos; or &apos;chicken skin&apos;, is a very common, benign genetic condition where excess keratin builds up around the openings of hair follicles. This manifests as tiny, hard, sandpapery bumps across the outer upper arms, thighs, cheeks, and buttocks.
             </p>
             <p>
               Because the bumps resemble dry goosebumps or clogged pores, many individuals mistakenly attempt to scrub them away using abrasive physical body scrubs, dry brushes, or rough loofahs. This aggressive friction traumatizes the skin barrier, introduces microscopic tears, and results in pronounced post-inflammatory hyperpigmentation (dark brown or red dots around every pore).
@@ -86,7 +86,7 @@ export default function KeratosisPilarisPage() {
               We evaluate your skin type, extent of follicular plugging, and presence of post-inflammatory erythema or dark spotting.
             </p>
             <p>
-              We prescribe non-abrasive chemical keratolytic agents—specifically buffered Alpha Hydroxy Acids (Glycolic &amp; Lactic acid), Beta Hydroxy Acid (Salicylic acid), and concentrated medical Urea (10%–20%) to safely melt keratin plugs and draw deep moisture into the stratum corneum.
+              We prescribe non-abrasive chemical keratolytic agents, specifically buffered Alpha Hydroxy Acids (Glycolic &amp; Lactic acid), Beta Hydroxy Acid (Salicylic acid), and concentrated medical Urea (10% to 20%), to safely melt keratin plugs and draw deep moisture into the stratum corneum.
             </p>
             <p>
               For persistent cases, in-clinic medical peels and Laser Hair Reduction permanently destroy problematic hair follicles, eliminating the root cause of recurrent keratotic plugs.
@@ -100,11 +100,10 @@ export default function KeratosisPilarisPage() {
           "Hyperpigmentation left behind after picking or scrubbing at bumpy skin?"
         ]}
         treatments={[
-          "Prescription Keratolytic AHA / BHA Lotions",
-          "Concentrated Medical Urea Hydration Therapy",
-          "In-Clinic Clarifying Body Peels",
-          "Laser Hair Reduction for Permanent Follicle Clearance",
-          "Barrier Repair & Non-Soap Syndet Cleansing Protocols"
+          "Chemical peels for rough skin",
+          "Laser hair reduction",
+          "Microdermabrasion",
+          "Prescription exfoliating creams"
         ]}
         faqs={[
           {

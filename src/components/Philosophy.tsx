@@ -7,7 +7,7 @@ const pillars = [
   {
     number: '01',
     title: 'Medical Diagnosis',
-    body: "Every treatment begins with a thorough clinical assessment — understanding your skin's history, triggers, and systemic patterns.",
+    body: "Every treatment begins with a thorough clinical assessment, understanding your skin's history, triggers, and systemic patterns.",
   },
   {
     number: '02',
@@ -17,7 +17,7 @@ const pillars = [
   {
     number: '03',
     title: 'Lifestyle Integration',
-    body: 'Nutrition, sleep, and daily habits are addressed as first-line factors — not afterthoughts — in your personalised treatment journey.',
+    body: 'Nutrition, sleep, and daily habits are addressed as first-line factors, not afterthoughts, in your personalised treatment journey.',
   },
   {
     number: '04',
@@ -76,7 +76,7 @@ export function Philosophy() {
                 <div className="space-y-4">
                     <p className="font-sans text-foreground/70 leading-[1.6] text-xs md:text-sm font-light max-w-sm">
                     Psychodermatology is the bridge between the mind and the skin. At SK|MD Clinic,
-                    it is not a specialty add-on — it is the foundation of every consultation.
+                    it is not a specialty add-on; it is the foundation of every consultation.
                     </p>
                     <motion.div 
                         initial={{ scaleX: 0 }}

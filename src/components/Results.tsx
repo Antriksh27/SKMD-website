@@ -130,7 +130,7 @@ const Results = () => {
         <div className="mt-10 pt-4 border-t border-foreground/10 flex flex-col md:flex-row justify-between items-end gap-6">
           <div className="max-w-md">
             <p className="text-foreground/70 text-xs font-light leading-[1.6]">
-              Each case is a testament to our philosophy of 'The Golden Offset'—balancing medical science with the natural proportions of the individual.
+              Each case is a testament to our philosophy of 'The Golden Offset', balancing medical science with the natural proportions of the individual.
             </p>
           </div>
           <motion.a 

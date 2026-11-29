@@ -70,7 +70,7 @@ export default function Page() {
         description={
           <div className="space-y-4">
             
-      <p>Acne is a complex, multi-factorial skin condition that goes far beyond a simple surface breakout. It occurs when hair follicles become plugged with oil (sebum) and dead skin cells, creating an ideal environment for bacteria (Cutibacterium acnes) to thrive and cause intense inflammation. While it is incredibly common during puberty, adult acne—particularly hormonal acne along the jawline and chin—is a rising concern.</p>
+      <p>Acne is a complex, multi-factorial skin condition that goes far beyond a simple surface breakout. It occurs when hair follicles become plugged with oil (sebum) and dead skin cells, creating an ideal environment for bacteria (Cutibacterium acnes) to thrive and cause intense inflammation. While it is incredibly common during puberty, adult acne (particularly hormonal acne along the jawline and chin) is a rising concern.</p>
       <p>Over-the-counter drying lotions or generic spot treatments often fail because they only treat the surface symptom without addressing underlying factors. Hormonal fluctuations, high-glycemic diets, chronic stress, and compromised skin barriers heavily influence acne severity. Whether you struggle with occasional flare-ups, persistent blackheads, or deep, painful cystic breakouts, an accurate diagnosis is the critical first step to clear skin.</p>
       <p>At SK|MD, we move beyond generic creams. We understand the profound psychological impact acne can have on self-esteem. Our goal is to quickly soothe active inflammation to prevent permanent scarring, while simultaneously regulating your skin's natural oil production and restoring its clarity.</p>
     
@@ -80,13 +80,19 @@ export default function Page() {
           <div className="space-y-4">
             
       <p>Our approach at SK|MD begins with a detailed, comprehensive clinical assessment. We don't just look at the pimple; we evaluate your lifestyle, diet, stress levels, and hormonal health to identify exact triggers. Once these factors are identified, we create a highly customized treatment plan tailored specifically to your skin's tolerance.</p>
-      <p>This includes prescribing targeted topical and oral medications to address infection and inflammation from within. We focus heavily on barrier repair—using the right cleansers and moisturizers so your skin isn't stripped and irritated by acne medications.</p>
+      <p>This includes prescribing targeted topical and oral medications to address infection and inflammation from within. We focus heavily on barrier repair, using the right cleansers and moisturizers so your skin isn't stripped and irritated by acne medications.</p>
       <p>To accelerate your results, we incorporate advanced, medical-grade in-clinic procedures. This may include customized chemical peels (like Salicylic or Mandelic acid) to deeply exfoliate the pores, precise extraction therapies to safely remove comedones, and specialized therapies to fade the red or brown marks left behind.</p>
     
           </div>
         }
         symptoms={["Painful, deep cystic pimples under the skin?","Frequent blackheads and whiteheads across the T-zone?","Breakouts that consistently worsen during stressful periods or hormonal shifts?"]}
-        treatments={["Prescription medical therapy (topical and oral)","Personalised, barrier-safe home-care regimens","Medical-grade chemical peels for active acne","Safe extraction therapies when required"]}
+        treatments={[
+          "Chemical peels for acne",
+          "Extraction of blackheads and infected acne",
+          "IPL for redness",
+          "Carbon laser for oily acne skin",
+          "LED light therapy"
+        ]}
         faqs={[
           {
             question: "What causes persistent adult and hormonal acne?",
@@ -116,7 +122,7 @@ export default function Page() {
             {
               url: "https://www.instagram.com/reel/DPbajPZDBCi/",
               title: "Science Over Stigma: Understanding Acne Biology",
-              caption: "Acne doesn't mean you're unhealthy or dirty—it means your skin biology needs targeted medical support."
+              caption: "Acne doesn't mean you're unhealthy or dirty; it means your skin biology needs targeted medical support."
             },
             {
               url: "https://www.instagram.com/p/CkshhF9vEJb/",

@@ -86,7 +86,13 @@ export default function Page() {
           </div>
         }
         symptoms={["Persistent dark shadows or brown pigmentation under and around the eyes?","Noticeable hollowing, deep grooves, or \"tear troughs\"?","Morning puffiness, under-eye bags, and tired-looking eyes despite adequate sleep?"]}
-        treatments={["Periocular brightening peels","Tear trough volume restoration (Fillers)","Under-eye mesotherapy & hydration","Targeted microcirculation treatments"]}
+        treatments={[
+          "PRP for under-eye dark circles",
+          "Booster/PDRN injections for undereyes and dark eyelids",
+          "Tear trough filler for deep hollows",
+          "Gentle under-eye peel",
+          "Microneedling for collagen stimulation"
+        ]}
         faqs={[
           {
             question: "What is the primary cause of dark circles under the eyes?",

@@ -86,7 +86,13 @@ export default function Page() {
           </div>
         }
         symptoms={["Visibly enlarged, prominent pores, especially on the nose, inner cheeks, and chin?","Excessively oily skin that looks shiny by mid-day?","Rough, uneven skin texture that causes makeup to sit poorly or sink into pores?"]}
-        treatments={["Collagen-stimulating Microneedling","Sebum-regulating chemical peels","Prescription retinoid therapy","Targeted exfoliating treatments"]}
+        treatments={[
+          "Hydra facial peel for open pores",
+          "Microneedling for open pores",
+          "1540 laser for pores and texture",
+          "Superficial peels for oily skin",
+          "RF for skin tightening"
+        ]}
         faqs={[
           {
             question: "Can open pores on the face be permanently closed?",

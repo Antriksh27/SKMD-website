@@ -70,7 +70,7 @@ export default function Page() {
         description={
           <div className="space-y-4">
             
-      <p>A firm, lifted facial contour is a hallmark of youthful skin. However, starting in our late 20s, our body's natural production of collagen and elastin—the structural proteins that keep our skin taut and bouncy—begins to steadily decline. Compounded by gravity, sun damage, and age-related bone resorption, this loss of structural support leads to visible skin laxity.</p>
+      <p>A firm, lifted facial contour is a hallmark of youthful skin. However, starting in our late 20s, our body's natural production of collagen and elastin (the structural proteins that keep our skin taut and bouncy) begins to steadily decline. Compounded by gravity, sun damage, and age-related bone resorption, this loss of structural support leads to visible skin laxity.</p>
       <p>You may begin to notice a loss of definition along the jawline (early jowling), loose, crepey skin on the neck, or a general heaviness in the lower face. In the past, addressing these concerns required invasive surgical facelifts. Today, advanced aesthetic medicine offers highly effective, non-surgical alternatives to tighten and lift the skin.</p>
       <p>At SK|MD, we offer state-of-the-art, non-surgical skin tightening treatments that deliver targeted, controlled energy deep into the dermal and subdermal layers. These treatments stimulate your body’s natural regenerative healing processes, effectively "shrink-wrapping" the tissue and creating new, healthy collagen to firm and tighten the skin from within.</p>
     
@@ -80,13 +80,20 @@ export default function Page() {
           <div className="space-y-4">
             
       <p>Our approach to skin tightening is tailored to the degree of laxity and the specific anatomy of your face and neck. We utilize sophisticated energy-based devices (such as Radiofrequency or targeted ultrasound) that safely bypass the surface of the skin to deliver therapeutic heat deep into the dermis.</p>
-      <p>This deep dermal heating causes immediate contraction of existing collagen fibers (providing an initial visible tightening) and kicks off a long-term process of neocollagenesis—the synthesis of fresh, strong collagen over the following 2 to 6 months. This results in progressive, natural-looking lifting and firming.</p>
+      <p>This deep dermal heating causes immediate contraction of existing collagen fibers (providing an initial visible tightening) and kicks off a long-term process of neocollagenesis, the synthesis of fresh, strong collagen over the following 2 to 6 months. This results in progressive, natural-looking lifting and firming.</p>
       <p>To maximize results, we frequently combine energy-based tightening procedures with specialized firming skincare and, when necessary, strategic dermal fillers to provide structural support where bone and fat loss have occurred.</p>
     
           </div>
         }
         symptoms={["Noticeable skin laxity, softening of the jawline, or early jowling?","Loose, thin, or crepey skin on the neck, décolletage, or lower face?","A desire for facial contouring and lifting without the risks or downtime of invasive surgery?"]}
-        treatments={["Energy-based deep dermal heating (RF)","Collagen synthesis stimulation protocols","Structural support with dermal fillers","Specialized firming and lifting skincare"]}
+        treatments={[
+          "HIFU for double chin, sharp jawline, face slimming",
+          "RF collagen stimulation and skin firming",
+          "Botox for fine lines and wrinkles",
+          "Dermal fillers for lifting",
+          "Skin boosters and PDRN injections for smooth glowing skin",
+          "Microneedling for skin tightening"
+        ]}
         faqs={[
           {
             question: "Can sagging skin around the jawline and neck be tightened without surgery?",

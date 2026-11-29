@@ -71,7 +71,7 @@ export default function Page() {
           <div className="space-y-4">
             
       <p>Uneven skin tone, dark patches, and chronic dullness are incredibly common but notoriously stubborn to treat. Hyperpigmentation occurs when melanocytes (the pigment-producing cells in our skin) go into overdrive, producing excess melanin in localized areas. This overproduction is most frequently triggered by UV exposure, hormonal fluctuations (such as pregnancy or thyroid issues), and post-inflammatory responses from injuries like acne.</p>
-      <p>Conditions like Melasma—often characterized by symmetrical brown patches on the cheeks, forehead, and upper lip—are particularly complex because they are deeply tied to hormonal shifts and vascular changes in the skin. Using aggressive scrubs or the wrong type of lasers can actually worsen melasma by inducing more inflammation.</p>
+      <p>Conditions like Melasma, often characterized by symmetrical brown patches on the cheeks, forehead, and upper lip, are particularly complex because they are deeply tied to hormonal shifts and vascular changes in the skin. Using aggressive scrubs or the wrong type of lasers can actually worsen melasma by inducing more inflammation.</p>
       <p>At SK|MD, we use a strategic, multi-modal approach to tackle pigmentation safely at its source. We focus on inhibiting excess melanin production at the cellular level while gently accelerating cellular turnover to reveal brighter, more luminous skin.</p>
     
           </div>
@@ -86,7 +86,14 @@ export default function Page() {
           </div>
         }
         symptoms={["Symmetrical dark patches on the cheeks, forehead, or upper lip (Melasma)?","Sun spots, freckles, or overall skin dullness that makes you look tired?","Uneven skin tone that simply doesn't respond to over-the-counter brightening serums?"]}
-        treatments={["Customized depigmenting skincare regimens","Medical-grade chemical peels","Advanced clinical exfoliation treatments","Oral medications for stubborn melasma"]}
+        treatments={[
+          "Q-Switch laser for pigmentation",
+          "Yellow retinol peel for stubborn patches - forehead, underarm pigmentation",
+          "Superficial peels for tan and dullness",
+          "Hydra facial",
+          "Microdermabrasion for exfoliation",
+          "Skin boosters for dull, dehydrated skin (Doc’s favourite for wedding glow)"
+        ]}
         faqs={[
           {
             question: "Can stubborn melasma be cured permanently?",
@@ -114,9 +121,9 @@ export default function Page() {
           subtitle: "Watch Dr. Shrea Kapoor explain how clinical chemical peels safely lift pigmentation, melasma, and uneven texture.",
           videos: [
             {
-              url: "https://www.instagram.com/reel/DbnPkApMcNO/",
-              title: "What Really Happens During a Chemical Peel?",
-              caption: "Chemical peels are more than just 'peeling'—learn how they treat acne scars, pigmentation, melasma, and dullness without rebound irritation."
+              url: "https://www.instagram.com/reel/Dc0Ox7XuUnr/",
+              title: "Pigmentation & Clinical Peel Insights",
+              caption: "Learn how clinical dermatology treatments safely lift pigmentation, melasma, and uneven skin tone without rebound irritation."
             }
           ]
         }}

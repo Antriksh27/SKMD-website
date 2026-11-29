@@ -19,9 +19,14 @@ const Footer = () => {
             <h2 className="font-ovo text-4xl tracking-[0.2em] uppercase text-background">
               SK<span className="text-accent/60 mx-1">|</span>MD
             </h2>
-            <p className="font-sans text-[11px] text-background/50 leading-relaxed font-light tracking-widest uppercase">
-              Redefining the skin health dialogue through clinical science and psychodermatological mindfulness.
-            </p>
+            <div className="space-y-4">
+              <p className="font-sans text-[11px] text-background/50 leading-relaxed font-light tracking-widest uppercase">
+                Redefining the skin health dialogue through clinical science and psychodermatological mindfulness.
+              </p>
+              <p className="font-sans text-[11px] text-background/60 tracking-widest uppercase font-medium">
+                MMC Registration No: 2017 / 01 / 0053
+              </p>
+            </div>
           </div>
 
           {/* Links Grid */}

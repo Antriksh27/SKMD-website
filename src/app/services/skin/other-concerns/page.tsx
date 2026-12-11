@@ -116,9 +116,9 @@ export default function OtherConcernsPage() {
                 </p>
                 <div className="pt-2 max-w-sm">
                   <InstagramEmbed
-                    url="https://www.instagram.com/reel/CsByRVII7Za/"
-                    title="Skin Lesions & Care FAQs"
-                    caption="Clinical evaluation and radiofrequency ablation for safe, scar-free clearance of benign skin growths."
+                    url="https://www.instagram.com/p/Cu2DYFtJTPP/"
+                    title="Skin Tags & Warts Removal"
+                    caption="Clinical evaluation and radiofrequency ablation for safe, scar-free clearance of skin tags and warts."
                   />
                 </div>
               </div>
@@ -182,7 +182,7 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Mole */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
                 <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Moles
@@ -190,6 +190,13 @@ export default function OtherConcernsPage() {
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Moles (melanocytic nevi) are common skin lesions formed by clusters of pigment-producing cells that can range from flat brown spots to raised, flesh-toned, or pigmented nodules. Prior to any aesthetic intervention, Dr. Shrea Kapoor conducts a thorough clinical and dermatoscopic evaluation to confirm that the lesion is entirely benign according to standard ABCDE diagnostic criteria. For benign moles that catch on clothing, shave irregularly, or cause cosmetic concern, we provide minimally invasive radiofrequency excision or precision shave removal designed to deliver superior aesthetic healing with minimal scar visibility.
                 </p>
+                <div className="pt-2 max-w-sm">
+                  <InstagramEmbed
+                    url="https://www.instagram.com/reel/DeT_c7Nuo17/"
+                    title="Moles: Clinical Evaluation & Removal"
+                    caption="Dr. Shrea Kapoor explains dermatoscopic mole evaluation and minimally invasive removal options."
+                  />
+                </div>
               </div>
 
               {/* Keloid */}
@@ -213,6 +220,57 @@ export default function OtherConcernsPage() {
                   Molluscum Contagiosum is a viral skin condition caused by a poxvirus, presenting as small, firm, dome-shaped papules with a characteristic dimpled or umbilicated center containing an active viral curd. Due to its contagious nature, lesions easily spread across adjacent skin areas through friction or scratching (autoinoculation), and can transmit to family members via skin contact or shared towels. At SK|MD, we provide gentle, sterile in-clinic clearance, utilizing precision topical chemical cautery, targeted cryotherapy, or delicate micro-curettage under topical numbing cream to ensure complete viral eradication without unnecessary discomfort.
                 </p>
               </div>
+
+              {/* PCOS */}
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  PCOS Skin &amp; Hormonal Concerns
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  Polycystic Ovary Syndrome (PCOS) frequently presents first through visible skin and hair changes driven by elevated androgen levels and insulin resistance. Common signs include stubborn cystic acne along the jawline and chin, excess facial or body hair (hirsutism), velvety dark patches along the neck and underarms (acanthosis nigricans), and progressive scalp hair thinning. At SK|MD, Dr. Shrea Kapoor addresses both the outward dermatological symptoms and their metabolic triggers through targeted medical acne care, calibrated laser hair reduction, gentle pigment peels, and coordinated systemic guidance.
+                </p>
+              </div>
+
+              {/* Menopause Dry Skin & Brittle Hair */}
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  Menopause: Dry Skin &amp; Brittle Hair
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  During perimenopause and menopause, declining estrogen levels sharply reduce natural sebum, ceramide, and collagen production. This shift leaves the skin noticeably drier, thinner, and more reactive, while hair often becomes brittle, coarse, and prone to breakage or diffuse thinning. Our clinical approach focuses on barrier-first lipid restoration, deep hydration through skin boosters and bio-remodeling therapies, and targeted follicular nourishment to keep skin supple and hair resilient through every stage of transition.
+                </p>
+              </div>
+
+              {/* Cracked Feet */}
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  Cracked Heels &amp; Feet
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  Cracked heels (heel fissures) occur when thickened, dehydrated callus skin along the sole splits under weight-bearing pressure. Left untreated, deep fissures can bleed, ache while walking, and allow bacterial or fungal infections to enter, while stubborn scaling can sometimes mimic fungal infections or palmoplantar psoriasis. We evaluate the underlying cause clinically and combine gentle callosity debridement, prescription keratolytic creams (buffered urea and salicylic formulations), and intensive barrier-sealing protocols to restore smooth, pain-free feet.
+                </p>
+              </div>
+
+              {/* Ingrown Toenails */}
+              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  Ingrown Toenails
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  An ingrown toenail (onychocryptosis) develops when the sharp edge of the nail plate grows into the surrounding skin fold, causing localized throbbing pain, swelling, redness, and recurrent secondary infection or granulation tissue. Often triggered by tight footwear, curved nail anatomy, or rounded nail trimming, chronic cases require more than temporary soaking. At SK|MD, we provide gentle, sterile minor procedures under local anesthesia (including partial nail border correction and targeted matricectomy) alongside infection care and nail-trimming guidance to prevent painful recurrences.
+                </p>
+                <div className="pt-2 max-w-sm">
+                  <InstagramEmbed
+                    url="https://www.instagram.com/p/C14r7vyoTea/"
+                    title="Ingrown Toenails: Causes & Clinical Care"
+                    caption="Dr. Shrea Kapoor explains why ingrown toenails happen, proper nail trimming habits, and safe dermatological treatment."
+                  />
+                </div>
+              </div>
             </div>
           </div>
         }
@@ -225,11 +283,11 @@ export default function OtherConcernsPage() {
         }
         symptoms={[
           "Unwanted skin tags or moles catching on jewelry, collars, or clothing?",
-          "Painful corns on the feet or spreading warts on the hands and fingers?",
+          "Painful corns on the feet, cracked heels, or recurring ingrown toenails?",
+          "Spreading warts on the hands, or clustered dimpled bumps (molluscum)?",
           "Tiny, stubborn milia bumps under the eyes or across the cheeks?",
-          "Sun spots or freckles making your complexion appear dull and uneven?",
-          "Thickened, itchy keloid scars from previous piercings, acne, or wounds?",
-          "Clustered, dimpled bumps (molluscum) that are spreading or irritating your skin?"
+          "PCOS-related jawline acne, excess facial hair, or dark neck/underarm patches?",
+          "Menopause-associated skin dryness, sensitivity, or brittle, thinning hair?"
         ]}
         treatments={[
           "Corn & callosity removal",
@@ -240,7 +298,10 @@ export default function OtherConcernsPage() {
           "Keloid treatment",
           "Molluscum removal",
           "Sun spot and freckle treatment",
-          "Bikini, underarm pigmentation care"
+          "Bikini, underarm pigmentation care",
+          "PCOS hormonal skin & hair care",
+          "Menopause barrier & hair repair",
+          "Cracked heel & ingrown toenail care"
         ]}
         faqs={[
           {

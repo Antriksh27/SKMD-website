@@ -109,6 +109,17 @@ export default function Page() {
             answer: "Yes. Up to 30% of individuals with psoriasis can develop psoriatic arthritis, causing joint stiffness, pain, and swelling (often in the fingers and lower back). Early diagnosis prevents irreversible joint damage."
           }
         ]}
+        videoSection={{
+          title: "Psoriasis: Clinical Insights & Care",
+          subtitle: "Watch Dr. Shrea Kapoor explain psoriasis triggers, flare management, and long-term care.",
+          videos: [
+            {
+              url: "https://www.instagram.com/reel/CrU1SRUoQ6G/",
+              title: "Understanding Psoriasis & Mind-Skin Care",
+              caption: "Evidence-based insights on managing psoriasis plaques, systemic triggers, and lasting skin comfort."
+            }
+          ]
+        }}
       />
       <Footer />
     </>

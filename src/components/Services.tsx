@@ -9,7 +9,8 @@ const servicesData = [
     title: 'Skin | Care & Dermatology',
     category: 'SKIN',
     description: 'Advanced medical, corrective, and aesthetic dermatology targeting acne, scarring, pigmentation, and chronic skin conditions with clinical precision.',
-    image: '/pexels-denys-12115041.jpg',
+    image: '/WhatsApp Image 2026-12-10 at 20.35.17.jpeg',
+    darkBadge: true,
     subServices: [
       { title: 'Medical Dermatology', desc: 'Psoriasis, vitiligo, eczema, urticaria, and autoimmune skin conditions' },
       { title: 'Acne & Scar Correction', desc: 'Chronic acne treated at its hormonal, dietary, and stress-related source.' },
@@ -90,8 +91,8 @@ const PortfolioItem = ({ service, index, isReversed = false }: { service: any, i
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-8 pt-4">
                 {service.subServices.map((sub: any, idx: number) => (
-                  <div key={idx} className="space-y-2 group/sub cursor-default">
-                    <h4 className="text-sm text-foreground font-heading uppercase tracking-wide group-hover/sub:text-accent transition-colors duration-300">{sub.title}</h4>
+                  <div key={idx} className="space-y-2">
+                    <h4 className="text-sm text-foreground font-heading uppercase tracking-wide">{sub.title}</h4>
                     <p className="text-xs text-foreground/60 font-body leading-relaxed">{sub.desc}</p>
                   </div>
                 ))}
@@ -172,8 +173,8 @@ const PortfolioItem = ({ service, index, isReversed = false }: { service: any, i
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-8 pt-4">
                 {service.subServices.map((sub: any, idx: number) => (
-                  <div key={idx} className="space-y-2 group/sub cursor-default">
-                    <h4 className="text-sm text-foreground font-heading uppercase tracking-wide group-hover/sub:text-accent transition-colors duration-300">{sub.title}</h4>
+                  <div key={idx} className="space-y-2">
+                    <h4 className="text-sm text-foreground font-heading uppercase tracking-wide">{sub.title}</h4>
                     <p className="text-xs text-foreground/60 font-body leading-relaxed">{sub.desc}</p>
                   </div>
                 ))}

@@ -406,6 +406,11 @@ export default function MindSkinServicesPage() {
             url: "https://www.instagram.com/reel/DcYvQ_gMdhD/",
             title: "Understanding the Mind–Skin Axis",
             caption: "Exploring how psychological stress and skin biology influence each other, and how integrative care supports lasting recovery."
+          },
+          {
+            url: "https://www.instagram.com/reel/CzwMciZInVN/",
+            title: "Mind–Skin Connection & Integrative Care",
+            caption: "Dr. Shrea Kapoor shares clinical insights on how emotional health and dermatological wellness work together."
           }
         ]}
       />

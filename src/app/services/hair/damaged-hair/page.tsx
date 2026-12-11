@@ -109,17 +109,6 @@ export default function Page() {
             answer: "Yes. An inflamed or nutrient-starved scalp produces weakened, structurally porous hair fibers as they emerge from the follicle. Nourishing the scalp through proper circulation and micronutrients ensures newly grown hair is resilient."
           }
         ]}
-        videoSection={{
-          title: "Hair Health & Greying Insights",
-          subtitle: "Watch Dr. Shrea Kapoor explain premature greying and follicular health.",
-          videos: [
-            {
-              url: "https://www.instagram.com/reel/C0joiHTJYw1/",
-              title: "The Truth About Grey Hair & Reversal",
-              caption: "Understand the scientific limits and real clinical approaches to premature hair greying."
-            }
-          ]
-        }}
       />
       <Footer />
     </>

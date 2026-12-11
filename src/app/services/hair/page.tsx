@@ -28,7 +28,7 @@ export default function HairServicesPage() {
     { title: "Damaged Hair & Structural Weakening", href: "/services/hair/damaged-hair", desc: "Advanced peptide and restructuring treatments to repair cuticular damage, stop breakage, and restore the natural moisture-protein balance." },
     { title: "Premature Hair Greying", href: "/services/hair/hair-greying", desc: "Evidence-based clinical management and micronutrient repletion to slow down follicular greying and support pigment health." },
     { title: "Laser Hair Reduction", href: "/services/hair/laser-hair-reduction", desc: "US-FDA approved, painless laser technology for permanent reduction of unwanted facial and body hair safely calibrated for Indian skin." },
-    { title: "Other Concerns We Treat", href: "/services/hair", desc: "Targeted clinical treatments for a variety of complex scalp conditions, ensuring robust hair density and overall follicle vitality." }
+    { title: "Other Concerns We Treat", href: "/services/hair/other-concerns", desc: "Targeted clinical care for alopecia areata (patchy hair loss), scalp psoriasis, folliculitis, traction alopecia, and localized hair thinning." }
   ];
 
   const noticingList = [

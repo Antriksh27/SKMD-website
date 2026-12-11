@@ -25,7 +25,7 @@ export default function ServicesPage() {
       title: "Skin",
       href: "/services/skin",
       desc: "Expert management of acne, pigmentation, dark circles, open pores, skin ageing, and more, delivering lasting clinical results.",
-      image: "/pexels-denys-12115041.jpg",
+      image: "/WhatsApp Image 2026-12-10 at 20.35.17.jpeg",
       objectPosition: "center center"
     },
     {

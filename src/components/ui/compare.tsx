@@ -11,6 +11,9 @@ interface CompareProps {
   className?: string;
   firstImageClassName?: string;
   secondImageClassname?: string;
+  firstImageStyle?: React.CSSProperties;
+  secondImageStyle?: React.CSSProperties;
+  showLabels?: boolean;
   initialSliderPercentage?: number;
   slideMode?: "hover" | "drag";
   showHandlebar?: boolean;
@@ -23,6 +26,9 @@ export const Compare = ({
   className,
   firstImageClassName,
   secondImageClassname,
+  firstImageStyle,
+  secondImageStyle,
+  showLabels = false,
   initialSliderPercentage = 50,
   slideMode = "hover",
   showHandlebar = true,
@@ -197,24 +203,27 @@ export const Compare = ({
         <AnimatePresence initial={false}>
           {firstImage ? (
             <motion.div
-              className={cn(
-                "absolute inset-0 z-20 rounded-2xl flex-shrink-0 w-full h-full select-none overflow-hidden",
-                firstImageClassName
-              )}
+              className="absolute inset-0 z-20 rounded-2xl flex-shrink-0 w-full h-full select-none overflow-hidden"
               style={{
                 clipPath: `inset(0 ${100 - sliderXPercent}% 0 0)`,
               }}
               transition={{ duration: 0 }}
             >
               <img
-                alt="first image"
+                alt="Before treatment"
                 src={firstImage}
+                style={firstImageStyle}
                 className={cn(
-                  "absolute inset-0  z-20 rounded-2xl flex-shrink-0 w-full h-full select-none",
+                  "absolute inset-0 z-20 rounded-2xl flex-shrink-0 w-full h-full select-none",
                   firstImageClassName
                 )}
                 draggable={false}
               />
+              {showLabels && (
+                <span className="absolute top-3 left-3 z-30 bg-black/55 text-white/95 px-2.5 py-1 text-[9px] font-heading uppercase tracking-[0.2em] rounded-full backdrop-blur-sm">
+                  Before
+                </span>
+              )}
             </motion.div>
           ) : null}
         </AnimatePresence>
@@ -222,15 +231,23 @@ export const Compare = ({
 
       <AnimatePresence initial={false}>
         {secondImage ? (
-          <motion.img
-            className={cn(
-              "absolute top-0 left-0 z-[19]  rounded-2xl w-full h-full select-none",
-              secondImageClassname
+          <div className="absolute inset-0 z-[19] rounded-2xl w-full h-full select-none overflow-hidden pointer-events-none">
+            <motion.img
+              style={secondImageStyle}
+              className={cn(
+                "absolute top-0 left-0 z-[19] rounded-2xl w-full h-full select-none",
+                secondImageClassname
+              )}
+              alt="After treatment"
+              src={secondImage}
+              draggable={false}
+            />
+            {showLabels && (
+              <span className="absolute top-3 right-3 z-20 bg-black/55 text-white/95 px-2.5 py-1 text-[9px] font-heading uppercase tracking-[0.2em] rounded-full backdrop-blur-sm">
+                After
+              </span>
             )}
-            alt="second image"
-            src={secondImage}
-            draggable={false}
-          />
+          </div>
         ) : null}
       </AnimatePresence>
     </div>

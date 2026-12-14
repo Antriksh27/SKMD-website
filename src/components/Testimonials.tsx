@@ -74,26 +74,26 @@ const Testimonials = () => {
           {[...testimonials, ...testimonials, ...testimonials].map((item, index) => (
             <motion.div
               key={index}
-              className="flex-none w-[85vw] md:w-[450px] mx-6 bg-white/80 backdrop-blur-md p-10 md:p-12 rounded-tl-[80px] rounded-br-[80px] rounded-tr-lg rounded-bl-lg border border-accent/10 shadow-2xl shadow-foreground/[0.03] flex flex-col justify-between group hover:border-accent/30 transition-all duration-700"
+              className="flex-none w-[82vw] max-w-[340px] sm:max-w-[400px] md:w-[450px] md:max-w-none mx-3 sm:mx-5 md:mx-6 bg-white/80 backdrop-blur-md p-7 sm:p-10 md:p-12 rounded-tl-[48px] rounded-br-[48px] sm:rounded-tl-[80px] sm:rounded-br-[80px] rounded-tr-lg rounded-bl-lg border border-accent/10 shadow-2xl shadow-foreground/[0.03] flex flex-col justify-between group hover:border-accent/30 transition-all duration-700 relative overflow-hidden"
             >
               {/* Decorative Quote Mark */}
-              <span className="absolute -top-6 -left-4 font-serif text-[180px] text-accent/[0.05] pointer-events-none select-none group-hover:text-accent/[0.08] transition-colors duration-1000">
+              <span className="absolute -top-4 -left-2 sm:-top-6 sm:-left-4 font-serif text-[120px] sm:text-[180px] text-accent/[0.05] pointer-events-none select-none group-hover:text-accent/[0.08] transition-colors duration-1000">
                 &ldquo;
               </span>
 
               <div className="relative z-10">
                 {/* 5 Small Stars */}
-                <div className="flex items-center gap-1 mb-4" aria-label="5 out of 5 stars">
+                <div className="flex items-center gap-1 mb-3 sm:mb-4" aria-label="5 out of 5 stars">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
                   ))}
                 </div>
-                <p className="font-serif italic text-xl md:text-2xl leading-relaxed text-foreground font-light line-clamp-6">
+                <p className="font-serif italic text-lg sm:text-xl md:text-2xl leading-relaxed text-foreground font-light line-clamp-6">
                   &ldquo;{item.quote}&rdquo;
                 </p>
               </div>
 
-              <div className="mt-8 flex items-center justify-between border-t border-accent/10 pt-6">
+              <div className="mt-6 sm:mt-8 flex items-center justify-between border-t border-accent/10 pt-5 sm:pt-6">
                 <div className="flex flex-col gap-1">
                   <span className="font-sans text-[10px] font-bold uppercase tracking-[0.25em] text-accent">{item.author}</span>
                   <span className="font-sans text-[8px] uppercase tracking-[0.2em] text-foreground/40 font-medium">{item.role}</span>

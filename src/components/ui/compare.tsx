@@ -39,8 +39,14 @@ export const Compare = ({
   const [isDragging, setIsDragging] = useState(false);
 
   const sliderRef = useRef<HTMLDivElement>(null);
+  const touchSessionRef = useRef<{
+    startX: number;
+    startY: number;
+    axis: "x" | "y" | null;
+    moved: boolean;
+  }>({ startX: 0, startY: 0, axis: null, moved: false });
 
-  const [isMouseOver, setIsMouseOver] = useState(false);
+  const [, setIsMouseOver] = useState(false);
 
   const autoplayRef = useRef<NodeJS.Timeout | null>(null);
 
@@ -73,6 +79,16 @@ export const Compare = ({
     return () => stopAutoplay();
   }, [startAutoplay, stopAutoplay]);
 
+  const updateSliderFromClientX = useCallback((clientX: number) => {
+    if (!sliderRef.current) return;
+    const rect = sliderRef.current.getBoundingClientRect();
+    const x = clientX - rect.left;
+    const percent = (x / rect.width) * 100;
+    requestAnimationFrame(() => {
+      setSliderXPercent(Math.max(0, Math.min(100, percent)));
+    });
+  }, []);
+
   function mouseEnterHandler() {
     setIsMouseOver(true);
     stopAutoplay();
@@ -90,7 +106,7 @@ export const Compare = ({
   }
 
   const handleStart = useCallback(
-    (clientX: number) => {
+    (_clientX: number) => {
       if (slideMode === "drag") {
         setIsDragging(true);
       }
@@ -106,17 +122,11 @@ export const Compare = ({
 
   const handleMove = useCallback(
     (clientX: number) => {
-      if (!sliderRef.current) return;
       if (slideMode === "hover" || (slideMode === "drag" && isDragging)) {
-        const rect = sliderRef.current.getBoundingClientRect();
-        const x = clientX - rect.left;
-        const percent = (x / rect.width) * 100;
-        requestAnimationFrame(() => {
-          setSliderXPercent(Math.max(0, Math.min(100, percent)));
-        });
+        updateSliderFromClientX(clientX);
       }
     },
-    [slideMode, isDragging]
+    [slideMode, isDragging, updateSliderFromClientX]
   );
 
   const handleMouseDown = useCallback(
@@ -131,32 +141,56 @@ export const Compare = ({
 
   const handleTouchStart = useCallback(
     (e: React.TouchEvent) => {
-      if (!autoplay) {
-        handleStart(e.touches[0].clientX);
-      }
+      if (autoplay) return;
+      const touch = e.touches[0];
+      touchSessionRef.current = {
+        startX: touch.clientX,
+        startY: touch.clientY,
+        axis: null,
+        moved: false,
+      };
+      stopAutoplay();
+      setIsDragging(true);
     },
-    [handleStart, autoplay]
+    [autoplay, stopAutoplay]
   );
-
-  const handleTouchEnd = useCallback(() => {
-    if (!autoplay) {
-      handleEnd();
-    }
-  }, [handleEnd, autoplay]);
 
   const handleTouchMove = useCallback(
     (e: React.TouchEvent) => {
-      if (!autoplay) {
-        handleMove(e.touches[0].clientX);
+      if (autoplay) return;
+      const touch = e.touches[0];
+      const session = touchSessionRef.current;
+      const dx = touch.clientX - session.startX;
+      const dy = touch.clientY - session.startY;
+
+      if (session.axis === null && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
+        session.axis = Math.abs(dx) >= Math.abs(dy) ? "x" : "y";
+      }
+
+      if (session.axis === "x") {
+        session.moved = true;
+        updateSliderFromClientX(touch.clientX);
       }
     },
-    [handleMove, autoplay]
+    [autoplay, updateSliderFromClientX]
+  );
+
+  const handleTouchEnd = useCallback(
+    (e: React.TouchEvent) => {
+      if (autoplay) return;
+      const session = touchSessionRef.current;
+      if (!session.moved && session.axis === null && e.changedTouches[0]) {
+        updateSliderFromClientX(e.changedTouches[0].clientX);
+      }
+      setIsDragging(false);
+    },
+    [autoplay, updateSliderFromClientX]
   );
 
   return (
     <div
       ref={sliderRef}
-      className={cn("w-[400px] h-[400px] overflow-hidden", className)}
+      className={cn("w-[400px] h-[400px] overflow-hidden touch-pan-y select-none", className)}
       style={{
         position: "relative",
         cursor: slideMode === "drag" ? "grab" : "col-resize",
@@ -182,18 +216,18 @@ export const Compare = ({
         >
           <div className="w-36 h-full [mask-image:radial-gradient(100px_at_left,white,transparent)] absolute top-1/2 -translate-y-1/2 left-0 bg-gradient-to-r from-indigo-400 via-transparent to-transparent z-20 opacity-50" />
           <div className="w-10 h-1/2 [mask-image:radial-gradient(50px_at_left,white,transparent)] absolute top-1/2 -translate-y-1/2 left-0 bg-gradient-to-r from-cyan-400 via-transparent to-transparent z-10 opacity-100" />
-          <div className="w-10 h-3/4 top-1/2 -translate-y-1/2 absolute -right-10 [mask-image:radial-gradient(100px_at_left,white,transparent)]">
+          <div className="hidden md:block w-10 h-3/4 top-1/2 -translate-y-1/2 absolute -right-10 [mask-image:radial-gradient(100px_at_left,white,transparent)]">
             <MemoizedSparklesCore
               background="transparent"
               minSize={0.4}
               maxSize={1}
-              particleDensity={1200}
+              particleDensity={150}
               className="w-full h-full"
               particleColor="#FFFFFF"
             />
           </div>
           {showHandlebar && (
-            <div className="h-5 w-5 rounded-md top-1/2 -translate-y-1/2 bg-white z-30 -right-2.5 absolute flex items-center justify-center shadow-[0px_-1px_0px_0px_#FFFFFF40]">
+            <div className="h-7 w-7 sm:h-6 sm:w-6 rounded-full sm:rounded-md top-1/2 -translate-y-1/2 bg-white z-30 -right-3.5 sm:-right-3 absolute flex items-center justify-center shadow-md border border-black/10">
               <EllipsisVertical className="h-4 w-4 text-black" />
             </div>
           )}

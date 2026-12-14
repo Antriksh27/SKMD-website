@@ -94,14 +94,14 @@ export default function ServicesPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="py-20 lg:py-32">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <section className="py-12 sm:py-20 lg:py-32">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
             {categories.map((cat, idx) => (
               <Link 
                 key={idx} 
                 href={cat.href} 
-                className="group relative aspect-[3/4.2] overflow-hidden rounded-t-full flex flex-col justify-end p-8 lg:p-10 bg-foreground/5 shadow-2xl shadow-foreground/5 border border-accent/10"
+                className="group relative aspect-[4/4.5] sm:aspect-[3/4.2] overflow-hidden rounded-t-full flex flex-col justify-end p-6 sm:p-8 lg:p-10 bg-foreground/5 shadow-2xl shadow-foreground/5 border border-accent/10"
               >
                 {/* Background Image matching homepage */}
                 <Image
@@ -113,16 +113,16 @@ export default function ServicesPage() {
                 />
 
                 {/* Gradient Overlays for readable text & luxury aesthetic */}
-                <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/60 to-transparent z-10" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/75 lg:via-background/60 to-transparent z-10" />
                 <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-700 z-10" />
                 
-                <div className="relative z-20 space-y-5 translate-y-4 group-hover:translate-y-0 transition-transform duration-700 ease-[0.22, 1, 0.36, 1]">
+                <div className="relative z-20 space-y-3 sm:space-y-5 translate-y-0 lg:translate-y-4 lg:group-hover:translate-y-0 transition-transform duration-700 ease-[0.22, 1, 0.36, 1]">
                   <div className="w-10 h-[1px] bg-accent" />
-                  <h3 className="text-3xl lg:text-4xl font-light text-foreground">{cat.title}</h3>
-                  <p className="text-foreground/80 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 font-light">
+                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-light text-foreground">{cat.title}</h3>
+                  <p className="text-foreground/85 text-xs sm:text-sm leading-relaxed opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity duration-500 delay-100 font-light">
                     {cat.desc}
                   </p>
-                  <div className="pt-2 flex items-center gap-3 text-accent text-[11px] font-bold uppercase tracking-[0.25em]">
+                  <div className="pt-1 sm:pt-2 flex items-center gap-3 text-accent text-[11px] font-bold uppercase tracking-[0.25em]">
                     Explore Treatments <span className="text-lg leading-none mt-[-2px] group-hover:translate-x-2 transition-transform duration-500">→</span>
                   </div>
                 </div>
@@ -132,35 +132,35 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20 lg:py-32 bg-foreground text-background">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-7xl text-center space-y-16">
+      <section className="py-14 sm:py-20 lg:py-32 bg-foreground text-background">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 max-w-7xl text-center space-y-10 sm:space-y-16">
           <h2 className="text-3xl md:text-5xl font-light">The SK|MD Difference</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-            <div className="space-y-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-12">
+            <div className="space-y-3 sm:space-y-4">
               <h3 className="text-accent text-[11px] font-bold uppercase tracking-[0.2em]">In-Depth Diagnosis</h3>
-              <p className="text-background/60 font-light leading-relaxed">We evaluate what's driving the condition, not just what's visible.</p>
+              <p className="text-background/70 text-sm sm:text-base font-light leading-relaxed">We evaluate what's driving the condition, not just what's visible.</p>
             </div>
-            <div className="space-y-4 md:border-l md:border-background/10 md:pl-12">
+            <div className="space-y-3 sm:space-y-4 pt-6 md:pt-0 border-t border-background/10 md:border-t-0 md:border-l md:border-background/10 md:pl-12">
               <h3 className="text-accent text-[11px] font-bold uppercase tracking-[0.2em]">No Unnecessary Treatments</h3>
-              <p className="text-background/60 font-light leading-relaxed">Honest guidance. You'll never be recommended a treatment you don't need.</p>
+              <p className="text-background/70 text-sm sm:text-base font-light leading-relaxed">Honest guidance. You'll never be recommended a treatment you don't need.</p>
             </div>
-            <div className="space-y-4 md:border-l md:border-background/10 md:pl-12">
+            <div className="space-y-3 sm:space-y-4 pt-6 md:pt-0 border-t border-background/10 md:border-t-0 md:border-l md:border-background/10 md:pl-12">
               <h3 className="text-accent text-[11px] font-bold uppercase tracking-[0.2em]">Inside-Out Approach</h3>
-              <p className="text-background/60 font-light leading-relaxed">Stress, nutrition, and lifestyle are first-line considerations in every plan.</p>
+              <p className="text-background/70 text-sm sm:text-base font-light leading-relaxed">Stress, nutrition, and lifestyle are first-line considerations in every plan.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* FAQs Section */}
-      <section className="py-20 lg:py-32 bg-white relative border-t border-accent/10">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-4xl">
-          <h2 className="text-3xl font-light text-foreground mb-8">Frequently Asked Questions</h2>
-          <div className="space-y-6">
+      <section className="py-14 sm:py-20 lg:py-32 bg-white relative border-t border-accent/10">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 max-w-4xl">
+          <h2 className="text-2xl sm:text-3xl font-light text-foreground mb-6 sm:mb-8">Frequently Asked Questions</h2>
+          <div className="space-y-4 sm:space-y-6">
             {faqs.map((faq, idx) => (
-              <div key={idx} className="p-6 bg-pearl rounded-lg border border-accent/10">
-                <h3 className="text-xl font-medium text-foreground mb-3">{faq.question}</h3>
-                <p className="text-foreground/80 font-light leading-relaxed">{faq.answer}</p>
+              <div key={idx} className="p-5 sm:p-6 bg-pearl rounded-lg border border-accent/10">
+                <h3 className="text-lg sm:text-xl font-medium text-foreground mb-2.5 sm:mb-3">{faq.question}</h3>
+                <p className="text-foreground/80 text-sm sm:text-base font-light leading-relaxed">{faq.answer}</p>
               </div>
             ))}
           </div>

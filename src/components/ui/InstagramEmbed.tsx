@@ -118,13 +118,13 @@ export function InstagramEmbed({
     >
       {/* Header */}
       {title && (
-        <div className="px-5 py-3 border-b border-accent/10 bg-pearl/40 flex items-center justify-between">
-          <h4 className="text-sm font-medium text-foreground line-clamp-1">{title}</h4>
+        <div className="px-4 sm:px-5 py-3 border-b border-accent/10 bg-pearl/40 flex items-center justify-between gap-2">
+          <h4 className="text-xs sm:text-sm font-medium text-foreground line-clamp-1">{title}</h4>
           <button
             type="button"
             onClick={handleReplay}
             title="Reset and replay video on page"
-            className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-foreground/50 hover:text-accent p-1 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-foreground/50 hover:text-accent p-1.5 transition-colors cursor-pointer shrink-0"
           >
             <RotateCcw className={`w-3.5 h-3.5 ${isReloading ? 'animate-spin' : ''}`} />
             <span className="hidden sm:inline">Reset</span>
@@ -140,7 +140,7 @@ export function InstagramEmbed({
           src={embedUrl}
           className={`w-full border-0 transition-opacity duration-300 ${
             isReloading ? 'opacity-20' : 'opacity-100'
-          } ${isReel ? 'h-[520px] md:h-[580px]' : 'h-[460px] md:h-[500px]'}`}
+          } ${isReel ? 'h-[460px] sm:h-[520px] md:h-[580px]' : 'h-[400px] sm:h-[460px] md:h-[500px]'}`}
           title={title || 'Dr. Shrea Kapoor on Instagram'}
           allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
           allowFullScreen
@@ -227,18 +227,18 @@ export function InstagramVideoSection({
   );
 
   return (
-    <section className="py-16 lg:py-24 bg-pearl/30 border-t border-accent/10">
-      <div className="container mx-auto px-6 md:px-12 lg:px-20">
-        <div className="max-w-3xl mb-12">
+    <section className="py-14 sm:py-16 lg:py-24 bg-pearl/30 border-t border-accent/10">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+        <div className="max-w-3xl mb-8 sm:mb-12">
           <div className="flex items-center gap-2 mb-3">
             <span className="w-2 h-2 rounded-full bg-accent" />
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-accent">
               Expert Education
             </span>
           </div>
-          <h2 className="text-3xl md:text-4xl font-light text-foreground mb-3">{title}</h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-light text-foreground mb-3">{title}</h2>
           {subtitle && (
-            <p className="text-foreground/70 font-light leading-relaxed">{subtitle}</p>
+            <p className="text-foreground/70 text-sm sm:text-base font-light leading-relaxed">{subtitle}</p>
           )}
         </div>
 

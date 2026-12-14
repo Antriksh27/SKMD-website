@@ -43,7 +43,7 @@ export function Philosophy() {
     <section
       ref={sectionRef}
       id="philosophy"
-      className="py-16 lg:py-24 bg-offwhite text-foreground relative"
+      className="py-14 sm:py-16 lg:py-24 bg-offwhite text-foreground relative overflow-hidden"
     >
       {/* Dynamic Background Element */}
       <motion.div 
@@ -51,10 +51,10 @@ export function Philosophy() {
             scale: useTransform(springProgress, [0, 1], [0.8, 1.2]),
             opacity: useTransform(springProgress, [0, 0.5, 1], [0.03, 0.07, 0.03])
         }}
-        className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-accent rounded-full -z-0 pointer-events-none"
+        className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[450px] sm:h-[450px] lg:w-[600px] lg:h-[600px] border border-accent rounded-full -z-0 pointer-events-none"
       />
 
-      <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 relative z-10">
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
           
           {/* Left Column: Asymmetric Sticky Header */}
@@ -118,11 +118,11 @@ export function Philosophy() {
               {pillars.map(({ number, title, body }, i) => (
                 <motion.div
                   key={number}
-                  initial={{ opacity: 0, y: 50, filter: 'blur(10px)' }}
-                  whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                  viewport={{ once: false, margin: "-20% 0px -20% 0px" }}
-                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                  className={`group relative flex flex-col md:flex-row gap-4 md:gap-8 items-start py-6 md:py-10 border-t border-accent/5 transition-all duration-700 hover:bg-accent/[0.02] px-4 -mx-4 rounded-sm ${i === pillars.length - 1 ? 'border-b' : ''}`}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-40px" }}
+                  transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+                  className={`group relative flex flex-col md:flex-row gap-3 md:gap-8 items-start py-6 md:py-10 border-t border-accent/5 transition-all duration-700 hover:bg-accent/[0.02] px-2 sm:px-4 -mx-2 sm:-mx-4 rounded-sm ${i === pillars.length - 1 ? 'border-b' : ''}`}
                 >
                   {/* Numeral with hover effect */}
                   <div className="relative pt-1">
@@ -132,18 +132,19 @@ export function Philosophy() {
                     <motion.div 
                         initial={{ scaleX: 0 }}
                         whileInView={{ scaleX: 1 }}
-                        viewport={{ once: false }}
-                        transition={{ duration: 1, delay: 0.2 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.8, delay: 0.15 }}
                         className="absolute -bottom-1 left-0 h-[1px] bg-accent origin-left"
                     />
                   </div>
                   
                   {/* Content */}
-                  <div className="space-y-3 flex-1">
+                  <div className="space-y-2.5 sm:space-y-3 flex-1">
                     <motion.h3 
                       initial={{ opacity: 0, x: -10 }}
                       whileInView={{ opacity: 1, x: 0 }}
-                      transition={{ duration: 0.6, delay: 0.1 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: 0.1 }}
                       className="font-sans uppercase tracking-[0.1em] text-lg md:text-xl text-foreground font-light group-hover:text-accent transition-colors duration-500"
                     >
                       {title}
@@ -151,8 +152,9 @@ export function Philosophy() {
                     <motion.p 
                       initial={{ opacity: 0 }}
                       whileInView={{ opacity: 1 }}
-                      transition={{ duration: 0.6, delay: 0.2 }}
-                      className="font-sans text-xs md:text-sm text-foreground/60 leading-relaxed font-light max-w-xl"
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: 0.15 }}
+                      className="font-sans text-xs md:text-sm text-foreground/65 leading-relaxed font-light max-w-xl"
                     >
                       {body}
                     </motion.p>
@@ -168,18 +170,18 @@ export function Philosophy() {
 
             {/* Mobile Quote */}
             <motion.div 
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 1 }}
-              className="mt-16 pt-10 border-t border-accent/10 lg:hidden px-4"
+              transition={{ duration: 0.8 }}
+              className="mt-10 pt-8 border-t border-accent/10 lg:hidden px-2"
             >
-              <blockquote className="relative">
-                <span className="absolute -top-6 -left-4 font-serif text-7xl text-accent/10">"</span>
-                <p className="font-serif text-2xl text-foreground font-light italic leading-snug relative z-10">
+              <blockquote className="relative pl-3">
+                <span className="absolute -top-5 left-0 font-serif text-6xl text-accent/10">&ldquo;</span>
+                <p className="font-serif text-xl sm:text-2xl text-foreground font-light italic leading-snug relative z-10">
                   The skin speaks the language the mind cannot always articulate. We listen to both.
                 </p>
-                <footer className="mt-6 flex items-center gap-4">
+                <footer className="mt-5 flex items-center gap-4">
                   <div className="w-4 h-[1px] bg-accent/40" />
                   <span className="font-sans text-[10px] uppercase tracking-[0.3em] text-foreground/40 font-bold">
                     Dr. Shrea Kapoor

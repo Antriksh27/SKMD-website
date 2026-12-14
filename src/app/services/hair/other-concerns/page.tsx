@@ -76,8 +76,8 @@ export default function HairOtherConcernsPage() {
 
             <div className="space-y-6">
               {/* Alopecia Areata */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Alopecia Areata (Patchy Hair Loss)
                 </h3>
@@ -87,8 +87,8 @@ export default function HairOtherConcernsPage() {
               </div>
 
               {/* Scalp Psoriasis & Seborrheic Dermatitis */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Scalp Psoriasis &amp; Stubborn Inflammation
                 </h3>
@@ -98,8 +98,8 @@ export default function HairOtherConcernsPage() {
               </div>
 
               {/* Scalp Folliculitis */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Scalp Folliculitis &amp; Tender Bumps
                 </h3>
@@ -109,8 +109,8 @@ export default function HairOtherConcernsPage() {
               </div>
 
               {/* Traction Alopecia */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Traction Alopecia &amp; Hairline Recession
                 </h3>
@@ -120,8 +120,8 @@ export default function HairOtherConcernsPage() {
               </div>
 
               {/* Beard & Eyebrow Thinning */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Beard, Eyebrow &amp; Localized Hair Thinning
                 </h3>

@@ -72,15 +72,11 @@ export function Stats() {
       ref={sectionRef}
       className="py-12 lg:py-20 bg-[#FDF9F6] relative z-10 overflow-hidden"
     >
-      {/* Fixed Background Image */}
+      {/* Background Image (scroll on mobile/iOS to avoid fixed-attachment zoom bug, fixed on desktop) */}
       <div 
-        className="absolute inset-0 z-0 opacity-40"
+        className="absolute inset-0 z-0 opacity-40 bg-cover bg-center bg-no-repeat bg-scroll lg:bg-fixed"
         style={{ 
           backgroundImage: 'url("/Image May 10, 2026, 12_52_54 PM.png")',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundAttachment: 'fixed',
-          backgroundRepeat: 'no-repeat'
         }}
       />
 
@@ -92,24 +88,24 @@ export function Stats() {
          <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-accent rounded-full blur-[120px]" />
       </div>
       
-      <div className="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-16 md:gap-12">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 relative z-10">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10 sm:gap-10 lg:gap-12">
           {stats.map(({ value, suffix, label, desc }, i) => (
             <motion.div 
               key={label} 
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 1.2, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 1.0, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
               className="flex flex-col items-center text-center group"
             >
-              <h1 className="text-foreground">
+              <div className="text-3xl md:text-5xl lg:text-6xl leading-[1.1] font-heading text-foreground">
                 <AnimatedNumber target={value} suffix={suffix} />
-              </h1>
-              <h4 className="text-accent mb-4 font-bold">
+              </div>
+              <h4 className="text-accent mt-2 mb-2 sm:mb-4 font-bold">
                 {label}
               </h4>
-              <p className="text-foreground/70 text-body max-w-[200px]">
+              <p className="text-foreground/75 text-body max-w-[180px] sm:max-w-[200px]">
                 {desc}
               </p>
             </motion.div>

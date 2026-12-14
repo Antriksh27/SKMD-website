@@ -6,16 +6,16 @@ import Image from 'next/image';
 const About = () => {
   return (
     <section id="about" className="py-12 lg:py-16 bg-offwhite overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12 lg:px-20 relative">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 relative">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
           
           {/* Left Column: Image */}
           <motion.div 
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 relative aspect-[4/5] w-full max-w-md mx-auto lg:max-w-none min-h-[460px] lg:min-h-[560px]"
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-5 relative aspect-[4/5] w-full max-w-[340px] sm:max-w-md mx-auto lg:max-w-none min-h-[360px] sm:min-h-[460px] lg:min-h-[560px]"
           >
             <div className="relative w-full h-full overflow-hidden rounded-2xl shadow-2xl shadow-foreground/10 border border-accent/5">
               <motion.div

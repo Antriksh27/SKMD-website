@@ -77,15 +77,15 @@ export default function OtherConcernsPage() {
 
             <div className="space-y-6">
               {/* Corns */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Corns
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Corns are localized, hardened areas of hyperkeratotic skin that typically develop on the tops, sides, or plantar surfaces of the feet due to continuous friction, uneven weight distribution, or tight footwear. Unlike general calluses, a corn features a distinct, cone-shaped central core that presses inward into deeper dermis and nerve endings, often causing sharp, focal pain during walking. At SK|MD, we perform gentle, sterile clinical enucleation to safely core out the painful center without damaging healthy surrounding tissue, alongside targeted keratolytic therapies and personalized biomechanical advice to prevent recurrence.
                 </p>
-                <div className="pt-2 max-w-sm">
+                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
                   <InstagramEmbed
                     url="https://www.instagram.com/reel/C4yHuLSxUD0/"
                     title="Why Corns Form & Footwear Advice"
@@ -95,8 +95,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Warts */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Warts
                 </h3>
@@ -106,15 +106,15 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Skin Tags */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Skin Tags &amp; Warts Removal
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Skin tags (acrochordons) are soft, benign flesh-colored or slightly pigmented outgrowths that project from surrounding skin on a narrow stalk. Commonly located in high-friction skin folds such as the neck, underarms, beneath the breasts, and eyelids, they are harmless but frequently catch on clothing or jewelry, resulting in painful snagging, inflammation, or cosmetic frustration. Using precision micro-radiofrequency ablation under localized numbing cream, we gently vaporize skin tags in seconds without bleeding, stitches, or noticeable scarring.
                 </p>
-                <div className="pt-2 max-w-sm">
+                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
                   <InstagramEmbed
                     url="https://www.instagram.com/p/Cu2DYFtJTPP/"
                     title="Skin Tags & Warts Removal"
@@ -124,15 +124,15 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Keratosis Pilaris (Strawberry Skin) */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Keratosis Pilaris (&apos;Strawberry Skin&apos;)
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Keratosis Pilaris (KP), commonly referred to as &apos;strawberry skin&apos; or chicken skin, is a harmless follicular condition where excess keratin accumulates within hair follicles, forming tiny, rough, sandpapery bumps predominantly on the upper arms, thighs, and buttocks. Scrubbing with harsh physical loofahs causes micro-tears, hyperpigmentation, and worsens roughness. At SK|MD, we design gentle keratolytic regimens (combining AHA/BHA lotions and concentrated urea humectants) paired with in-clinic chemical peeling and laser hair reduction to smooth follicles and keep skin clear.
                 </p>
-                <div className="pt-2 max-w-sm">
+                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
                   <InstagramEmbed
                     url="https://www.instagram.com/reel/CtZVMqgofqU/"
                     title="Strawberry Skin (Keratosis Pilaris) Product Guide"
@@ -142,15 +142,15 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Genital & Intimate Skin Pigmentation */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Genital &amp; Intimate Skin Pigmentation
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Hyperpigmentation in the genital, groin, and inner thigh area is a natural physiological occurrence influenced by hormonal variations, friction from movement and clothing, and genetically higher baseline melanocyte density in flexural folds. Commercial bleaching creams often contain harsh steroids or bleaches that cause chemical burns and rebound darkening. At SK|MD, Dr. Shrea Kapoor provides safe, evidence-based dermatological management using non-irritating tyrosinase inhibitors, barrier protection, and gentle in-clinic peels suited for delicate intimate skin.
                 </p>
-                <div className="pt-2 max-w-sm">
+                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
                   <InstagramEmbed
                     url="https://www.instagram.com/reel/CsByRVII7Za/"
                     title="FAQ About Genital Skin & Pigmentation"
@@ -160,8 +160,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Milia */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Milia
                 </h3>
@@ -171,8 +171,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Sun spots, freckles */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Sun Spots &amp; Freckles
                 </h3>
@@ -182,15 +182,15 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Mole */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Moles
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Moles (melanocytic nevi) are common skin lesions formed by clusters of pigment-producing cells that can range from flat brown spots to raised, flesh-toned, or pigmented nodules. Prior to any aesthetic intervention, Dr. Shrea Kapoor conducts a thorough clinical and dermatoscopic evaluation to confirm that the lesion is entirely benign according to standard ABCDE diagnostic criteria. For benign moles that catch on clothing, shave irregularly, or cause cosmetic concern, we provide minimally invasive radiofrequency excision or precision shave removal designed to deliver superior aesthetic healing with minimal scar visibility.
                 </p>
-                <div className="pt-2 max-w-sm">
+                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
                   <InstagramEmbed
                     url="https://www.instagram.com/reel/DeT_c7Nuo17/"
                     title="Moles: Clinical Evaluation & Removal"
@@ -200,8 +200,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Keloid */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Keloids
                 </h3>
@@ -211,8 +211,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Molluscum */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Molluscum Contagiosum
                 </h3>
@@ -222,8 +222,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* PCOS */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   PCOS Skin &amp; Hormonal Concerns
                 </h3>
@@ -233,8 +233,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Menopause Dry Skin & Brittle Hair */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Menopause: Dry Skin &amp; Brittle Hair
                 </h3>
@@ -244,8 +244,8 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Cracked Feet */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Cracked Heels &amp; Feet
                 </h3>
@@ -255,15 +255,15 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Ingrown Toenails */}
-              <div className="p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
-                <h3 className="text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Ingrown Toenails
                 </h3>
                 <p className="text-foreground/80 font-light leading-relaxed">
                   An ingrown toenail (onychocryptosis) develops when the sharp edge of the nail plate grows into the surrounding skin fold, causing localized throbbing pain, swelling, redness, and recurrent secondary infection or granulation tissue. Often triggered by tight footwear, curved nail anatomy, or rounded nail trimming, chronic cases require more than temporary soaking. At SK|MD, we provide gentle, sterile minor procedures under local anesthesia (including partial nail border correction and targeted matricectomy) alongside infection care and nail-trimming guidance to prevent painful recurrences.
                 </p>
-                <div className="pt-2 max-w-sm">
+                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
                   <InstagramEmbed
                     url="https://www.instagram.com/p/C14r7vyoTea/"
                     title="Ingrown Toenails: Causes & Clinical Care"

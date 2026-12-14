@@ -60,13 +60,13 @@ const results = [
 
 export function CompareDemo() {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl mx-auto items-stretch">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 w-full max-w-6xl mx-auto items-stretch">
       {results.map((result) => (
         <div
           key={result.caseNumber}
-          className="flex flex-col w-full bg-white/70 border border-accent/15 rounded-[2rem] p-3.5 shadow-sm hover:shadow-md transition-shadow duration-500"
+          className="flex flex-col w-full bg-white/70 border border-accent/15 rounded-3xl sm:rounded-[2rem] p-2.5 sm:p-3.5 shadow-sm hover:shadow-md transition-shadow duration-500"
         >
-          <div className="p-2 rounded-[1.5rem] bg-accent w-full shadow-inner">
+          <div className="p-1.5 sm:p-2 rounded-[1.25rem] sm:rounded-[1.5rem] bg-accent w-full shadow-inner">
             <Compare
               firstImage={result.firstImage}
               secondImage={result.secondImage}
@@ -80,7 +80,7 @@ export function CompareDemo() {
             />
           </div>
 
-          <div className="px-2 pt-4 pb-2 flex flex-col gap-2 text-left">
+          <div className="px-2 pt-3.5 sm:pt-4 pb-2 flex flex-col gap-1.5 sm:gap-2 text-left">
             <div className="flex items-center justify-between text-[10px] font-heading tracking-[0.2em] uppercase text-accent">
               <span>Case {result.caseNumber}</span>
               <span className="text-foreground/50">{result.category}</span>

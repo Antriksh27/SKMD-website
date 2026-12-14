@@ -152,25 +152,25 @@ export default function MindSkinServicesPage() {
       />
 
       {/* 2. WHERE MIND AND SKIN CONNECT - EDITORIAL NARRATIVE */}
-      <section className="py-16 lg:py-24 bg-white relative border-b border-accent/10">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
+      <section className="py-12 sm:py-16 lg:py-24 bg-white relative border-b border-accent/10">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
           <div className="max-w-4xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-accent/10 text-accent text-xs uppercase tracking-[0.2em] font-semibold mb-6">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-accent/10 text-accent text-xs uppercase tracking-[0.2em] font-semibold mb-5 sm:mb-6">
               Holistic Dermatology
             </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light text-foreground mb-8 tracking-tight leading-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-foreground mb-6 sm:mb-8 tracking-tight leading-tight">
               Your skin reflects more than what is visible on the surface.
             </h2>
             
-            <div className="space-y-6 text-foreground/85 font-light text-base md:text-lg leading-relaxed">
+            <div className="space-y-5 sm:space-y-6 text-foreground/85 font-light text-base md:text-lg leading-relaxed">
               <p>
                 For many people, factors such as <strong className="font-normal text-foreground">stress, sleep, emotions, hormonal changes and lifestyle</strong> can influence the way certain skin conditions behave. Likewise, living with a chronic skin condition can have a significant impact on confidence, relationships and emotional wellbeing.
               </p>
               <p>
                 At SKMD Clinic, we recognise that healthy skin is often about more than treating the surface. Alongside medical dermatology, we take time to understand the broader picture, because every person's story is different.
               </p>
-              <div className="p-6 md:p-8 bg-pearl/60 border-l-4 border-accent rounded-r-2xl my-6">
-                <p className="text-lg md:text-xl text-foreground font-light italic">
+              <div className="p-5 sm:p-6 md:p-8 bg-pearl/60 border-l-4 border-accent rounded-r-2xl my-5 sm:my-6">
+                <p className="text-base sm:text-lg md:text-xl text-foreground font-light italic">
                   &ldquo;Whether stress is contributing to your skin, or your skin condition is affecting your quality of life, our approach is to care for both.&rdquo;
                 </p>
                 <span className="block mt-2 text-xs uppercase tracking-widest text-accent font-semibold">
@@ -183,21 +183,21 @@ export default function MindSkinServicesPage() {
       </section>
 
       {/* 3. OUR INTEGRATIVE APPROACH - INTERACTIVE CYCLE DIAGRAM */}
-      <section className="py-20 lg:py-28 bg-white relative overflow-hidden">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
+      <section className="py-14 sm:py-20 lg:py-28 bg-white relative overflow-hidden">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
           <MindSkinAxisDiagram />
         </div>
       </section>
 
       {/* 4. CONDITIONS WHERE THE MIND-SKIN CONNECTION CAN PLAY A ROLE */}
-      <section className="py-20 lg:py-32 bg-pearl relative overflow-hidden border-t border-accent/10">
+      <section className="py-14 sm:py-20 lg:py-32 bg-pearl relative overflow-hidden border-t border-accent/10">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '40px 40px' }} />
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
             <span className="text-accent uppercase tracking-[0.25em] text-xs font-semibold block mb-3">
               Clinical Conditions
             </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light text-foreground uppercase tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-foreground uppercase tracking-tight">
               Conditions where the Mind–Skin Connection can play a role
             </h2>
             <p className="text-foreground/70 mt-4 font-light text-sm md:text-base leading-relaxed">
@@ -210,7 +210,7 @@ export default function MindSkinServicesPage() {
               <Link 
                 key={idx} 
                 href={item.href} 
-                className="group p-8 bg-white border border-accent/15 rounded-tr-[40px] rounded-bl-[40px] rounded-tl-xl rounded-br-xl shadow-lg shadow-foreground/[0.02] hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/5 transition-all duration-500 flex flex-col justify-between h-full"
+                className="group p-6 sm:p-8 bg-white border border-accent/15 rounded-tr-[32px] rounded-bl-[32px] sm:rounded-tr-[40px] sm:rounded-bl-[40px] rounded-tl-xl rounded-br-xl shadow-lg shadow-foreground/[0.02] hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/5 transition-all duration-500 flex flex-col justify-between h-full"
               >
                 <div>
                   {item.badge && (
@@ -227,7 +227,7 @@ export default function MindSkinServicesPage() {
                     {item.desc}
                   </p>
                 </div>
-                <div className="flex items-center gap-2 text-accent opacity-70 group-hover:opacity-100 transition-all duration-300 text-xs tracking-widest uppercase font-semibold">
+                <div className="flex items-center gap-2 text-accent opacity-100 lg:opacity-70 lg:group-hover:opacity-100 transition-all duration-300 text-xs tracking-widest uppercase font-semibold">
                   <span>Explore Condition</span>
                   <span className="text-base leading-none group-hover:translate-x-1 transition-transform">→</span>
                 </div>
@@ -238,15 +238,15 @@ export default function MindSkinServicesPage() {
       </section>
 
       {/* 5. ARE YOU NOTICING - PATIENT EXPERIENCES */}
-      <section className="py-20 lg:py-32 bg-white relative overflow-hidden">
+      <section className="py-14 sm:py-20 lg:py-32 bg-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.02] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '30px 30px' }} />
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="bg-pearl/60 p-8 sm:p-12 lg:p-16 rounded-tl-[80px] rounded-br-[80px] rounded-tr-xl rounded-bl-xl shadow-xl shadow-foreground/[0.02] border border-accent/15">
-              <h2 className="text-3xl lg:text-4xl font-light mb-8 uppercase tracking-wide">Are you noticing…</h2>
-              <ul className="space-y-6">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 items-center">
+            <div className="bg-pearl/60 p-6 sm:p-10 lg:p-16 rounded-tl-[40px] rounded-br-[40px] sm:rounded-tl-[80px] sm:rounded-br-[80px] rounded-tr-xl rounded-bl-xl shadow-xl shadow-foreground/[0.02] border border-accent/15">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light mb-6 sm:mb-8 uppercase tracking-wide">Are you noticing…</h2>
+              <ul className="space-y-5 sm:space-y-6">
                 {noticingList.map((symptom, idx) => (
-                  <li key={idx} className="flex gap-4 items-start">
+                  <li key={idx} className="flex gap-3.5 sm:gap-4 items-start">
                     <div className="w-2 h-2 rounded-full bg-accent mt-2 shrink-0 shadow-[0_0_8px_rgba(143,169,133,0.5)]" />
                     <span className="text-foreground/85 font-light text-base sm:text-lg leading-relaxed">{symptom}</span>
                   </li>
@@ -254,26 +254,26 @@ export default function MindSkinServicesPage() {
               </ul>
             </div>
             
-            <div className="space-y-8 text-foreground/80 font-light text-base sm:text-lg leading-relaxed lg:pl-8">
+            <div className="space-y-6 sm:space-y-8 text-foreground/80 font-light text-base sm:text-lg leading-relaxed lg:pl-8">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 text-accent text-xs uppercase tracking-widest font-semibold">
                 Biological Underpinnings
               </div>
               <h3 className="text-2xl sm:text-3xl font-light text-foreground">The Mind–Skin Biological Bridge</h3>
               <ul className="space-y-4">
-                <li className="flex items-center gap-3">
-                  <span className="text-accent text-lg">✦</span> 
+                <li className="flex items-start gap-3">
+                  <span className="text-accent text-lg mt-0.5 shrink-0">✦</span> 
                   <span><strong>Stress drives systemic inflammation</strong> via cortisol & neuropeptides</span>
                 </li>
-                <li className="flex items-center gap-3">
-                  <span className="text-accent text-lg">✦</span> 
+                <li className="flex items-start gap-3">
+                  <span className="text-accent text-lg mt-0.5 shrink-0">✦</span> 
                   <span><strong>Hormones shape immune response</strong> and follicular sebaceous activity</span>
                 </li>
-                <li className="flex items-center gap-3">
-                  <span className="text-accent text-lg">✦</span> 
+                <li className="flex items-start gap-3">
+                  <span className="text-accent text-lg mt-0.5 shrink-0">✦</span> 
                   <span><strong>Sleep restores barrier function</strong>, cellular repair, and skin microbiome balance</span>
                 </li>
               </ul>
-              <p className="mt-8 pt-8 border-t border-accent/10">
+              <p className="mt-6 sm:mt-8 pt-6 sm:pt-8 border-t border-accent/10">
                 At SKMD Clinic, patient care is practiced with an intimate understanding of this Mind–Skin Axis. Every consultation considers inflammatory status, lifestyle patterns, stress exposure, hormonal context, and behavioural triggers.
               </p>
             </div>
@@ -282,13 +282,13 @@ export default function MindSkinServicesPage() {
       </section>
 
       {/* 6. SK|MD APPROACH + 8-WEEK PROGRAMME INTRO */}
-      <section className="py-20 lg:py-32 bg-pearl relative overflow-hidden border-t border-accent/10">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-            <div className="space-y-10">
+      <section className="py-14 sm:py-20 lg:py-32 bg-pearl relative overflow-hidden border-t border-accent/10">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 items-start">
+            <div className="space-y-8 sm:space-y-10">
               <div className="space-y-4">
                 <span className="text-accent uppercase tracking-widest text-xs font-semibold block">Care Philosophy</span>
-                <h2 className="text-3xl lg:text-4xl font-light uppercase tracking-wide">The SK|MD Approach</h2>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light uppercase tracking-wide">The SK|MD Approach</h2>
                 <p className="text-foreground/80 font-light text-base sm:text-lg leading-relaxed">
                   Psychodermatology is not an add-on service at SKMD. It is the foundational framework through which we practice. Because resilient, radiant skin begins with systemic balance.
                 </p>
@@ -296,30 +296,30 @@ export default function MindSkinServicesPage() {
               
               <ul className="space-y-5">
                 {approachList.map((point, idx) => (
-                  <li key={idx} className="flex gap-4 items-start">
-                    <span className="text-accent text-lg mt-0.5">✦</span>
-                    <span className="text-foreground/90 font-light text-base leading-relaxed">{point}</span>
+                  <li key={idx} className="flex gap-3.5 sm:gap-4 items-start">
+                    <span className="text-accent text-lg mt-0.5 shrink-0">✦</span>
+                    <span className="text-foreground/90 font-light text-sm sm:text-base leading-relaxed">{point}</span>
                   </li>
                 ))}
               </ul>
             </div>
             
-            <div className="p-8 sm:p-10 lg:p-12 bg-white border border-accent/20 rounded-tl-[80px] rounded-br-[80px] rounded-tr-xl rounded-bl-xl shadow-2xl">
+            <div className="p-6 sm:p-10 lg:p-12 bg-white border border-accent/20 rounded-tl-[40px] rounded-br-[40px] sm:rounded-tl-[80px] sm:rounded-br-[80px] rounded-tr-xl rounded-bl-xl shadow-2xl">
                <span className="text-accent uppercase tracking-widest text-xs font-bold mb-3 block">Specialised Intervention</span>
                <h3 className="text-2xl sm:text-3xl font-light mb-4 tracking-tight">The SK|MD Mind–Skin Programme</h3>
                <p className="text-foreground/80 font-light text-sm sm:text-base mb-6 leading-relaxed">
                  A structured 8-week dermatology-led intervention for chronic, inflammatory and stress-exacerbated skin conditions.
                </p>
                <ul className="space-y-2.5 text-foreground/80 font-light text-sm mb-8">
-                 <li className="flex items-center gap-2">• Medical dermatology & barrier restoration</li>
-                 <li className="flex items-center gap-2">• Nervous system down-regulation</li>
-                 <li className="flex items-center gap-2">• Hormonal and inflammatory assessment</li>
-                 <li className="flex items-center gap-2">• Regenerative therapies & lifestyle restructuring</li>
+                 <li className="flex items-start gap-2"><span className="shrink-0">•</span> <span>Medical dermatology & barrier restoration</span></li>
+                 <li className="flex items-start gap-2"><span className="shrink-0">•</span> <span>Nervous system down-regulation</span></li>
+                 <li className="flex items-start gap-2"><span className="shrink-0">•</span> <span>Hormonal and inflammatory assessment</span></li>
+                 <li className="flex items-start gap-2"><span className="shrink-0">•</span> <span>Regenerative therapies & lifestyle restructuring</span></li>
                </ul>
                
-               <p className="text-xs text-foreground/50 uppercase tracking-widest mb-8">* Participation is subject to clinical evaluation</p>
+               <p className="text-xs text-foreground/50 uppercase tracking-widest mb-6 sm:mb-8">* Participation is subject to clinical evaluation</p>
                
-               <div className="flex flex-col sm:flex-row gap-4">
+               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                  <Link href="/services/mind-skin/programme" className="inline-block px-8 py-3.5 bg-foreground text-background text-center text-xs font-bold tracking-widest uppercase hover:bg-accent hover:text-white transition-colors duration-300 rounded-full">
                    View Programme
                  </Link>
@@ -338,12 +338,12 @@ export default function MindSkinServicesPage() {
       </section>
 
       {/* 7. SEO CONTENT & FAQS */}
-      <section className="py-20 lg:py-32 bg-white relative border-t border-accent/10">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-4xl">
-          <div className="space-y-12">
+      <section className="py-14 sm:py-20 lg:py-32 bg-white relative border-t border-accent/10">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 max-w-4xl">
+          <div className="space-y-10 sm:space-y-12">
             {/* Detailed SEO Content */}
             <div>
-              <h2 className="text-2xl sm:text-3xl font-light text-foreground mb-6 uppercase tracking-wide">
+              <h2 className="text-2xl sm:text-3xl font-light text-foreground mb-5 sm:mb-6 uppercase tracking-wide">
                 Pioneering Psychodermatology & Mind-Skin Healing in Mumbai
               </h2>
               <div className="space-y-5 text-foreground/80 font-light leading-relaxed text-sm sm:text-base">
@@ -358,36 +358,36 @@ export default function MindSkinServicesPage() {
 
             {/* FAQs */}
             <div>
-              <h2 className="text-2xl sm:text-3xl font-light text-foreground mb-8 uppercase tracking-wide">
+              <h2 className="text-2xl sm:text-3xl font-light text-foreground mb-6 sm:mb-8 uppercase tracking-wide">
                 Frequently Asked Questions
               </h2>
-              <div className="space-y-5">
-                <div className="p-6 bg-pearl/60 rounded-xl border border-accent/10">
-                  <h3 className="text-lg font-medium text-foreground mb-2">What is psychodermatology and how does it work?</h3>
+              <div className="space-y-4 sm:space-y-5">
+                <div className="p-5 sm:p-6 bg-pearl/60 rounded-xl border border-accent/10">
+                  <h3 className="text-base sm:text-lg font-medium text-foreground mb-2">What is psychodermatology and how does it work?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed text-sm">
                     Psychodermatology is a subspecialty addressing the bidirectional relationship between the brain and the skin. Because both organs develop from the same embryonic tissue (the ectoderm), psychological stress releases cortisol and neuro-inflammatory chemicals that directly exacerbate skin disorders like eczema, acne, psoriasis, and hives.
                   </p>
                 </div>
-                <div className="p-6 bg-pearl/60 rounded-xl border border-accent/10">
-                  <h3 className="text-lg font-medium text-foreground mb-2">Who should visit a psychodermatologist in Mumbai?</h3>
+                <div className="p-5 sm:p-6 bg-pearl/60 rounded-xl border border-accent/10">
+                  <h3 className="text-base sm:text-lg font-medium text-foreground mb-2">Who should visit a psychodermatologist in Mumbai?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed text-sm">
                     Patients with chronic, stubborn skin conditions that flare during stressful periods, individuals experiencing social anxiety or depression due to visible skin changes, and those dealing with compulsive skin-picking or hair-pulling disorders benefit significantly from psychodermatology.
                   </p>
                 </div>
-                <div className="p-6 bg-pearl/60 rounded-xl border border-accent/10">
-                  <h3 className="text-lg font-medium text-foreground mb-2">Does psychodermatology replace standard medical dermatology?</h3>
+                <div className="p-5 sm:p-6 bg-pearl/60 rounded-xl border border-accent/10">
+                  <h3 className="text-base sm:text-lg font-medium text-foreground mb-2">Does psychodermatology replace standard medical dermatology?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed text-sm">
                     No. Psychodermatology works in synergy with medical dermatology. We prescribe evidence-based topical and oral medications to resolve physical skin lesions while simultaneously using stress-regulation strategies to prevent recurring flare-ups.
                   </p>
                 </div>
-                <div className="p-6 bg-pearl/60 rounded-xl border border-accent/10">
-                  <h3 className="text-lg font-medium text-foreground mb-2">What methods are used to calm stress-induced skin flares?</h3>
+                <div className="p-5 sm:p-6 bg-pearl/60 rounded-xl border border-accent/10">
+                  <h3 className="text-base sm:text-lg font-medium text-foreground mb-2">What methods are used to calm stress-induced skin flares?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed text-sm">
                     We combine clinical anti-inflammatory prescriptions with autonomic nervous system regulation, mindfulness-based habit reversal, sleep hygiene optimization, and cognitive reframing techniques designed to lower systemic stress hormones.
                   </p>
                 </div>
-                <div className="p-6 bg-pearl/60 rounded-xl border border-accent/10">
-                  <h3 className="text-lg font-medium text-foreground mb-2">What qualifications does Dr. Shrea Kapoor have in psychodermatology?</h3>
+                <div className="p-5 sm:p-6 bg-pearl/60 rounded-xl border border-accent/10">
+                  <h3 className="text-base sm:text-lg font-medium text-foreground mb-2">What qualifications does Dr. Shrea Kapoor have in psychodermatology?</h3>
                   <p className="text-foreground/80 font-light leading-relaxed text-sm">
                     Dr. Shrea Kapoor is a board-certified MD Dermatologist who received specialized advanced training in Psychodermatology from Harvard Medical School affiliates, making her one of the few practitioners in India pioneering this field.
                   </p>

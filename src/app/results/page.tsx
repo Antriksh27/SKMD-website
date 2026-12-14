@@ -135,13 +135,13 @@ export default function ResultsPage() {
         breadcrumbs={breadcrumbs}
       />
 
-      <section className="py-12 lg:py-20">
-        <div className="container mx-auto px-6 md:px-12 lg:px-20">
+      <section className="py-10 sm:py-12 lg:py-20">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
           {/* Category Tabs */}
           <div
             role="tablist"
             aria-label="Clinical results categories"
-            className="flex flex-wrap justify-center gap-4 mb-16"
+            className="flex flex-wrap justify-center gap-2.5 sm:gap-4 mb-10 sm:mb-16"
           >
             {tabs.map((cat) => {
               const count =
@@ -155,7 +155,7 @@ export default function ResultsPage() {
                   role="tab"
                   aria-selected={filter === cat}
                   onClick={() => setFilter(cat)}
-                  className={`px-8 py-3 rounded-full font-heading text-[11px] uppercase tracking-[0.2em] transition-all duration-300 ${
+                  className={`px-5 sm:px-8 py-2.5 sm:py-3 rounded-full font-heading text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.2em] transition-all duration-300 ${
                     filter === cat
                       ? 'bg-accent text-background shadow-lg shadow-accent/20'
                       : 'bg-white text-foreground/60 border border-accent/15 hover:border-accent/40'
@@ -170,7 +170,7 @@ export default function ResultsPage() {
           {/* Aligned Slider Grid */}
           <motion.div
             layout
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl mx-auto items-stretch"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 w-full max-w-6xl mx-auto items-stretch"
           >
             <AnimatePresence mode="popLayout">
               {filteredResults.map((result) => (
@@ -181,9 +181,9 @@ export default function ResultsPage() {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.35 }}
-                  className="flex flex-col w-full bg-white/70 border border-accent/15 rounded-[2rem] p-3.5 shadow-sm hover:shadow-md transition-shadow duration-500"
+                  className="flex flex-col w-full bg-white/70 border border-accent/15 rounded-3xl sm:rounded-[2rem] p-2.5 sm:p-3.5 shadow-sm hover:shadow-md transition-shadow duration-500"
                 >
-                  <div className="p-2 rounded-[1.5rem] bg-accent w-full shadow-inner">
+                  <div className="p-1.5 sm:p-2 rounded-[1.25rem] sm:rounded-[1.5rem] bg-accent w-full shadow-inner">
                     <Compare
                       firstImage={result.beforeImage}
                       secondImage={result.afterImage}
@@ -197,7 +197,7 @@ export default function ResultsPage() {
                     />
                   </div>
 
-                  <div className="px-2 pt-4 pb-2 flex flex-col gap-2 text-left">
+                  <div className="px-2 pt-3.5 sm:pt-4 pb-2 flex flex-col gap-1.5 sm:gap-2 text-left">
                     <div className="flex items-center justify-between text-[10px] font-heading tracking-[0.2em] uppercase text-accent">
                       <span>Case {result.id}</span>
                       <span className="text-foreground/50">{result.category}</span>
@@ -213,9 +213,9 @@ export default function ResultsPage() {
           </motion.div>
 
           {/* Disclaimer */}
-          <div className="mt-24 p-8 bg-foreground/5 rounded-sm border border-accent/10 text-center max-w-6xl mx-auto">
+          <div className="mt-12 sm:mt-24 p-5 sm:p-8 bg-foreground/5 rounded-sm border border-accent/10 text-center max-w-6xl mx-auto">
             <p className="text-foreground/60 text-xs tracking-wide leading-relaxed font-sans max-w-2xl mx-auto">
-              Disclaimer: Individual results may vary. All images are of real SK|MD patients and are shared with consent.
+              Disclaimer: Individual results may vary. All images are of real SK|MD patients and are shared with consent. The photographs have not been digitally altered in any way that misrepresents the clinical outcome.
             </p>
           </div>
         </div>

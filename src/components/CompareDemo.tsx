@@ -5,11 +5,9 @@ const results = [
   {
     caseNumber: "01",
     category: "Skin",
-    title: "Acne & Scar Correction",
-    firstImage: "/Results/Before Treatment Portrait.png",
-    secondImage: "/Results/After Treatment Portrait.png",
-    firstImageStyle: { transform: "translate(-1.2%, -2.2%) scale(1.15)" },
-    secondImageStyle: { transform: "translate(1.7%, -1.6%) scale(1.115)" },
+    title: "Undereye Pigmentation",
+    firstImage: "/Results/Undereye Before.png",
+    secondImage: "/Results/Undereye After.png",
   },
   {
     caseNumber: "02",
@@ -23,38 +21,30 @@ const results = [
   {
     caseNumber: "03",
     category: "Skin",
-    title: "Acne & Mark Clearance",
-    firstImage: "/Results/Clinical Acne Before Treatment Profile.png",
-    secondImage: "/Results/Pixelated Dermatology After Profile.png",
-    firstImageStyle: { transform: "translate(1.0%, -4.5%) scale(1.22)" },
-    secondImageStyle: { transform: "translate(-1.3%, -7.4%) scale(1.22)" },
+    title: "Acne & Acne Marks",
+    firstImage: "/Results/Acne Before.png",
+    secondImage: "/Results/Acne After.png",
   },
   {
     caseNumber: "04",
     category: "Laser",
     title: "Laser Hair Reduction",
-    firstImage: "/Results/Clinical Before_ Cheek and Jawline Assessment.png",
-    secondImage: "/Results/Clinical After Cheek and Jawline Assessment.png",
-    firstImageStyle: { transform: "translate(2.8%, -1.0%) scale(1.18)" },
-    secondImageStyle: { transform: "translate(-3.5%, -3.3%) scale(1.086)" },
+    firstImage: "/Results/Laser Before.png",
+    secondImage: "/Results/Laser After.png",
   },
   {
     caseNumber: "05",
     category: "Rejuvenation",
-    title: "Forehead & Skin Renewal",
-    firstImage: "/Results/Clinical Skincare Before Portrait.png",
-    secondImage: "/Results/Clinical Skincare after Portrait.png",
-    firstImageStyle: { transform: "translate(-0.5%, -3.0%) scale(1.15)" },
-    secondImageStyle: { transform: "translate(0.6%, -0.7%) scale(1.196)" },
+    title: "Anti Ageing and Wrinkle Improvement",
+    firstImage: "/Results/Forehead Before.png",
+    secondImage: "/Results/Forehead After.png",
   },
   {
     caseNumber: "06",
     category: "Skin",
-    title: "DPN & Blemish Removal",
-    firstImage: "/Results/Clinical Skincare Before_ Textured Profile.png",
-    secondImage: "/Results/Clinical Skincare after Textured Profile.png",
-    firstImageStyle: { transform: "translate(2.5%, -5.5%) scale(1.15)" },
-    secondImageStyle: { transform: "translate(-3.2%, 2.5%) scale(1.271)" },
+    title: "Moles",
+    firstImage: "/Results/Moles Before.png",
+    secondImage: "/Results/Moles After.png",
   },
 ];
 
@@ -86,7 +76,7 @@ export function CompareDemo() {
               <span className="text-foreground/50">{result.category}</span>
             </div>
             <div className="w-8 h-[1px] bg-accent/40" />
-            <h3 className="text-sm md:text-base font-heading tracking-[0.12em] text-foreground truncate">
+            <h3 className="text-sm md:text-base font-heading tracking-[0.12em] text-foreground leading-snug">
               {result.title}
             </h3>
           </div>

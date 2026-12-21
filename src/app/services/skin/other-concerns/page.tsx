@@ -3,6 +3,7 @@ import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
 import ConditionPageLayout from '@/components/ui/ConditionPageLayout';
 import { InstagramEmbed } from '@/components/ui/InstagramEmbed';
+import { Compare } from '@/components/ui/compare';
 
 export const metadata: Metadata = {
   title: 'Other Skin Concerns & Lesion Removal Mumbai | SK|MD Clinic',
@@ -114,12 +115,35 @@ export default function OtherConcernsPage() {
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Skin tags (acrochordons) are soft, benign flesh-colored or slightly pigmented outgrowths that project from surrounding skin on a narrow stalk. Commonly located in high-friction skin folds such as the neck, underarms, beneath the breasts, and eyelids, they are harmless but frequently catch on clothing or jewelry, resulting in painful snagging, inflammation, or cosmetic frustration. Using precision micro-radiofrequency ablation under localized numbing cream, we gently vaporize skin tags in seconds without bleeding, stitches, or noticeable scarring.
                 </p>
-                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
-                  <InstagramEmbed
-                    url="https://www.instagram.com/p/Cu2DYFtJTPP/"
-                    title="Skin Tags & Warts Removal"
-                    caption="Clinical evaluation and radiofrequency ablation for safe, scar-free clearance of skin tags and warts."
-                  />
+                <div className="pt-2 grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+                  <div className="flex flex-col w-full max-w-sm mx-auto sm:mx-0 bg-white/70 border border-accent/15 rounded-3xl p-2.5 sm:p-3 shadow-sm">
+                    <div className="p-1.5 sm:p-2 rounded-[1.25rem] bg-accent w-full shadow-inner">
+                      <Compare
+                        firstImage="/Results/Skin/Skin Tags Before.png"
+                        secondImage="/Results/Skin/Skin Tags After.png"
+                        firstImageClassName="object-cover object-center"
+                        secondImageClassname="object-cover object-center"
+                        showLabels
+                        className="w-full aspect-[4/5] h-auto rounded-2xl"
+                        slideMode="hover"
+                      />
+                    </div>
+                    <div className="px-2 pt-3 pb-1 flex flex-col gap-1">
+                      <span className="text-[10px] font-heading tracking-[0.2em] uppercase text-accent">
+                        Clinical Result · Skin Tags
+                      </span>
+                      <p className="font-heading text-xs sm:text-sm uppercase tracking-[0.12em] text-foreground">
+                        Skin Tags Removal
+                      </p>
+                    </div>
+                  </div>
+                  <div className="w-full max-w-sm mx-auto sm:mx-0">
+                    <InstagramEmbed
+                      url="https://www.instagram.com/p/Cu2DYFtJTPP/"
+                      title="Skin Tags & Warts Removal"
+                      caption="Clinical evaluation and radiofrequency ablation for safe, scar-free clearance of skin tags and warts."
+                    />
+                  </div>
                 </div>
               </div>
 
@@ -271,6 +295,40 @@ export default function OtherConcernsPage() {
                   />
                 </div>
               </div>
+
+              {/* Laser Hair Reduction */}
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
+                  <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+                  Laser Hair Reduction
+                </h3>
+                <p className="text-foreground/80 font-light leading-relaxed">
+                  Unwanted coarse facial, chin, neck, or body hair — often exacerbated by genetics, hormonal fluctuations, or PCOS — can cause persistent razor bumps, ingrown hairs, and post-inflammatory darkening from frequent waxing or threading. At SK|MD, we perform dermatologist-supervised diode and triple-wavelength laser hair reduction calibrated safely for Indian skin tones, selectively targeting hair follicles at the root for progressive, smooth, and long-lasting reduction without irritation or scarring.
+                </p>
+                <div className="pt-2">
+                  <div className="flex flex-col w-full max-w-sm mx-auto sm:mx-0 bg-white/70 border border-accent/15 rounded-3xl p-2.5 sm:p-3 shadow-sm">
+                    <div className="p-1.5 sm:p-2 rounded-[1.25rem] bg-accent w-full shadow-inner">
+                      <Compare
+                        firstImage="/Results/Hair/Laser Hair Chin Neck Before.png"
+                        secondImage="/Results/Hair/Laser Hair Chin Neck After.png"
+                        firstImageClassName="object-cover object-center"
+                        secondImageClassname="object-cover object-center"
+                        showLabels
+                        className="w-full aspect-[4/5] h-auto rounded-2xl"
+                        slideMode="hover"
+                      />
+                    </div>
+                    <div className="px-2 pt-3 pb-1 flex flex-col gap-1">
+                      <span className="text-[10px] font-heading tracking-[0.2em] uppercase text-accent">
+                        Clinical Result · Laser
+                      </span>
+                      <p className="font-heading text-xs sm:text-sm uppercase tracking-[0.12em] text-foreground">
+                        Laser Hair Reduction Chin and Neck
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         }
@@ -300,6 +358,7 @@ export default function OtherConcernsPage() {
           "Sun spot and freckle treatment",
           "Bikini, underarm pigmentation care",
           "PCOS hormonal skin & hair care",
+          "Laser hair reduction (chin, neck & body)",
           "Menopause barrier & hair repair",
           "Cracked heel & ingrown toenail care"
         ]}

@@ -154,17 +154,17 @@ export default function SkinServicesPage() {
       {/* 3. CONCERNS GRID */}
       <section className="py-14 sm:py-20 lg:py-32 bg-pearl relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '40px 40px' }} />
-        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {conditions.map((item, idx) => (
-              <Link key={idx} href={item.href} className="group p-6 sm:p-8 lg:p-10 bg-white border border-accent/10 rounded-tr-[36px] rounded-bl-[36px] sm:rounded-tr-[60px] sm:rounded-bl-[60px] rounded-tl-lg rounded-br-lg shadow-2xl shadow-foreground/[0.02] hover:border-accent/30 hover:shadow-2xl hover:shadow-accent/5 transition-all duration-700 flex flex-col justify-between h-full">
+              <Link key={idx} href={item.href} className="group p-6 sm:p-8 lg:p-10 bg-accent text-white border border-white/15 rounded-tr-[36px] rounded-bl-[36px] sm:rounded-tr-[60px] sm:rounded-bl-[60px] rounded-tl-lg rounded-br-lg shadow-xl shadow-accent/15 hover:bg-[#7D9773] hover:-translate-y-1 hover:shadow-2xl hover:shadow-accent/25 transition-all duration-500 flex flex-col justify-between h-full">
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-light text-foreground mb-3 sm:mb-4 group-hover:text-accent transition-colors uppercase tracking-tight">{item.title}</h3>
-                  <p className="text-foreground/90 text-sm leading-relaxed mb-6 sm:mb-8 font-light">{item.desc}</p>
+                  <h3 className="text-xl sm:text-2xl font-light text-white mb-3 sm:mb-4 transition-colors uppercase tracking-tight">{item.title}</h3>
+                  <p className="text-white/90 text-sm leading-relaxed mb-6 sm:mb-8 font-light">{item.desc}</p>
                 </div>
-                <div className="flex items-center gap-2 text-accent opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-all duration-500 translate-y-0 lg:translate-y-2 lg:group-hover:translate-y-0 text-xs sm:text-sm tracking-widest uppercase">
+                <div className="flex items-center gap-2 text-white opacity-100 lg:opacity-85 lg:group-hover:opacity-100 transition-all duration-500 text-xs sm:text-sm tracking-widest uppercase font-medium">
                   <span>Explore</span>
-                  <span className="text-lg leading-none">→</span>
+                  <span className="text-lg leading-none group-hover:translate-x-1 transition-transform">→</span>
                 </div>
               </Link>
             ))}

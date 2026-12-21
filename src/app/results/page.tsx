@@ -22,11 +22,9 @@ const resultsData: ResultItem[] = [
   {
     id: '01',
     category: 'Skin',
-    title: 'Submental Mole Removal',
-    beforeImage: '/Results/Skin/Before_ Neck Skin and Mole Close-Up.png',
-    afterImage: '/Results/Skin/After Neck Skin and Mole Close-Up.png',
-    firstImageStyle: { transform: 'translate(0%, 0%) scale(1.25)' },
-    secondImageStyle: { transform: 'translate(0%, -7.0%) scale(1.22)' },
+    title: 'Mole Removal',
+    beforeImage: '/Results/Skin/Mole Removal Before.png',
+    afterImage: '/Results/Skin/Mole Removal After.png',
   },
   {
     id: '02',
@@ -40,20 +38,16 @@ const resultsData: ResultItem[] = [
   {
     id: '03',
     category: 'Skin',
-    title: 'Inflammatory Acne Care',
-    beforeImage: '/Results/Skin/before_acne_case_eyes_blurred.png',
-    afterImage: '/Results/Skin/after_acne_case_eyes_blurred.png',
-    firstImageStyle: { transform: 'translate(0%, -7.0%) scale(1.18)' },
-    secondImageStyle: { transform: 'translate(0%, -1.5%) scale(1.25)' },
+    title: 'Nodular Teenage Acne Improvement',
+    beforeImage: '/Results/Skin/Nodular Teenage Acne Before.png',
+    afterImage: '/Results/Skin/Nodular Teenage Acne After.png',
   },
   {
     id: '04',
     category: 'Skin',
-    title: 'Acne & Tone Correction',
-    beforeImage: '/Results/Skin/before_image_eyes_blurred.png',
-    afterImage: '/Results/Skin/after_image_eyes_blurred.png',
-    firstImageStyle: { transform: 'translate(1.5%, -6.5%) scale(1.24)' },
-    secondImageStyle: { transform: 'translate(-1.5%, -1.5%) scale(1.15)' },
+    title: 'Dark Circles Treatment',
+    beforeImage: '/Results/Skin/Dark Circles Before.png',
+    afterImage: '/Results/Skin/Dark Circles After.png',
   },
   {
     id: '05',
@@ -67,47 +61,69 @@ const resultsData: ResultItem[] = [
   {
     id: '06',
     category: 'Skin',
-    title: 'Cheek Acne & Scar Care',
-    beforeImage: '/Results/Skin/Clinical Skincare Before Portrait.png',
-    afterImage: '/Results/Skin/Clinical Skincare After Portrait.png',
-    firstImageStyle: { transform: 'translate(-1.5%, -6.5%) scale(1.38)' },
-    secondImageStyle: { transform: 'translate(1.5%, -5.0%) scale(1.12)' },
+    title: 'Pigmentation Improvement',
+    beforeImage: '/Results/Skin/Pigmentation Before.png',
+    afterImage: '/Results/Skin/Pigmentation After.png',
   },
   {
     id: '07',
     category: 'Skin',
-    title: "Crow's Feet & Renewal",
-    beforeImage: '/Results/Skin/Skincare Before Portrait.png',
-    afterImage: '/Results/Skin/Skincare After Portrait.png',
-    firstImageStyle: { transform: 'translate(2.5%, -6.5%) scale(1.18)' },
-    secondImageStyle: { transform: 'translate(-2.5%, -5.0%) scale(1.20)' },
+    title: 'Anti Ageing Wrinkle Reduction',
+    beforeImage: '/Results/Skin/Anti Ageing Eyes Before.png',
+    afterImage: '/Results/Skin/Anti Ageing Eyes After.png',
   },
   {
     id: '08',
-    category: 'Hair',
-    title: 'Chin & Neck Hair Reduction',
-    beforeImage: '/Results/Hair/before_chin_neck_case.png',
-    afterImage: '/Results/Hair/after_chin_neck_case.png',
-    firstImageStyle: { transform: 'translate(0%, -4.0%) scale(1.18)' },
-    secondImageStyle: { transform: 'translate(4.0%, -5.0%) scale(1.18)' },
+    category: 'Skin',
+    title: 'Double Chin Reduction',
+    beforeImage: '/Results/Skin/Double Chin Before.png',
+    afterImage: '/Results/Skin/Double Chin After.png',
   },
   {
     id: '09',
+    category: 'Skin',
+    title: 'Acne Marks Improvement',
+    beforeImage: '/Results/Skin/Acne Marks Before.png',
+    afterImage: '/Results/Skin/Acne Marks After.png',
+  },
+  {
+    id: '10',
+    category: 'Skin',
+    title: 'Skin Tags Removal',
+    beforeImage: '/Results/Skin/Skin Tags Before.png',
+    afterImage: '/Results/Skin/Skin Tags After.png',
+  },
+  {
+    id: '11',
     category: 'Hair',
-    title: 'Crown Hair Restoration',
+    title: 'Laser Hair Reduction Chin and Neck',
+    beforeImage: '/Results/Hair/Laser Hair Chin Neck Before.png',
+    afterImage: '/Results/Hair/Laser Hair Chin Neck After.png',
+  },
+  {
+    id: '12',
+    category: 'Hair',
+    title: 'Male Balding Improvement',
     beforeImage: '/Results/Hair/before_hair_loss_case.png',
     afterImage: '/Results/Hair/after_hair_loss_case.png',
     firstImageStyle: { transform: 'translate(-1.0%, -4.5%) scale(1.18)' },
     secondImageStyle: { transform: 'translate(1.0%, -3.5%) scale(1.18)' },
   },
   {
-    id: '10',
+    id: '13',
     category: 'Hair',
-    title: 'Scalp Health Recovery',
+    title: 'Scalp Flaking (Lichen Planus) Improvement',
     beforeImage: '/Results/Hair/before_scalp_case.png',
     afterImage: '/Results/Hair/after_scalp_case.png',
     firstImageStyle: { transform: 'translate(0%, -4.5%) scale(1.18)' },
     secondImageStyle: { transform: 'translate(0%, -4.5%) scale(1.18)' },
+  },
+  {
+    id: '14',
+    category: 'Hair',
+    title: 'Laser Hair Reduction Underarms',
+    beforeImage: '/Results/Hair/Laser Hair Underarms Before.png',
+    afterImage: '/Results/Hair/Laser Hair Underarms After.png',
   },
 ];
 
@@ -203,7 +219,7 @@ export default function ResultsPage() {
                       <span className="text-foreground/50">{result.category}</span>
                     </div>
                     <div className="w-8 h-[1px] bg-accent/40" />
-                    <h3 className="text-sm md:text-base font-heading tracking-[0.12em] text-foreground truncate">
+                    <h3 className="text-sm md:text-base font-heading tracking-[0.12em] text-foreground leading-snug">
                       {result.title}
                     </h3>
                   </div>

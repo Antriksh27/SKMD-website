@@ -192,7 +192,7 @@ export default function MindSkinServicesPage() {
       {/* 4. CONDITIONS WHERE THE MIND-SKIN CONNECTION CAN PLAY A ROLE */}
       <section className="py-14 sm:py-20 lg:py-32 bg-pearl relative overflow-hidden border-t border-accent/10">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#313130 1px, transparent 0)', backgroundSize: '40px 40px' }} />
-        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
             <span className="text-accent uppercase tracking-[0.25em] text-xs font-semibold block mb-3">
               Clinical Conditions
@@ -210,24 +210,24 @@ export default function MindSkinServicesPage() {
               <Link 
                 key={idx} 
                 href={item.href} 
-                className="group p-6 sm:p-8 bg-white border border-accent/15 rounded-tr-[32px] rounded-bl-[32px] sm:rounded-tr-[40px] sm:rounded-bl-[40px] rounded-tl-xl rounded-br-xl shadow-lg shadow-foreground/[0.02] hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/5 transition-all duration-500 flex flex-col justify-between h-full"
+                className="group p-6 sm:p-8 bg-accent text-white border border-white/15 rounded-tr-[32px] rounded-bl-[32px] sm:rounded-tr-[40px] sm:rounded-bl-[40px] rounded-tl-xl rounded-br-xl shadow-xl shadow-accent/15 hover:bg-[#7D9773] hover:-translate-y-1 hover:shadow-2xl hover:shadow-accent/25 transition-all duration-500 flex flex-col justify-between h-full"
               >
                 <div>
                   {item.badge && (
                     <div className="mb-3">
-                      <span className="inline-block text-[9px] uppercase tracking-wider font-semibold px-2.5 py-1 rounded-full bg-accent/10 text-accent">
+                      <span className="inline-block text-[9px] uppercase tracking-wider font-semibold px-2.5 py-1 rounded-full bg-white/20 text-white">
                         {item.badge}
                       </span>
                     </div>
                   )}
-                  <h3 className="text-xl font-light text-foreground mb-3 group-hover:text-accent transition-colors tracking-tight">
+                  <h3 className="text-xl font-light text-white mb-3 transition-colors tracking-tight">
                     {item.title}
                   </h3>
-                  <p className="text-foreground/75 text-sm leading-relaxed mb-6 font-light">
+                  <p className="text-white/90 text-sm leading-relaxed mb-6 font-light">
                     {item.desc}
                   </p>
                 </div>
-                <div className="flex items-center gap-2 text-accent opacity-100 lg:opacity-70 lg:group-hover:opacity-100 transition-all duration-300 text-xs tracking-widest uppercase font-semibold">
+                <div className="flex items-center gap-2 text-white opacity-100 lg:opacity-85 lg:group-hover:opacity-100 transition-all duration-300 text-xs tracking-widest uppercase font-semibold">
                   <span>Explore Condition</span>
                   <span className="text-base leading-none group-hover:translate-x-1 transition-transform">→</span>
                 </div>

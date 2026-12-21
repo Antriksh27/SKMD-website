@@ -86,7 +86,14 @@ export default function Page() {
           </div>
         }
         symptoms={["Progressive thinning or widening of the hair parting, especially at the crown?","A receding hairline or noticeable male/female pattern baldness?","Sudden clumps of hair falling out during washing, brushing, or found on pillows?"]}
-        treatments={["Advanced regenerative growth factor treatments","Clinical microneedling and mesotherapy","Targeted topical and oral prescription therapies","Nutritional support and medical management"]}
+        treatments={[
+          "Microneedling Scalp",
+          "Microneedling Dutasteride",
+          "PRP (Platelet Rich Plasma)",
+          "Body weight management",
+          "Sleep hygiene",
+          "Nutritional support"
+        ]}
         faqs={[
           {
             question: "What is the difference between hair fall and hair loss (alopecia)?",

@@ -100,11 +100,9 @@ export default function HairFallPage() {
           "Scalp sensitivity or tenderness accompanying noticeable diffuse shedding across the head?"
         ]}
         treatments={[
-          "Trichoscopic Scalp & Follicle Diagnostics",
-          "Prescription Medical Stabilization Protocols",
-          "Targeted Nutritional & Metabolic Correction",
-          "Growth Factor & Regenerative Infusions",
-          "Scalp Microbiome & Anti-Inflammatory Care"
+          "PRP (Platelet Rich Plasma)",
+          "Growth factor",
+          "Vitamin deficiency and metabolic correction"
         ]}
         faqs={[
           {

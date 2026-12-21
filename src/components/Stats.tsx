@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 
 const stats = [
   { value: 6000, suffix: '+', label: 'Patients Treated', desc: 'Across all skin types and psychodermatological conditions.' },
-  { value: 5, suffix: '+', label: 'Years of Practice', desc: 'Building trust through clinical and mindful excellence.' },
+  { value: 7, suffix: '+', label: 'Years of Practice', desc: 'Building trust through clinical and mindful excellence.' },
   { value: 4, suffix: '', label: 'Countries Trained', desc: 'India · USA · Italy · South Korea' },
   { value: 100, suffix: '%', label: 'Personalised Care', desc: 'No two patients, no two skin plans, are ever alike.' },
 ];

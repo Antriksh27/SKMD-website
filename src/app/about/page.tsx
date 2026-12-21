@@ -39,7 +39,7 @@ export default function AboutPage() {
     { year: "2024", title: "Aesthetic Laser Training, USA & Korea", subtitle: "Advanced Energy-Based Devices & Clinical Lasers" },
     { year: "2023", title: "ESDaP Level 1 Diploma", subtitle: "European Society for Dermatology and Psychiatry" },
     { year: "2020", title: "MD, Dermatology", subtitle: "DY Patil University, Pune" },
-    { year: "2020", title: "MA, Clinical Psychology", subtitle: "IGNOU" },
+    { year: "2020", title: "MA, Psychology", subtitle: "IGNOU" },
     { year: "2016", title: "MBBS", subtitle: "MGM University, Navi Mumbai" },
     { year: "2014", title: "BSL LLB", subtitle: "Government Law College, Mumbai" },
     { year: "2013", title: "Researchship", subtitle: "Johns Hopkins University" }
@@ -49,7 +49,7 @@ export default function AboutPage() {
     "@context": "https://schema.org",
     "@type": "Physician",
     "name": "Dr. Shrea Kapoor",
-    "description": "Harvard-trained consultant dermatologist and psychodermatologist in Juhu, Mumbai. MD, MA Clinical Psychology, ESDaP Diploma.",
+    "description": "Harvard-trained consultant dermatologist and psychodermatologist in Juhu, Mumbai. MD, MA Psychology, ESDaP Diploma.",
     "medicalSpecialty": ["Dermatology", "Psychodermatology"],
     "worksFor": {
       "@type": "MedicalClinic",
@@ -65,7 +65,7 @@ export default function AboutPage() {
     ],
     "hasCredential": [
       { "@type": "EducationalOccupationalCredential", "name": "MD, Dermatology" },
-      { "@type": "EducationalOccupationalCredential", "name": "MA, Clinical Psychology" },
+      { "@type": "EducationalOccupationalCredential", "name": "MA, Psychology" },
       { "@type": "EducationalOccupationalCredential", "name": "Level 1 Diploma in Psychodermatology, ESDaP" }
     ]
   };
@@ -74,7 +74,7 @@ export default function AboutPage() {
     <main className="min-h-screen bg-background text-foreground">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianSchema) }} />
       <Navbar1 />
-      
+
       {/* Compact Editorial Profile Header */}
       <section className="pt-24 pb-10 sm:pt-28 lg:pt-32 lg:pb-12 bg-pearl relative overflow-hidden border-b border-accent/15">
         <div
@@ -113,14 +113,23 @@ export default function AboutPage() {
               </h1>
 
               <p className="text-foreground/75 text-[11px] sm:text-xs md:text-sm font-medium uppercase tracking-[0.14em] sm:tracking-[0.18em]">
-                MD (Dermatology) &nbsp;·&nbsp; MA Clinical Psychology &nbsp;·&nbsp; LLB
+                MD (Dermatology) &nbsp;·&nbsp; MA Psychology &nbsp;·&nbsp; LLB
               </p>
 
               <p className="font-serif italic text-base sm:text-lg md:text-xl text-foreground/75 leading-relaxed max-w-xl pt-1">
                 Integrating medical dermatology, clinical psychology, and evidence-based aesthetic science.
               </p>
 
-              <div className="pt-3 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-accent/15 max-w-lg">
+              <div className="pl-4 border-l-2 border-accent/45 max-w-xl space-y-1.5 my-2">
+                <p className="font-sans text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.24em] text-accent">
+                  The Name
+                </p>
+                <p className="font-serif italic text-sm sm:text-base text-foreground/85 leading-relaxed">
+                  SK is me, Shrea Kapoor, and it&rsquo;s skin. MD is the medical degree behind every treatment, and it&rsquo;s Mindful Dermatology.
+                </p>
+              </div>
+
+              <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-accent/15 max-w-xl">
                 {[
                   { label: 'Philosophy', href: '#philosophy' },
                   { label: 'Timeline', href: '#timeline' },
@@ -195,9 +204,14 @@ export default function AboutPage() {
                 </ul>
 
                 <div className="pt-4 border-t border-accent/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
-                  <span className="text-[11px] font-light text-foreground/60">
-                    In-Clinic · Juhu, Mumbai
-                  </span>
+                  <div className="space-y-0.5">
+                    <p className="text-[11px] font-light text-foreground/60">
+                      In-Clinic · Juhu, Mumbai
+                    </p>
+                    <p className="text-[11px] font-medium text-foreground/75 tracking-wide">
+                      MMC Reg. 2017/01/0053
+                    </p>
+                  </div>
                   <a
                     href="https://web.docterz.in/#/clinics/5263/book_online_appointment"
                     target="_blank"
@@ -219,7 +233,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 lg:gap-24 items-center">
           <div className="flex flex-col items-center text-center space-y-5 sm:space-y-6 w-full">
             <div className="relative aspect-[3/4] w-full max-w-[300px] sm:max-w-[420px] lg:max-w-[460px] rounded-t-full overflow-hidden bg-accent/5 border border-accent/10 shadow-2xl">
-              <Image 
+              <Image
                 src="/dr-shrea-office.jpg"
                 alt="Dr. Shrea Kapoor in clinic"
                 fill
@@ -239,7 +253,7 @@ export default function AboutPage() {
               <p>I came to medicine knowing one thing: that the people who show up when someone is unwell, really show up, are remembered for decades. That kind of care seemed worth building a life around.</p>
               <p>Dermatology chose me as much as I chose it, because the skin, it turns out, is the least superficial organ in the body. It is the first thing that signals internal disease. It reflects hormonal shifts, nutritional deficiencies, autoimmune activity, and psychological stress before most other systems do. Every condition I treat (whether it's acne, psoriasis, pigmentation, or hair loss) is a conversation the body is having with itself, made visible. Learning to read that conversation properly, and then respond to what's actually being said, is what drew me deeper into this field, and eventually into psychodermatology, where the conversation becomes explicit.</p>
               <p>The case that stayed with me was a young girl with psoriasis who had been asked to leave her school. We treated the skin. We worked with the school. She went back. She called me every year for six or seven years after that, just to say hello and thank me. That call taught me more about what dermatology can be than any training did.</p>
-              <p>I pursued my MA in Clinical Psychology, trained with ESDaP in psychodermatology, and completed the SMART programme at the Benson-Henry Institute at Harvard because I kept seeing the same thing in practice: the mind-skin connection doesn't announce itself dramatically. It works in small boluses: a flare up before an exam, hair fall that began three months after a loss, eczema that clears on holiday and returns on Monday. The pattern is always there. Most consultations just aren't long enough to find it.</p>
+              <p>I pursued my MA in Psychology, trained with ESDaP in psychodermatology, and completed the SMART programme at the Benson-Henry Institute at Harvard because I kept seeing the same thing in practice: the mind-skin connection doesn't announce itself dramatically. It works in small boluses: a flare up before an exam, hair fall that began three months after a loss, eczema that clears on holiday and returns on Monday. The pattern is always there. Most consultations just aren't long enough to find it.</p>
               <p>I want my patients to feel their best in their own skin- healthy, clear and one that ages well. That's the practice I wanted to build in Mumbai.</p>
             </div>
           </div>
@@ -256,12 +270,12 @@ export default function AboutPage() {
                 A timeline of advanced clinical degrees, specialized diplomas, and international research fellowships.
               </p>
             </div>
-            
+
             {/* Compact Single-Track Vertical Timeline */}
             <div className="relative pl-6 sm:pl-8 border-l-2 border-accent/25 ml-2 sm:ml-8 space-y-6 lg:space-y-7">
               {timeline.map((item, idx) => (
-                <motion.div 
-                  key={idx} 
+                <motion.div
+                  key={idx}
                   initial={{ opacity: 0, x: -15 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true, margin: "-40px" }}
@@ -302,16 +316,16 @@ export default function AboutPage() {
               className="mt-14 sm:mt-20 lg:mt-28 pt-10 sm:pt-14 border-t border-accent/15"
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-center">
-                
+
                 {/* Content Column */}
                 <div className="lg:col-span-7 space-y-5 sm:space-y-6">
                   <div className="w-12 h-[1px] bg-accent/40" />
-                  
+
                   <h3 className="text-2xl sm:text-3xl md:text-4xl font-light text-foreground leading-tight">
                     Stage Presentations <br />
                     <span className="font-serif italic text-accent font-normal">& Discussion Panels</span>
                   </h3>
-                  
+
                   <p className="text-foreground/80 font-light leading-relaxed text-sm sm:text-base md:text-lg">
                     Regularly presenting on stage at scientific symposiums and contributing to expert discussion panels, sharing clinical insights, discussing challenging cases, and collaborating with peers across the dermatology community.
                   </p>
@@ -348,8 +362,8 @@ export default function AboutPage() {
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-light text-center mb-10 sm:mb-16">Global Training & Credentials</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {credentials.map((cred, idx) => (
-              <motion.div 
-                key={idx} 
+              <motion.div
+                key={idx}
                 whileHover={{ scale: 1.02 }}
                 className="p-6 sm:p-8 lg:p-10 border border-accent/10 rounded-tr-[36px] rounded-bl-[36px] sm:rounded-tr-[60px] sm:rounded-bl-[60px] rounded-tl-lg rounded-br-lg bg-white shadow-2xl shadow-foreground/[0.03] hover:border-accent/30 transition-all duration-700 group"
               >

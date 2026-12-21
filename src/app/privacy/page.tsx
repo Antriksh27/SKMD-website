@@ -74,7 +74,7 @@ export default function PrivacyPage() {
                 </h2>
                 <p>
                   SK|MD Clinic (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the Clinic&rdquo;), founded and led by{' '}
-                  <strong className="font-medium text-foreground">Dr. Shrea Kapoor</strong> (MD Dermatology, MA Clinical Psychology, LLB; Maharashtra Medical Council Registration No.{' '}
+                  <strong className="font-medium text-foreground">Dr. Shrea Kapoor</strong> (MD Dermatology, MA Psychology, LLB; Maharashtra Medical Council Registration No.{' '}
                   <strong className="font-medium text-foreground">2017 / 01 / 0053</strong>), is committed to safeguarding the privacy, dignity, and confidentiality of every visitor and patient.
                 </p>
                 <p>

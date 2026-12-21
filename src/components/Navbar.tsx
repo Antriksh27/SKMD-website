@@ -42,14 +42,9 @@ const Navbar = () => {
           {/* Logo */}
           <Link 
             href="/" 
-            className="flex flex-col items-start leading-none z-50"
+            className="font-ovo text-2xl tracking-[0.3em] text-foreground z-50"
           >
-            <span className="font-ovo text-2xl tracking-[0.3em] text-foreground">
-              SK<span className="text-accent/60 mx-0.5">|</span>MD
-            </span>
-            <span className="font-sans text-[8px] uppercase tracking-[0.28em] text-accent font-semibold mt-1 whitespace-nowrap">
-              Mindful Dermatology
-            </span>
+            SK<span className="text-accent/60 mx-0.5">|</span>MD
           </Link>
 
           {/* Desktop Nav */}

@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-background pt-14 sm:pt-20 lg:pt-24 pb-10 sm:pb-12 overflow-hidden border-t border-accent/10">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 lg:px-20">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -16,9 +16,14 @@ const Footer = () => {
         >
           {/* Brand Column */}
           <div className="space-y-5 sm:space-y-8 max-w-sm">
-            <h2 className="font-ovo text-3xl sm:text-4xl tracking-[0.2em] uppercase text-background">
-              SK<span className="text-accent/60 mx-1">|</span>MD
-            </h2>
+            <div className="space-y-1.5">
+              <h2 className="font-ovo text-3xl sm:text-4xl tracking-[0.2em] uppercase text-background leading-none">
+                SK<span className="text-accent/60 mx-1">|</span>MD
+              </h2>
+              <p className="font-sans text-[10px] sm:text-[11px] uppercase tracking-[0.3em] text-accent font-semibold">
+                Mindful Dermatology
+              </p>
+            </div>
             <div className="space-y-3 sm:space-y-4">
               <p className="font-sans text-[11px] text-background/50 leading-relaxed font-light tracking-[0.14em] sm:tracking-widest uppercase">
                 Redefining the skin health dialogue through clinical science and psychodermatological mindfulness.
@@ -67,7 +72,7 @@ const Footer = () => {
         </motion.div>
 
         {/* Bottom Bar */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
@@ -78,7 +83,7 @@ const Footer = () => {
             <Link href="/privacy" className="text-[10px] font-sans uppercase tracking-[0.25em] sm:tracking-[0.4em] text-background/40 hover:text-background transition-colors duration-500 py-1">Privacy</Link>
             <Link href="/terms" className="text-[10px] font-sans uppercase tracking-[0.25em] sm:tracking-[0.4em] text-background/40 hover:text-background transition-colors duration-500 py-1">Terms</Link>
           </div>
-          
+
           <div className="flex flex-col md:items-end gap-2">
             <p className="text-[10px] font-sans uppercase tracking-[0.2em] sm:tracking-[0.4em] text-background/40 font-bold">
               © {new Date().getFullYear()} SK|MD CLINIC. THE ART OF CLINICAL CARE.

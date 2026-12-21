@@ -55,15 +55,20 @@ const Navbar1 = () => {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-        className="flex items-center justify-between px-5 py-2.5 sm:px-8 sm:py-3.5 lg:px-10 lg:py-4 bg-background/95 backdrop-blur-2xl border border-accent/15 rounded-full shadow-2xl shadow-foreground/[0.05] w-full max-w-6xl relative z-10 pointer-events-auto"
+        className="flex items-center justify-between px-5 py-2.5 sm:px-8 sm:py-3 lg:px-10 lg:py-3.5 bg-background/95 backdrop-blur-2xl border border-accent/15 rounded-full shadow-2xl shadow-foreground/[0.05] w-full max-w-6xl relative z-10 pointer-events-auto"
       >
         <div className="flex items-center">
           <motion.div
-            className="font-ovo text-xl sm:text-2xl tracking-[0.22em] sm:tracking-[0.3em] text-foreground mr-2 lg:mr-10 cursor-pointer"
+            className="mr-2 lg:mr-10 cursor-pointer shrink-0"
             whileHover={{ scale: 1.02 }}
           >
-            <Link href="/" onClick={closeMenu}>
-              SK<span className="text-accent/60 mx-0.5">|</span>MD
+            <Link href="/" onClick={closeMenu} className="flex flex-col items-start leading-none">
+              <span className="font-ovo text-xl sm:text-2xl tracking-[0.22em] sm:tracking-[0.3em] text-foreground">
+                SK<span className="text-accent/60 mx-0.5">|</span>MD
+              </span>
+              <span className="font-sans text-[7px] sm:text-[8px] uppercase tracking-[0.22em] sm:tracking-[0.28em] text-accent font-semibold mt-1 whitespace-nowrap">
+                Mindful Dermatology
+              </span>
             </Link>
           </motion.div>
         </div>
@@ -160,9 +165,14 @@ const Navbar1 = () => {
               <Link
                 href="/"
                 onClick={closeMenu}
-                className="font-ovo text-xl tracking-[0.25em] text-foreground"
+                className="flex flex-col items-start leading-none"
               >
-                SK<span className="text-accent/60 mx-0.5">|</span>MD
+                <span className="font-ovo text-xl tracking-[0.25em] text-foreground">
+                  SK<span className="text-accent/60 mx-0.5">|</span>MD
+                </span>
+                <span className="font-sans text-[7px] uppercase tracking-[0.22em] text-accent font-semibold mt-1 whitespace-nowrap">
+                  Mindful Dermatology
+                </span>
               </Link>
               <motion.button
                 type="button"

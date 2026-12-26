@@ -1,33 +1,37 @@
 import type { Metadata } from 'next';
-import { Cormorant_Garamond, DM_Sans, Bodoni_Moda, Ovo } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import WhatsAppButton from '@/components/WhatsAppButton';
 
-const cormorant = Cormorant_Garamond({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600'],
-  style: ['normal', 'italic'],
+const cormorant = localFont({
+  src: [
+    { path: './fonts/cormorant-normal.woff2', weight: '300 600', style: 'normal' },
+    { path: './fonts/cormorant-italic.woff2', weight: '300 600', style: 'italic' },
+  ],
   variable: '--font-cormorant',
   display: 'swap',
 });
 
-const bodoniModa = Bodoni_Moda({
-  subsets: ['latin'],
-  weight: ['400', '500', '700'],
-  style: ['italic'],
+const bodoniModa = localFont({
+  src: [
+    { path: './fonts/bodoni-moda-italic.woff2', weight: '400 700', style: 'italic' },
+  ],
   variable: '--font-display',
   display: 'swap',
 });
 
-const dmSans = DM_Sans({
-  subsets: ['latin'],
+const dmSans = localFont({
+  src: [
+    { path: './fonts/dm-sans.woff2', weight: '100 900', style: 'normal' },
+  ],
   variable: '--font-dm-sans',
   display: 'swap',
 });
 
-const ovo = Ovo({
-  subsets: ['latin'],
-  weight: ['400'],
+const ovo = localFont({
+  src: [
+    { path: './fonts/ovo.woff2', weight: '400', style: 'normal' },
+  ],
   variable: '--font-ovo',
   display: 'swap',
 });

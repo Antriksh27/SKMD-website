@@ -69,7 +69,7 @@ export function Philosophy() {
               >
 
                 <h2 className="font-sans text-3xl md:text-4xl lg:text-5xl text-foreground font-light leading-[1.05] tracking-[0.05em] uppercase mb-6">
-                  The SK|MD
+                  The Mindful Dermatology
                   <br />
                   <span className="text-accent italic normal-case block mt-1">Approach</span>
                 </h2>

@@ -69,30 +69,32 @@ export default function Page() {
         heroSubtitle="Stop hair thinning and stimulate new growth with comprehensive, dermatologist-led hair loss protocols."
         description={
           <div className="space-y-4">
-            
-      <p>Hair loss (alopecia) is a deeply distressing condition that can significantly impact your self-esteem and quality of life. It is not a single disease, but rather a symptom with a multitude of potential underlying causes. Successfully treating hair loss requires an accurate, medical diagnosis and early intervention to preserve the hair follicles before they miniaturize permanently.</p>
-      <p>The most common form is Androgenetic Alopecia (male or female pattern baldness), driven by genetics and sensitivity to the hormone DHT, leading to progressive thinning at the crown and hairline. Another frequent cause is Telogen Effluvium, a sudden, massive shedding of hair triggered by severe stress, illness, nutritional deficiencies, or hormonal shifts (like postpartum changes). Other forms include autoimmune conditions like Alopecia Areata.</p>
-      <p>At SK|MD, we do not rely on generic hair vitamins or gimmicky shampoos. We combine rigorous medical management with advanced, scientifically-backed regenerative therapies to halt active shedding, prolong the active growth phase of the hair cycle, and visibly improve overall hair density and thickness.</p>
-    
+
+            <p>Hair loss (alopecia) is a deeply distressing condition that can significantly impact your self-esteem and quality of life. It is not a single disease, but rather a symptom with a multitude of potential underlying causes. Successfully treating hair loss requires an accurate, medical diagnosis and early intervention to preserve the hair follicles before they miniaturize permanently.</p>
+            <p>The most common form is Androgenetic Alopecia (male or female pattern baldness), driven by genetics and sensitivity to the hormone DHT, leading to progressive thinning at the crown and hairline. Another frequent cause is Telogen Effluvium, a sudden, massive shedding of hair triggered by severe stress, illness, nutritional deficiencies, or hormonal shifts (like postpartum changes). Other forms include autoimmune conditions like Alopecia Areata.</p>
+            <p>At SK|MD, we do not rely on generic hair vitamins or gimmicky shampoos. We combine rigorous medical management with advanced, scientifically-backed regenerative therapies to halt active shedding, prolong the active growth phase of the hair cycle, and visibly improve overall hair density and thickness.</p>
+
           </div>
         }
         approach={
           <div className="space-y-4">
-            
-      <p>Every hair loss journey at SK|MD begins with comprehensive diagnostics. This involves detailed blood work to rule out deficiencies or thyroid issues, alongside a thorough trichoscopic evaluation of the scalp to magnify the follicles and accurately diagnose the type of alopecia.</p>
-      <p>Once diagnosed, we establish long-term medical management using proven topical solutions (like Minoxidil) and targeted oral therapies (like Finasteride or anti-androgens) to stabilize the hair loss and block the hormones causing follicle miniaturization.</p>
-      <p>To actively stimulate new growth and thicken existing hairs, we utilize advanced regenerative treatments. Procedures such as clinical Microneedling combined with concentrated Growth Factors, or specialized hair mesotherapy, deliver potent nutrients and signaling proteins directly to the hair bulge, waking up dormant follicles and accelerating dense, healthy hair regrowth.</p>
-    
+
+            <p>Every hair loss journey at SK|MD begins with comprehensive diagnostics. This involves detailed blood work to rule out deficiencies or thyroid issues, alongside a thorough trichoscopic evaluation of the scalp to magnify the follicles and accurately diagnose the type of alopecia.</p>
+            <p>Once diagnosed, we establish long-term medical management using proven topical solutions (like Minoxidil) and targeted oral therapies (like Finasteride or anti-androgens) to stabilize the hair loss and block the hormones causing follicle miniaturization.</p>
+            <p>To actively stimulate new growth and thicken existing hairs, we utilize advanced regenerative treatments. Procedures such as clinical Microneedling combined with concentrated Growth Factors, or specialized hair mesotherapy, deliver potent nutrients and signaling proteins directly to the hair bulge, waking up dormant follicles and accelerating dense, healthy hair regrowth.</p>
+
           </div>
         }
-        symptoms={["Progressive thinning or widening of the hair parting, especially at the crown?","A receding hairline or noticeable male/female pattern baldness?","Sudden clumps of hair falling out during washing, brushing, or found on pillows?"]}
+        symptoms={["Progressive thinning or widening of the hair parting, especially at the crown?", "A receding hairline or noticeable male/female pattern baldness?", "Sudden clumps of hair falling out during washing, brushing, or found on pillows?"]}
         treatments={[
-          "Microneedling Scalp",
-          "Microneedling Dutasteride",
+          "Trichoscopy (Scalp Microscopy)",
+          "Prescription Hair Loss Medication",
           "PRP (Platelet Rich Plasma)",
-          "Body weight management",
-          "Sleep hygiene",
-          "Nutritional support"
+          "Scalp Microneedling",
+          "Microneedling with Medication",
+          "Nutritional Support",
+          "Weight Management",
+          "Sleep Hygiene"
         ]}
         faqs={[
           {

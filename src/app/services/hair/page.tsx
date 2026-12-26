@@ -22,7 +22,7 @@ export default function HairServicesPage() {
   ];
 
   const conditions = [
-    { title: "Hair Fall", href: "/services/hair/hair-fall", desc: "Targeted medical and regenerative protocols to arrest acute shedding, correct underlying nutritional or hormonal deficiencies, and anchor fragile roots." },
+    { title: "Hair Fall & Hair Breakage", href: "/services/hair/hair-fall", desc: "Targeted medical and regenerative protocols to arrest acute shedding, correct underlying nutritional or hormonal deficiencies, and anchor fragile roots." },
     { title: "Hair Loss & Balding", href: "/services/hair/hair-loss", desc: "Comprehensive diagnostic and regenerative therapies to halt progressive thinning, stimulate dormant follicles, and treat pattern baldness." },
     { title: "Dandruff & Scalp Health", href: "/services/hair/dandruff", desc: "Expert medical management to eradicate persistent flaking, soothe severe itching, and balance the scalp microbiome for long-term health." },
     { title: "Damaged Hair & Structural Weakening", href: "/services/hair/damaged-hair", desc: "Advanced peptide and restructuring treatments to repair cuticular damage, stop breakage, and restore the natural moisture-protein balance." },
@@ -180,7 +180,7 @@ export default function HairServicesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 items-center">
             <div className="order-2 lg:order-1 space-y-8 sm:space-y-12">
               <div className="space-y-4 sm:space-y-6">
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light">The SK|MD Approach</h2>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light">The Mindful Dermatology Approach</h2>
                 <p className="text-foreground/80 font-light text-base sm:text-lg">
                   Effective treatment requires early diagnosis and structured medical intervention. We treat the scalp scientifically, and the individual thoughtfully.
                 </p>
@@ -206,7 +206,7 @@ export default function HairServicesPage() {
             <div className="order-1 lg:order-2 relative aspect-square w-full max-w-md mx-auto lg:max-w-none rounded-full overflow-hidden bg-accent/5 shadow-2xl border border-accent/10">
               <Image
                 src="/hair-growth-restoration.png"
-                alt="The SK|MD Approach to Hair Health"
+                alt="The Mindful Dermatology Approach to Hair Health"
                 fill
                 className="object-cover object-center transition-transform duration-1000 hover:scale-105"
                 sizes="(max-width: 768px) 100vw, 50vw"

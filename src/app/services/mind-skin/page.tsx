@@ -288,7 +288,7 @@ export default function MindSkinServicesPage() {
             <div className="space-y-8 sm:space-y-10">
               <div className="space-y-4">
                 <span className="text-accent uppercase tracking-widest text-xs font-semibold block">Care Philosophy</span>
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light uppercase tracking-wide">The SK|MD Approach</h2>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-light uppercase tracking-wide">The Mindful Dermatology Approach</h2>
                 <p className="text-foreground/80 font-light text-base sm:text-lg leading-relaxed">
                   Psychodermatology is not an add-on service at SKMD. It is the foundational framework through which we practice. Because resilient, radiant skin begins with systemic balance.
                 </p>

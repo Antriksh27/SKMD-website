@@ -101,12 +101,12 @@ export default function LaserHairReductionPage() {
         ]}
         treatments={[
           "Full Body Laser Hair Reduction",
-          "Facial & Precision Area Hair Reduction",
-          "Facial Hair Reduction",
-          "PCOS-Related Hormonal Hair Management",
-          "Underarm & Bikini Line Smoothing",
-          "Underarm & Bikini Line Laser Hair Reduction",
-          "Back, Chest & Beard Shaping for Men"
+          "Face, Upper Lip and Chin",
+          "Underarms",
+          "Bikini Line",
+          "Arms and Legs",
+          "Beard Shaping, Chest and Back for Men",
+          "PCOS Facial Hair"
         ]}
         faqs={[
           {

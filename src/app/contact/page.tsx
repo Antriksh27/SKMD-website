@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { Navbar1 } from '@/components/ui/navbar-1';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/ui/PageHero';
+import { EnquiryForm } from '@/components/ui/EnquiryForm';
 
 export const metadata: Metadata = {
   title: 'Contact SK|MD Clinic | Dermatologist Juhu Mumbai | Book Appointment',
@@ -23,7 +24,7 @@ export default function ContactPage() {
       
       <PageHero 
         title="Get in Touch"
-        subtitle="We're available Monday to Saturday, 10am to 8pm."
+        subtitle="We’re available Monday to Saturday 11am to 7pm. For appointments before or after and on Sundays please contact the clinic."
         breadcrumbs={breadcrumbs}
       />
 
@@ -60,7 +61,10 @@ export default function ContactPage() {
                     <h3 className="font-sans text-[10px] tracking-[0.3em] uppercase font-bold text-accent mb-3 sm:mb-4">Hours</h3>
                     <p className="font-sans font-light text-base sm:text-lg">
                       Monday – Saturday<br />
-                      10:00 AM – 8:00 PM
+                      11:00 AM – 7:00 PM
+                    </p>
+                    <p className="font-sans font-light text-sm text-foreground/70 mt-2 leading-relaxed">
+                      For appointments before or after and on Sundays please contact the clinic.
                     </p>
                   </div>
 
@@ -91,58 +95,36 @@ export default function ContactPage() {
 
             {/* Right: Map & Form */}
             <div className="space-y-8 sm:space-y-12">
-              <div className="w-full aspect-[4/3] sm:aspect-video md:aspect-[4/3] lg:aspect-video bg-white shadow-2xl shadow-foreground/5 relative overflow-hidden rounded-t-[3rem] sm:rounded-t-[5rem] md:rounded-t-[8rem] border border-accent/10 p-2">
-                <iframe
-                  title="SK|MD Clinic location map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.5!2d72.8251!3d19.1075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7e15f7f7f7f%3A0x0!2sJuhu%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0, filter: 'grayscale(1) contrast(1.1)' }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
+              <div className="space-y-3">
+                <div className="w-full aspect-[4/3] sm:aspect-video md:aspect-[4/3] lg:aspect-video bg-white shadow-2xl shadow-foreground/5 relative overflow-hidden rounded-2xl sm:rounded-3xl border border-accent/10 p-2">
+                  <iframe
+                    title="SK|MD Clinic location map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.8!2d72.837503!3d19.1111767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9441a228b03%3A0xf88b9904d74e35a1!2sSK%20%7C%20MD%20-%20Mindful%20Dermatology%20by%20Dr%20Shrea%20Kapoor!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    width="100%"
+                    height="100%"
+                    className="rounded-xl sm:rounded-2xl"
+                    style={{ border: 0, filter: 'grayscale(0.35) contrast(1.05)' }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  />
+                </div>
+                <div className="text-right px-2">
+                  <a
+                    href="https://www.google.com/maps?q=SK+%7C+MD+-+Mindful+Dermatology+by+Dr+Shrea+Kapoor,+Royal+Chambers,+503-504,+Gulmohar+Rd,+opp.+Club+Millenium,+Navpada,+JVPD+Scheme,+Juhu,+Mumbai,+Maharashtra+400049,+India&ftid=0x3be7c9441a228b03:0xf88b9904d74e35a1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 font-sans text-[10px] font-bold uppercase tracking-[0.22em] text-accent hover:text-foreground transition-colors"
+                  >
+                    Open in Google Maps ↗
+                  </a>
+                </div>
               </div>
 
               {/* Contact Form */}
               <div className="bg-white p-6 sm:p-10 shadow-2xl shadow-foreground/[0.03] rounded-tl-[40px] rounded-br-[40px] sm:rounded-tl-[80px] sm:rounded-br-[80px] rounded-tr-lg rounded-bl-lg border border-accent/10">
                 <h3 className="text-xl sm:text-2xl font-light mb-6 sm:mb-8">Send an Enquiry</h3>
-                <form action="https://formspree.io/f/placeholder" method="POST" className="space-y-5 sm:space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-                    <div className="space-y-2">
-                      <label htmlFor="name" className="text-[10px] font-sans font-bold uppercase tracking-widest text-foreground/60 block">Name</label>
-                      <input type="text" id="name" name="name" required className="w-full text-base bg-background/50 border border-accent/20 rounded-full px-5 sm:px-6 py-3 focus:outline-none focus:border-accent transition-colors" />
-                    </div>
-                    <div className="space-y-2">
-                      <label htmlFor="phone" className="text-[10px] font-sans font-bold uppercase tracking-widest text-foreground/60 block">Phone</label>
-                      <input type="tel" id="phone" name="phone" required className="w-full text-base bg-background/50 border border-accent/20 rounded-full px-5 sm:px-6 py-3 focus:outline-none focus:border-accent transition-colors" />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label htmlFor="email" className="text-[10px] font-sans font-bold uppercase tracking-widest text-foreground/60 block">Email</label>
-                    <input type="email" id="email" name="email" required className="w-full text-base bg-background/50 border border-accent/20 rounded-full px-5 sm:px-6 py-3 focus:outline-none focus:border-accent transition-colors" />
-                  </div>
-                  <div className="space-y-2">
-                    <label htmlFor="concern" className="text-[10px] font-sans font-bold uppercase tracking-widest text-foreground/60 block">Area of Concern</label>
-                    <div className="relative">
-                      <select id="concern" name="concern" required defaultValue="" className="w-full text-base bg-background/50 border border-accent/20 rounded-full px-5 sm:px-6 py-3 pr-10 focus:outline-none focus:border-accent transition-colors appearance-none">
-                        <option value="" disabled>Select an option</option>
-                        <option value="Skin">Skin</option>
-                        <option value="Hair">Hair</option>
-                        <option value="Mind-Skin">Mind-Skin</option>
-                        <option value="General">General Enquiry</option>
-                      </select>
-                      <span className="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 text-foreground/50 text-xs">▼</span>
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label htmlFor="message" className="text-[10px] font-sans font-bold uppercase tracking-widest text-foreground/60 block">Message</label>
-                    <textarea id="message" name="message" rows={4} required className="w-full text-base bg-background/50 border border-accent/20 rounded-3xl px-5 sm:px-6 py-4 focus:outline-none focus:border-accent transition-colors resize-none"></textarea>
-                  </div>
-                  <button type="submit" className="w-full bg-foreground text-background font-sans font-bold uppercase text-[10px] tracking-[0.3em] py-4 rounded-full hover:bg-accent transition-colors duration-300">
-                    Submit Enquiry
-                  </button>
-                </form>
+                <EnquiryForm />
               </div>
 
             </div>

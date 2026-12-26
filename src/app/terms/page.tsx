@@ -153,7 +153,7 @@ export default function TermsPage() {
                 </h2>
                 <ul className="space-y-3 pl-5 list-disc marker:text-accent">
                   <li>
-                    <strong className="font-medium text-foreground">Booking:</strong> Consultations may be booked via our Docterz online portal, phone (+91 90847 00127), or clinic desk during operating hours (Monday–Saturday, 10:00 AM – 8:00 PM).
+                    <strong className="font-medium text-foreground">Booking:</strong> Consultations may be booked via our Docterz online portal, phone (+91 90847 00127), or clinic desk during operating hours (Monday–Saturday, 11:00 AM – 7:00 PM; appointments outside these hours and on Sundays by prior arrangement with the clinic).
                   </li>
                   <li>
                     <strong className="font-medium text-foreground">Cancellations &amp; Rescheduling:</strong> We kindly request at least{' '}
@@ -251,7 +251,7 @@ export default function TermsPage() {
                     </a>
                   </p>
                   <p className="text-xs text-foreground/60 pt-1">
-                    Hours: Monday – Saturday, 10:00 AM – 8:00 PM &nbsp;·&nbsp; MMC Reg. No: 2017 / 01 / 0053
+                    Hours: Monday – Saturday, 11:00 AM – 7:00 PM &nbsp;·&nbsp; MMC Reg. No: 2017 / 01 / 0053
                   </p>
                 </div>
               </section>

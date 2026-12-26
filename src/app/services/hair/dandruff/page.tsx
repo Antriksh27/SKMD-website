@@ -86,7 +86,14 @@ export default function Page() {
           </div>
         }
         symptoms={["Persistent white or yellowish, greasy flakes visible on the scalp, hair roots, or shoulders?","Intense, uncontrollable itching, redness, or a feeling of a \"tight\", inflamed scalp?","Chronic flare-ups that significantly worsen during stressful periods or winter months?"]}
-        treatments={["Prescription anti-fungal scalp treatments","Targeted anti-inflammatory solutions","Microbiome balancing and barrier repair","Clinical scalp exfoliation and hygiene guidance"]}
+        treatments={[
+          "Trichoscopy (Scalp Microscopy)",
+          "Anti-Dandruff Treatment",
+          "Seborrhoeic Dermatitis Treatment",
+          "Scalp Psoriasis Treatment",
+          "Scalp Exfoliation Peel",
+          "Medicated Shampoos and Lotions"
+        ]}
         faqs={[
           {
             question: "What is the real difference between dry scalp and chronic dandruff?",

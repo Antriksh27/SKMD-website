@@ -62,7 +62,7 @@ export default function ConditionPageLayout({
 
             {/* The Approach */}
             <section className="space-y-5 sm:space-y-6">
-              <h2 className="text-2xl sm:text-3xl font-light text-foreground">The SK|MD Approach</h2>
+              <h2 className="text-2xl sm:text-3xl font-light text-foreground">The Mindful Dermatology Approach</h2>
               <div className="p-6 sm:p-8 bg-foreground text-background/85 text-sm sm:text-base leading-relaxed rounded-sm border border-accent/10 space-y-4 font-light">
                 {approach}
               </div>

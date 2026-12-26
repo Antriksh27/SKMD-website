@@ -3,8 +3,8 @@
 import { motion } from 'framer-motion';
 
 const hours = [
-  { day: 'Monday – Saturday', time: '10:00 AM – 8:00 PM' },
-  { day: 'Sunday', time: 'Closed' },
+  { day: 'Monday – Saturday', time: '11:00 AM – 7:00 PM' },
+  { day: 'Sunday', time: 'By Appointment' },
 ];
 
 export function Contact() {
@@ -41,10 +41,10 @@ export function Contact() {
               <div className="relative w-full h-full">
                 <iframe
                   title="SK|MD Clinic location map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.5!2d72.8251!3d19.1075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7e15f7f7f7f%3A0x0!2sJuhu%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.8!2d72.837503!3d19.1111767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9441a228b03%3A0xf88b9904d74e35a1!2sSK%20%7C%20MD%20-%20Mindful%20Dermatology%20by%20Dr%20Shrea%20Kapoor!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                   width="100%"
                   height="100%"
-                  style={{ border: 0, filter: 'grayscale(1) contrast(1.1) brightness(1.05)' }}
+                  style={{ border: 0, filter: 'grayscale(0.35) contrast(1.05) brightness(1.03)' }}
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
@@ -83,6 +83,9 @@ export function Contact() {
                   <h4 className="text-accent">Digital Presence</h4>
                   <a href="https://www.skmdclinic.com" className="text-body text-foreground hover:text-accent transition-colors">www.skmdclinic.com</a>
                 </div>
+                <p className="text-xs text-foreground/60 font-light mt-4 leading-relaxed">
+                  For appointments before or after clinic hours and on Sundays, please contact the clinic.
+                </p>
               </div>
 
               {/* Hours */}
@@ -98,6 +101,9 @@ export function Contact() {
                     </div>
                   ))}
                 </div>
+                <p className="text-xs text-foreground/60 font-light mt-4 leading-relaxed">
+                  For appointments before or after clinic hours and on Sundays, please contact the clinic.
+                </p>
               </div>
 
               {/* Booking Button */}

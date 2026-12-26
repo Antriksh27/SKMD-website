@@ -116,35 +116,13 @@ export default function AboutPage() {
                 MD (Dermatology) &nbsp;·&nbsp; MA Psychology &nbsp;·&nbsp; LLB
               </p>
 
-              <p className="font-serif italic text-base sm:text-lg md:text-xl text-foreground/75 leading-relaxed max-w-xl pt-1">
-                Integrating medical dermatology, clinical psychology, and evidence-based aesthetic science.
-              </p>
-
-              <div className="pl-4 border-l-2 border-accent/45 max-w-xl space-y-1.5 my-2">
-                <p className="font-sans text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.24em] text-accent">
+              <div className="pl-4 sm:pl-5 border-l-2 border-accent/55 max-w-2xl space-y-2 pt-2">
+                <p className="font-sans text-[10px] sm:text-xs font-bold uppercase tracking-[0.24em] text-accent">
                   The Name
                 </p>
-                <p className="font-serif italic text-sm sm:text-base text-foreground/85 leading-relaxed">
+                <p className="font-serif italic text-lg sm:text-xl md:text-2xl text-foreground/90 leading-relaxed">
                   SK is me, Shrea Kapoor, and it&rsquo;s skin. MD is the medical degree behind every treatment, and it&rsquo;s Mindful Dermatology.
                 </p>
-              </div>
-
-              <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-accent/15 max-w-xl">
-                {[
-                  { label: 'Philosophy', href: '#philosophy' },
-                  { label: 'Timeline', href: '#timeline' },
-                  { label: 'Credentials', href: '#credentials' },
-                  { label: 'Presentations', href: '#presentations' },
-                ].map((nav) => (
-                  <a
-                    key={nav.href}
-                    href={nav.href}
-                    className="group relative py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-foreground/60 hover:text-accent transition-colors duration-300"
-                  >
-                    {nav.label}
-                    <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-accent group-hover:w-full transition-all duration-300" />
-                  </a>
-                ))}
               </div>
             </motion.div>
 
@@ -172,10 +150,10 @@ export default function AboutPage() {
                     <span className="text-accent text-xs mt-1 shrink-0">✦</span>
                     <div>
                       <p className="text-sm font-medium text-foreground leading-snug">
-                        Harvard Mind-Body Institute
+                        MD Dermatology
                       </p>
                       <p className="text-xs font-light text-foreground/65">
-                        SMART Certification &amp; Stress Resiliency
+                        DY Patil University
                       </p>
                     </div>
                   </li>
@@ -183,10 +161,10 @@ export default function AboutPage() {
                     <span className="text-accent text-xs mt-1 shrink-0">✦</span>
                     <div>
                       <p className="text-sm font-medium text-foreground leading-snug">
-                        Johns Hopkins University
+                        ESDaP Diploma
                       </p>
                       <p className="text-xs font-light text-foreground/65">
-                        Clinical Dermatology Researchship
+                        Psychodermatology, Europe
                       </p>
                     </div>
                   </li>
@@ -194,24 +172,27 @@ export default function AboutPage() {
                     <span className="text-accent text-xs mt-1 shrink-0">✦</span>
                     <div>
                       <p className="text-sm font-medium text-foreground leading-snug">
-                        ESDaP Europe
+                        SMART programme
                       </p>
                       <p className="text-xs font-light text-foreground/65">
-                        Diploma in Psychodermatology
+                        Benson-Henry Institute, Harvard
+                      </p>
+                    </div>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent text-xs mt-1 shrink-0">✦</span>
+                    <div>
+                      <p className="text-sm font-medium text-foreground leading-snug tracking-wide">
+                        MMC Reg. 2017/01/0053
                       </p>
                     </div>
                   </li>
                 </ul>
 
                 <div className="pt-4 border-t border-accent/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
-                  <div className="space-y-0.5">
-                    <p className="text-[11px] font-light text-foreground/60">
-                      In-Clinic · Juhu, Mumbai
-                    </p>
-                    <p className="text-[11px] font-medium text-foreground/75 tracking-wide">
-                      MMC Reg. 2017/01/0053
-                    </p>
-                  </div>
+                  <p className="text-[11px] font-light text-foreground/60">
+                    In-Clinic · Juhu, Mumbai
+                  </p>
                   <a
                     href="https://web.docterz.in/#/clinics/5263/book_online_appointment"
                     target="_blank"

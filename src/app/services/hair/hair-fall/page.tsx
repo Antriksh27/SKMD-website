@@ -49,7 +49,7 @@ const schema = {
       {
         "@type": "ListItem",
         "position": 4,
-        "name": "Hair Fall",
+        "name": "Hair Fall & Hair Breakage",
         "item": "https://www.skmdclinic.com/services/hair/hair-fall"
       }
     ]
@@ -62,7 +62,7 @@ export default function HairFallPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Navbar1 />
       <ConditionPageLayout
-        condition="Hair Fall"
+        condition="Hair Fall & Hair Breakage"
         category="Hair"
         categorySlug="hair"
         heroTitle="Targeted Clinical Hair Fall Solutions"
@@ -100,9 +100,11 @@ export default function HairFallPage() {
           "Scalp sensitivity or tenderness accompanying noticeable diffuse shedding across the head?"
         ]}
         treatments={[
+          "Trichoscopy (Scalp and Hair Shaft Microscopy)",
           "PRP (Platelet Rich Plasma)",
-          "Growth factor",
-          "Vitamin deficiency and metabolic correction"
+          "GFC (Growth Factor Concentrate)",
+          "Vitamin Deficiency Correction",
+          "Hair Breakage and Heat Damage Care"
         ]}
         faqs={[
           {

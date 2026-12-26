@@ -100,11 +100,11 @@ export default function HairGreyingPage() {
           "Family history of early premature greying combined with high daily stress levels?"
         ]}
         treatments={[
-          "Comprehensive Micronutrient & Thyroid Testing",
-          "Prescription Antioxidant & Melanin-Supporting Therapies",
-          "Targeted Follicular Peptide Serums",
-          "Regenerative Scalp Micro-Infusions",
-          "Customized Nutritional & Anti-Stress Support"
+          "Trichoscopy (Scalp Microscopy)",
+          "Vitamin Deficiency Correction",
+          "Oral and Topical Antioxidants",
+          "Nutritional Support",
+          "Stress and Sleep Management"
         ]}
         faqs={[
           {

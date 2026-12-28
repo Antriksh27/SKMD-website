@@ -123,17 +123,6 @@ export default function ChemicalPeelsPage() {
             answer: "Avoid active retinoids, harsh exfoliants, and direct sun exposure for 48 hours before and 5 to 7 days after the peel. Diligent daily application of broad-spectrum SPF 50+ sunscreen is essential."
           }
         ]}
-        videoSection={{
-          title: "Chemical Peels: Demystifying the Science",
-          subtitle: "Watch Dr. Shrea Kapoor explain what really happens during a clinical chemical peel.",
-          videos: [
-            {
-              url: "https://www.instagram.com/reel/DbnPkApMcNO/",
-              title: "What Really Happens During a Chemical Peel?",
-              caption: "Chemical peels are more than just 'peeling': learn how they address acne scars, pigmentation, melasma, glow, and anti-ageing."
-            }
-          ]
-        }}
       />
       <Footer />
     </>

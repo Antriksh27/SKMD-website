@@ -206,7 +206,7 @@ export default function OtherConcernsPage() {
               </div>
 
               {/* Mole */}
-              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-4">
+              <div className="p-5 sm:p-6 md:p-8 bg-white rounded-lg border border-accent/15 shadow-sm space-y-3">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-light text-foreground flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
                   Moles
@@ -214,13 +214,6 @@ export default function OtherConcernsPage() {
                 <p className="text-foreground/80 font-light leading-relaxed">
                   Moles (melanocytic nevi) are common skin lesions formed by clusters of pigment-producing cells that can range from flat brown spots to raised, flesh-toned, or pigmented nodules. Prior to any aesthetic intervention, Dr. Shrea Kapoor conducts a thorough clinical and dermatoscopic evaluation to confirm that the lesion is entirely benign according to standard ABCDE diagnostic criteria. For benign moles that catch on clothing, shave irregularly, or cause cosmetic concern, we provide minimally invasive radiofrequency excision or precision shave removal designed to deliver superior aesthetic healing with minimal scar visibility.
                 </p>
-                <div className="pt-2 max-w-sm mx-auto sm:mx-0">
-                  <InstagramEmbed
-                    url="https://www.instagram.com/reel/DeT_c7Nuo17/"
-                    title="Moles: Clinical Evaluation & Removal"
-                    caption="Dr. Shrea Kapoor explains dermatoscopic mole evaluation and minimally invasive removal options."
-                  />
-                </div>
               </div>
 
               {/* Keloid */}

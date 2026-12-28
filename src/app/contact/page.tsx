@@ -68,16 +68,6 @@ export default function ContactPage() {
                     </p>
                   </div>
 
-                  {/* Socials */}
-                  <div>
-                    <h3 className="font-sans text-[10px] tracking-[0.3em] uppercase font-bold text-accent mb-3 sm:mb-4">Social</h3>
-                    <div className="flex flex-wrap gap-4 sm:gap-6">
-                      <a href="https://www.instagram.com/dr.shreakapoor" target="_blank" rel="noopener noreferrer" className="font-sans text-xs sm:text-sm font-bold uppercase tracking-widest hover:text-accent transition-colors py-1">Instagram</a>
-                      <a href="#" className="font-sans text-xs sm:text-sm font-bold uppercase tracking-widest hover:text-accent transition-colors py-1">Facebook</a>
-                      <a href="#" className="font-sans text-xs sm:text-sm font-bold uppercase tracking-widest hover:text-accent transition-colors py-1">YouTube</a>
-                    </div>
-                  </div>
-
                   {/* Booking */}
                   <div className="pt-6 border-t border-accent/10">
                     <a
@@ -111,7 +101,7 @@ export default function ContactPage() {
                 </div>
                 <div className="text-right px-2">
                   <a
-                    href="https://www.google.com/maps?q=SK+%7C+MD+-+Mindful+Dermatology+by+Dr+Shrea+Kapoor,+Royal+Chambers,+503-504,+Gulmohar+Rd,+opp.+Club+Millenium,+Navpada,+JVPD+Scheme,+Juhu,+Mumbai,+Maharashtra+400049,+India&ftid=0x3be7c9441a228b03:0xf88b9904d74e35a1"
+                    href="https://www.google.com/maps/place/SK+%7C+MD+-+Mindful+Dermatology+by+Dr+Shrea+Kapoor/@19.1111767,72.837503,783m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7c9441a228b03:0xf88b9904d74e35a1!8m2!3d19.1111767!4d72.837503!16s%2Fg%2F11q9461sl_?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 font-sans text-[10px] font-bold uppercase tracking-[0.22em] text-accent hover:text-foreground transition-colors"

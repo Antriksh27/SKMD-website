@@ -130,17 +130,6 @@ export default function LaserHairReductionPage() {
             answer: "Yes. Laser hair reduction is the most effective clinical treatment for ingrown hairs and folliculitis, permanently destroying the problematic follicle and eliminating bumps and post-shaving discoloration."
           }
         ]}
-        videoSection={{
-          title: "Laser Hair Reduction: Medical FAQs & Truths",
-          subtitle: "Watch Dr. Shrea Kapoor bust myths, explain safe laser settings, and guide teenage & adult patients.",
-          videos: [
-            {
-              url: "https://www.instagram.com/reel/DdoQUNFMZVe/",
-              title: "Laser Hair Reduction: Clinical Insights",
-              caption: "Understanding safe, dermatologist-supervised laser hair reduction settings for lasting results."
-            }
-          ]
-        }}
       />
       <Footer />
     </>

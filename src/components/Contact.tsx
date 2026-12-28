@@ -36,19 +36,31 @@ export function Contact() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2, duration: 1.5 }}
-              className="w-full aspect-[4/3] bg-white shadow-2xl shadow-foreground/5 relative overflow-hidden rounded-sm border border-accent/5 p-3"
+              className="space-y-3"
             >
-              <div className="relative w-full h-full">
-                <iframe
-                  title="SK|MD Clinic location map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.8!2d72.837503!3d19.1111767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9441a228b03%3A0xf88b9904d74e35a1!2sSK%20%7C%20MD%20-%20Mindful%20Dermatology%20by%20Dr%20Shrea%20Kapoor!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0, filter: 'grayscale(0.35) contrast(1.05) brightness(1.03)' }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
+              <div className="w-full aspect-[4/3] bg-white shadow-2xl shadow-foreground/5 relative overflow-hidden rounded-sm border border-accent/5 p-3">
+                <div className="relative w-full h-full">
+                  <iframe
+                    title="SK|MD Clinic location map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.8!2d72.837503!3d19.1111767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9441a228b03%3A0xf88b9904d74e35a1!2sSK%20%7C%20MD%20-%20Mindful%20Dermatology%20by%20Dr%20Shrea%20Kapoor!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0, filter: 'grayscale(0.35) contrast(1.05) brightness(1.03)' }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  />
+                </div>
+              </div>
+              <div className="text-right">
+                <a
+                  href="https://www.google.com/maps/place/SK+%7C+MD+-+Mindful+Dermatology+by+Dr+Shrea+Kapoor/@19.1111767,72.837503,783m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7c9441a228b03:0xf88b9904d74e35a1!8m2!3d19.1111767!4d72.837503!16s%2Fg%2F11q9461sl_?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 font-sans text-[10px] font-bold uppercase tracking-[0.22em] text-accent hover:text-foreground transition-colors"
+                >
+                  Open in Google Maps ↗
+                </a>
               </div>
             </motion.div>
           </div>
